@@ -463,7 +463,7 @@ function report(d) {
   if (d.failures.length) L.push("**Failed pages:** " + d.failures.join("; "), "");
   L.push("## Components", "", "| # | component | kind | instances | pages | traits | example |", "|---|---|---|---|---|---|:-:|");
   d.components.forEach((c, i) => {
-    const t = Object.entries(c.hints).filter(([k, v]) => v && typeof v === "boolean").map(([k]) => k);
+    const t = Object.entries(c.hints).filter(([, v]) => v && typeof v === "boolean").map(([k]) => k);
     const ex = c.instances[0];
     L.push(`| ${i + 1} | **${c.name}** | ${c.kind} | ${c.instanceCount} | ${c.pages.join(", ")} | ${[...t, `${c.hints.images} img`, `${c.hints.links} links`].join(" · ")} | ${ex.screenshot ? `<img src="${rel(ex.screenshot)}" width="240" alt="${c.name}">` : "—"} |`);
   });

@@ -54,11 +54,15 @@ function lightTierViolation(name) {
 const REQUIRED_FRONTMATTER = ["component", "target", "section_type", "page", "screenshot", "interaction_model", "states", "assets", "responsive"];
 const INTERACTION_MODELS = ["static", "click-driven", "scroll-driven", "hover-driven", "time-driven", "mixed"];
 const REQUIRED_HEADINGS = [
-  "## DOM Structure",
+  "## Purpose",
   "## Computed Styles",
   "## States & Behaviors",
   "## Text Content",
   "## Responsive Behavior",
+  "## Accessibility", // WCAG 2.2 AA: measured facts (a11y.mjs) + what the build must do + gaps
+  "## Behaviour Rules",
+  "## Edge Cases",
+  "## Acceptance Criteria",
   "## Props", // pixeltwin: the props contract (what goes in src/data) is part of the spec
 ];
 const MAX_BODY_LINES = 150; // complexity budget — bigger spec = split the section
@@ -158,14 +162,17 @@ for (const file of files) {
     // through, and markup is what the builder translates, not extra reasoning.
     // Generated blocks (Visual Reference images, probe tables, instance lists) don't count either:
     // they're measured data the builder looks up, not reasoning it has to hold.
+    // The functional sections (rules, edge cases, acceptance criteria, open questions) are the
+    // contract QA tests against, not build reasoning, so they're outside the budget too.
+    const UNBUDGETED = /^## (Visual Reference|Behaviour Rules|Edge Cases|Acceptance Criteria|Open Questions)\b/;
     let inFence = false;
     let inGenerated = false;
     let inVisual = false;
     let bodyLines = 0;
     for (const line of body.split("\n")) {
-      if (/^## /.test(line)) inVisual = line.startsWith("## Visual Reference");
-      if (/<!-- (probe|instances):start/.test(line)) inGenerated = true;
-      if (/<!-- (probe|instances):end/.test(line) || /(probe|instances):end -->/.test(line)) {
+      if (/^## /.test(line)) inVisual = UNBUDGETED.test(line);
+      if (/<!-- (probe|instances|a11y):start/.test(line)) inGenerated = true;
+      if (/<!-- (probe|instances|a11y):end/.test(line) || /(probe|instances|a11y):end -->/.test(line)) {
         inGenerated = false;
         continue;
       }
@@ -174,6 +181,20 @@ for (const file of files) {
         continue;
       }
       if (!inFence && !inGenerated && !inVisual) bodyLines++;
+    }
+
+    // Acceptance criteria must be executable Gherkin, not prose.
+    const aIdx = body.indexOf("## Acceptance Criteria");
+    if (aIdx !== -1) {
+      const aEnd = body.indexOf("\n## ", aIdx + 5);
+      const aBody = body.slice(aIdx, aEnd === -1 ? undefined : aEnd);
+      if (!/```gherkin/.test(aBody) || !/\bGiven\b/.test(aBody) || !/\bWhen\b/.test(aBody) || !/\bThen\b/.test(aBody)) {
+        errors.push("Acceptance Criteria must be Gherkin in a ```gherkin fence with Given / When / Then");
+      }
+    }
+    // Accessibility must carry the measured facts, not only prose.
+    if (body.includes("## Accessibility") && !body.includes("<!-- a11y:start")) {
+      errors.push(`Accessibility has no measured facts. Run: node scripts/extract/a11y.mjs --write-specs`);
     }
 
     // Visual Reference: the spec must SHOW the component, so it alone is enough to build from.

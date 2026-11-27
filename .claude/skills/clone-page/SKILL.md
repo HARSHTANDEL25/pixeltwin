@@ -150,6 +150,7 @@ Work through `node scripts/manifest.mjs next` until nothing remains.
 
   Below the table, name the props type (`HeroSectionEntry` in `src/types/sections.ts`) and the `src/data/` path that feeds it. **Styling values are never fields.**
 - `## Notes`: component split, client-only leaves, gotchas.
+- **The spec is ONE document per component**, covering both what it looks like and what it does (`docs/templates/component-spec.template.md`, with Props instead of Content Model). Generate the measured blocks with `node scripts/extract/state-shots.mjs`, then `node scripts/spec-visuals.mjs` (Visual Reference) and `node scripts/extract/a11y.mjs --write-specs` (accessibility facts). Then fill `## Purpose`, `## Accessibility` (`### Must do` WCAG 2.2 AA / `### Gaps` "copy for parity" or "fix" / `### Editors must`), `## Behaviour Rules`, `## Edge Cases`, `## Acceptance Criteria` (Gherkin) and `## Open Questions`.
 
 ### 3c. Lint gate
 `node scripts/lint-spec.mjs <spec>`. If it fails, extract more. If it passes, dispatch (lint records `specd` in the manifest).

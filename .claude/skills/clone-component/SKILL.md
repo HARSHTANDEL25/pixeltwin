@@ -97,6 +97,19 @@ Fill **only** the `<!-- AGENT: fill -->` blocks in `docs/research/components/<sl
   - Name the entry type (`<ComponentName>Entry`) and the `src/data` export.
 - `## Notes`: component split, client-only leaves, gotchas (font substitution risk, layered images, breakpoint edges)
 
+The spec is ONE document covering both what the component looks like and what it does (layout: `docs/templates/component-spec.template.md`; Props instead of Content Model). Generate the measured blocks first:
+
+```bash
+node scripts/extract/state-shots.mjs --only <name>        # screenshots of every state + carousel slide
+node scripts/spec-visuals.mjs docs/research/components/<slug>/<name>.spec.md   # ## Visual Reference
+node scripts/extract/a11y.mjs --only <name> --write-specs  # measured accessibility facts
+```
+
+Then fill the remaining judgment blocks:
+- `## Purpose`: 2–3 sentences: what it does, for whom, why.
+- `## Accessibility`: below the measured block, add `### Must do` (WCAG 2.2 AA table, following the WAI-ARIA APG pattern for carousels, tabs, menus and accordions), `### Gaps` (reference defects, each "copy for parity" or "fix"; a fix that changes pixels also goes to Open Questions) and `### Editors must`.
+- `## Behaviour Rules` (FR-001… MUST/SHOULD), `## Edge Cases`, `## Acceptance Criteria` (Gherkin in a ```gherkin fence, @auto / @manual), `## Open Questions` (or "None").
+
 Then lint:
 
 ```bash

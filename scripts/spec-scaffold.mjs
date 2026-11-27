@@ -89,43 +89,6 @@ function componentName(name) {
   return pascal.endsWith("Section") ? pascal : pascal + "Section";
 }
 
-// ── DOM structure (collapsed wrapper chains, grouped sibling runs) ──────────
-const MAX_DOM_LINES = 18;
-function domStructure(tree) {
-  const lines = [];
-  let truncated = false;
-  const rec = (node, depth, countPrefix) => {
-    if (!node || node.error) return;
-    if (lines.length >= MAX_DOM_LINES) {
-      truncated = true;
-      return;
-    }
-    let label = nodeLabel(node);
-    let cur = node;
-    // a chain of lone wrappers is one line: div.container > div.mx-auto > …
-    while ((cur.children || []).length === 1 && !cur.text && !cur.img && label.length < 80) {
-      cur = cur.children[0];
-      label += " > " + nodeLabel(cur);
-    }
-    const text = cur.text ? ` — "${trunc(cur.text, 48)}"` : "";
-    const dims = cur.rect && depth <= 1 ? ` [${cur.rect.w}×${cur.rect.h}]` : "";
-    lines.push(`${"  ".repeat(depth)}- ${countPrefix}${label}${dims}${text}`);
-    const kids = (cur.children || []).filter((k) => k && !k.error && !k.truncated && !isNoise(k));
-    const sig = (k) => `${k.tag}|${k.classes || ""}`;
-    let i = 0;
-    while (i < kids.length) {
-      let j = i + 1;
-      while (j < kids.length && sig(kids[j]) === sig(kids[i])) j++;
-      rec(kids[i], depth + 1, j - i >= 2 ? `×${j - i} ` : "");
-      i = j;
-    }
-    if (cur.truncatedChildren) lines.push(`${"  ".repeat(depth + 1)}- … +${cur.truncatedChildren} more children (see JSON)`);
-  };
-  rec(tree, 0, "");
-  if (truncated) lines.push(`- … truncated — full tree in the section JSON (ground truth)`);
-  return lines;
-}
-
 // ── computed styles (selective + deduplicated) ──────────────────────────────
 const MAX_STYLE_LINES = 26;
 function summarizeStyles(s, hasText) {
@@ -383,8 +346,8 @@ responsive: phone, ipad, pc${light ? "\ntier: light" : ""}
 
 # ${comp} Specification
 
-## DOM Structure
-${domStructure(tree).join("\n")}
+## Purpose
+${AGENT("2–3 sentences: what the component does, for which users (visitor on mouse/touch/keyboard/screen reader, content editor), and why it's on the page")}
 ${markupBlock}
 ## Computed Styles
 ${stylesBlock}
@@ -405,8 +368,22 @@ ${textLines(tree).join("\n")}
 ## Responsive Behavior
 ${responsiveLines(name, doc.selector).join("\n")}
 
+## Accessibility
+${AGENT("WCAG 2.2 AA. Start from the measured facts block (scripts/extract/a11y.mjs --write-specs). Then: (1) what the build MUST do: landmark/role, accessible names, keyboard map (Tab order, Enter/Space/Arrows/Esc), visible focus indicator, ARIA states, motion (pause control 2.2.2, prefers-reduced-motion), target size ≥24px (2.5.8), focus not obscured (2.4.11); follow the WAI-ARIA APG pattern for carousels/tabs/menus/accordions. (2) Gaps: reference defects, each marked 'copy for parity' or 'fix' (fixes go to Open Questions when they change pixels). (3) What editors must provide (alt text, link labels).")}
 ## Props
 ${AGENT("one row per prop the component takes — | prop | TS type (string, string (multi-line), ImageAsset, LinkItem, boolean, number, enum, Item[]) | required | notes | example value from Text Content |. Repeated items (cards, logos, links) become their own item type in an array. Styling/layout values are NOT props, except an explicit enum like variant/theme. Name the entry type (e.g. HeroSectionEntry in src/types/sections.ts) and the src/data/ export that feeds it.")}
+
+## Behaviour Rules
+${AGENT("numbered, testable rules: | id | rule (MUST/SHOULD) | input (content or user action) | output |, e.g. FR-001 'With >1 item the carousel MUST autoplay every 5000ms'. Cover ordering, optional fields, links, timing, single-item and empty cases.")}
+
+## Edge Cases
+${AGENT("| case | expected | — at least: min/max items, each optional field empty (no empty wrapper), copy ±50%, very long word, missing/failed image, unpublished reference")}
+
+## Acceptance Criteria
+${AGENT("Gherkin in a ```gherkin fence: one Rule per behaviour rule, Given (state) / When (one action) / Then (observable), Scenario Outline + Examples for content variants. Tag @auto (covered by interactions.mjs / text-diff / diff) or @manual. The pixel gate (docs/PIXEL_PERFECT.md §1) is always required.")}
+
+## Open Questions
+${AGENT("| # | question | owner | — decisions needed before build (e.g. fix a reference a11y defect at the cost of pixel parity). Write 'None' if there are none.")}
 
 ## Notes
 ${AGENT("implementation notes for the builder: component split, data file shape for src/data/, gotchas. Delete this section if nothing to add.")}

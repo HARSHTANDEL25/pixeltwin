@@ -12,7 +12,8 @@
 //
 // Which sections a spec covers: frontmatter `instances: a, b, c` if present, else the
 // section named by `screenshot:` (docs/design-references/<host>/<section>-<vp>.png).
-// The block is replaced in place on re-run. Insert point: before `## DOM Structure`.
+// The block is replaced in place on re-run. Insert point: right after `## Purpose`
+// (before `## Source Markup` / `## Computed Styles`).
 // Images: thumbnails are the 640px -review.png twins, each linking to the full-res file.
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { basename, dirname, join, relative, resolve } from "node:path";
@@ -147,7 +148,7 @@ export async function writeVisualReference(specPath, { sizeOf } = {}) {
     const end = raw.indexOf("\n## ", start + HEADING.length + 1);
     next = raw.slice(0, start + 1) + block + (end === -1 ? "" : "\n" + raw.slice(end + 1));
   } else {
-    const at = raw.indexOf("\n## DOM Structure");
+    const at = ["\n## Source Markup", "\n## Computed Styles", "\n## DOM Structure"].map((h) => raw.indexOf(h)).find((i) => i !== -1) ?? -1;
     next = at === -1 ? raw.trimEnd() + "\n\n" + block : raw.slice(0, at + 1) + block + "\n" + raw.slice(at + 1);
   }
   writeFileSync(specPath, next);

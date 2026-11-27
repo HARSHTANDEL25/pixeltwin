@@ -24,7 +24,8 @@
     "qa:sections": "node scripts/qa-sections.mjs",
     "docs:flow": "node scripts/docs/make-flow-svg.mjs",
     "spec:visuals": "node scripts/spec-visuals.mjs",
-    "shots:states": "node scripts/extract/state-shots.mjs"
+    "shots:states": "node scripts/extract/state-shots.mjs",
+    "a11y": "node scripts/extract/a11y.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

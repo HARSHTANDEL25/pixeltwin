@@ -19,10 +19,11 @@
 //   4. screenshot every captured state and every carousel slide (state-shots.mjs)
 //   5. scaffold the spec (spec-scaffold.mjs), set `instances:`, then embed the
 //      Visual Reference block: screenshots, states, slides, asset gallery (spec-visuals.mjs)
+//   6. measure accessibility on the reference (extract/a11y.mjs --write-specs)
 //
 // Output: docs/research/components/<route-slug>/<kebab-name>.spec.md
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { hostOf, parseArgs, openPage, closeBrowser, gotoAndSettle, VIEWPORTS } from "./lib.mjs";
 import { loadManifest, saveManifest } from "./manifest-lib.mjs";
 import { writeVisualReference, browserSizeOf } from "./spec-visuals.mjs";
@@ -138,6 +139,8 @@ async function specOne(comp) {
   spec = injectInstances(spec, comp, allSecs);
   writeFileSync(specPath, spec);
   const vis = await writeVisualReference(specPath, { sizeOf: browserSizeOf });
+  // 6. measured accessibility facts → ## Accessibility
+  run(["scripts/extract/a11y.mjs", "--route", repSec.route, "--only", samePage.map((s) => s.name).join(","), "--write-specs", ...capture], "accessibility facts", { soft: true });
 
   // manifest bookkeeping
   for (const p of m.pages) for (const s of p.sections) if (s.component === comp.name) s.spec = specPath;
