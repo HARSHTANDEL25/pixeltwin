@@ -1,0 +1,5 @@
+# A component-wide no-break rule broke other instances (2026-11-26, FeatureSlide, ArticleCard)
+
+- **What happened:** FeatureSplit wrapped every hyphenated word in `span.whitespace-nowrap`, which matched the D-MAX BLADE feature. When the feature carousel reused the slide, its copy (also containing "D-MAX", "MU-X") got spans the reference doesn't have, so fonts-check saw 4 extra text elements and failed. Separately, `renderNowrap` treated a trailing no-break space ("that.&nbsp;") as a no-break run and added a span the reference doesn't have.
+- **Why it matters:** the same component renders content from many entries. A rule baked into the component is right for one entry and wrong for the next.
+- **Do this instead:** no-break runs come from **content markers** only (U+2060 inside a word, U+00A0 between words), rendered by the shared `renderNowrap`. A no-break space at the very end of a token joins nothing and stays plain text. FeatureSlide now uses `renderNowrap`, and the D-MAX BLADE entry marks `D-\u2060MAX`.

@@ -1,0 +1,50 @@
+{
+  "name": "site-cloner",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "clone": "node scripts/clone.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run lint:components && npm run typecheck && npm run build",
+    "setup": "playwright install chromium",
+    "lint:specs": "node scripts/lint-spec.mjs docs/research/components",
+    "clone:status": "node scripts/manifest.mjs status",
+    "lint:components": "node scripts/lint-components.mjs",
+    "qa:serve": "next start -p 3100 -H 127.0.0.1",
+    "qa:diff": "node scripts/diff.mjs",
+    "qa:text": "node scripts/text-diff.mjs",
+    "qa:fonts": "node scripts/fonts-check.mjs",
+    "qa:interactions": "node scripts/interactions.mjs --url http://127.0.0.1:3100/",
+    "qa:sections": "node scripts/qa-sections.mjs",
+    "docs:flow": "node scripts/docs/make-flow-svg.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "next": "15.5.29",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.29",
+    "pixelmatch": "7.2.0",
+    "playwright": "1.65.1",
+    "pngjs": "^7.0.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "description": "Clone any web page or component pixel-perfectly into Next.js + Tailwind: scripted extraction, lint-gated specs, agent builders and a measured QA gate."
+}

@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/*
+ * FOUNDATION STYLESHEET: orchestrator-owned. Builders never edit this file.
+ *
+ * Starts neutral. The foundation step fills it from docs/research/<host>/{tokens,fonts,css}.json:
+ * palette, font tokens, the reference's breakpoints, --ref-* rendering values and
+ * Preflight overrides. Nothing here is eyeballed.
+ */
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+
+  /* Rendering parity (fonts.json → rendering). Defaults = browser defaults. */
+  --ref-line-height: normal;
+  --ref-text-rendering: auto;
+  --ref-font-feature-settings: normal;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+/*
+ * Breakpoints: copy the reference's media queries (css.json), ALL in px.
+ * Mixing rem and px breakpoints makes Tailwind sort them wrongly
+ * (docs/knowledge/mistakes/2026-11-26-tailwind-rem-and-px-breakpoints-sorted-wrong.md).
+ */
+@theme {
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+@layer base {
+  html {
+    line-height: var(--ref-line-height);
+    text-rendering: var(--ref-text-rendering);
+    font-feature-settings: var(--ref-font-feature-settings);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+}

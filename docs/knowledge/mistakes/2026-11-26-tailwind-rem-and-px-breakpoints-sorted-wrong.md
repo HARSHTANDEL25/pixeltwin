@@ -1,0 +1,5 @@
+# Tailwind sorted rem and px breakpoints wrong: tablet rules beat desktop (2026-11-26, global CSS)
+
+- **What happened:** the hero was 500px tall at 1440 instead of 630px, which made the whole page 131px short at PC. The element had both `md:h-[500px]` and `min-[992px]:h-[700px]`, and `max-height` from `min-[992px]:` applied but `height` didn't. Tailwind v4's named breakpoints are in `rem` (`md` = 48rem); our arbitrary Bootstrap ones are in `px` (`min-[992px]`). Tailwind can't compare the two units, so it emitted them in separate groups, and the `md:` rule ended up *after* the 992px rule and won.
+- **Why it matters:** this hits *every* component that sets the same property under a named breakpoint (`md:`/`lg:`/`xl:`) and an arbitrary px one (576/992/1200/1400/1680). It's silent: typecheck, lint and build all pass, and the section looks plausible.
+- **Do this instead:** declare every theme breakpoint in px in `globals.css` (`--breakpoint-md: 768px` etc., done 2026-11-26), so all media queries sort in one numeric order. To check, list the `@media` order in the built CSS: it must be strictly ascending.
