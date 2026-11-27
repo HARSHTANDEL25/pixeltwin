@@ -33,7 +33,7 @@ import {
 } from "../lib.mjs";
 
 const args = parseArgs(process.argv.slice(2));
-applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (site-cloner)
+applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (pixeltwin)
 const explicitSelectors = toList(args.selector);
 const props = args.props ? String(args.props).split(",") : null;
 const name = typeof args.name === "string" ? args.name : null;

@@ -25,7 +25,7 @@ export default async function HomePage() {
     // Starter screen until the first section is cloned. It disappears on its own.
     return (
       <main className="mx-auto max-w-[640px] px-4 py-16 font-mono text-[14px]/[22px]">
-        <h1 className="text-[20px]/[28px] font-bold">site-cloner</h1>
+        <h1 className="text-[20px]/[28px] font-bold">PixelTwin</h1>
         <p className="mt-4">Nothing cloned yet. In Claude Code, run this for a full page:</p>
         <pre className="mt-2 overflow-x-auto bg-black/5 p-3">/clone https://example.com</pre>
         <p className="mt-4">or this for one component:</p>

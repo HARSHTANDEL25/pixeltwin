@@ -69,7 +69,7 @@ import { selfReport, findPage, findSection, advanceStage, updatePageStatus, rout
 
 const t0 = Date.now();
 const args = parseArgs(process.argv.slice(2));
-applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (site-cloner)
+applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (pixeltwin)
 
 // ── rename mode: pure file/manifest surgery, exits before any browser work ──
 if (args.rename) {
@@ -224,7 +224,7 @@ const [signatures, walks, tokens, css, assetsFound, utilityCss, fonts] = await P
   doSiteFiles ? collectFonts(pc) : null,
 ]);
 
-// site-cloner: cross-origin stylesheets can't be read via CSSOM — fetch their
+// pixeltwin: cross-origin stylesheets can't be read via CSSOM — fetch their
 // text and parse @font-face blocks so fonts.json is complete.
 if (fonts?.unreadableSheets?.length) {
   for (const href of fonts.unreadableSheets) {

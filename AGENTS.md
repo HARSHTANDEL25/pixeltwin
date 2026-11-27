@@ -1,4 +1,4 @@
-# site-cloner — Agent Instructions
+# PixelTwin — Agent Instructions
 
 Single source of truth for every AI coding agent working in this repo (Claude Code reads it via `CLAUDE.md`).
 

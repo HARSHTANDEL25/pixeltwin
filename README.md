@@ -1,4 +1,6 @@
-# site-cloner
+# PixelTwin
+
+A pixel-perfect twin of any web page or component.
 
 Clone any web page, or one component of it, **pixel-perfectly** into Next.js 15 + Tailwind v4. Give it a URL and you get a full page. Give it a URL and a CSS selector and you get one component.
 
@@ -11,7 +13,7 @@ Every section comes out as a **props-only component fed by typed data** (`src/da
 ## Quick start
 
 ```bash
-git clone https://github.com/HARSHTANDEL25/site-cloner.git my-clone
+git clone https://github.com/HARSHTANDEL25/pixeltwin.git my-clone
 cd my-clone
 npm install
 npm run setup        # one-time: Playwright Chromium for the extraction/QA scripts

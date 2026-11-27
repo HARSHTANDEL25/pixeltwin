@@ -50,7 +50,7 @@ function lightTierViolation(name) {
   return null;
 }
 
-// site-cloner: every section declares its `section_type` (the union discriminator) or "none".
+// pixeltwin: every section declares its `section_type` (the union discriminator) or "none".
 const REQUIRED_FRONTMATTER = ["component", "target", "section_type", "page", "screenshot", "interaction_model", "states", "assets", "responsive"];
 const INTERACTION_MODELS = ["static", "click-driven", "scroll-driven", "hover-driven", "time-driven", "mixed"];
 const REQUIRED_HEADINGS = [
@@ -59,7 +59,7 @@ const REQUIRED_HEADINGS = [
   "## States & Behaviors",
   "## Text Content",
   "## Responsive Behavior",
-  "## Props", // site-cloner: the props contract (what goes in src/data) is part of the spec
+  "## Props", // pixeltwin: the props contract (what goes in src/data) is part of the spec
 ];
 const MAX_BODY_LINES = 150; // complexity budget — bigger spec = split the section
 const MIN_BODY_LINES = 25; // thinner than this = extraction was lazy

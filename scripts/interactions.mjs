@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Interaction gate (site-cloner). Ported idea from ericshang98/Perfect-Web-Clone
+// Interaction gate (pixeltwin). Ported idea from ericshang98/Perfect-Web-Clone
 // core/gates/interaction.py (MIT): "a visually similar but inert control fails".
 //
 // Builders mark every interactive control in the clone:

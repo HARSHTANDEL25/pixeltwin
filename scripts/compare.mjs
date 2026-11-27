@@ -32,14 +32,14 @@ import { walkSections } from "./extract/collectors.mjs";
 import { diffTrees } from "./extract/walk-format.mjs";
 
 const args = parseArgs(process.argv.slice(2));
-applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (site-cloner)
+applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (pixeltwin)
 if (!args.original || !args.clone || !args.selector) {
   console.error('Usage: node scripts/compare.mjs --original <url> --clone <url> --selector "css" [--clone-selector css] [--viewport pc] [--tolerance 1]');
   process.exit(1);
 }
 const selector = String(args.selector);
 const cloneSelector = args["clone-selector"] ? String(args["clone-selector"]) : selector;
-// site-cloner: 0.25px default. Pixel parity needs sub-pixel differences reported.
+// pixeltwin: 0.25px default. Pixel parity needs sub-pixel differences reported.
 const tolerance = args.tolerance !== undefined ? Number(args.tolerance) : 0.25;
 const depth = Number(args.depth ?? 5);
 const name = args.name || slugify(selector);

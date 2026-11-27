@@ -65,12 +65,12 @@ import {
 import { selfReport, findPage, findSection, advanceStage, updatePageStatus } from "./manifest-lib.mjs";
 
 const args = parseArgs(process.argv.slice(2));
-applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (site-cloner)
+applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (pixeltwin)
 
 const DIR = "docs/research/qa";
 const ORIGINAL_FRESH_MS = 24 * 3600 * 1000;
 
-// Pixel-perfect gate defaults (site-cloner). Override per run only with a
+// Pixel-perfect gate defaults (pixeltwin). Override per run only with a
 // written reason in the QA report — never to make a failing section pass.
 const num = (v, d) => (v === undefined || v === true ? d : Number(v));
 const THRESHOLD = num(args.threshold, 99.5); // % match per section/page, noise excluded
@@ -121,7 +121,7 @@ function dropCompanion(pathA) {
   rmSync(companion(pathA), { force: true });
 }
 
-// Sub-pixel phase matching (site-cloner). A section on the reference page sits
+// Sub-pixel phase matching (pixeltwin). A section on the reference page sits
 // at a fractional page offset inherited from everything above it (e.g. y=1701.59).
 // Rendered in isolation, the clone sits at an integer offset, so the browser
 // resamples images and re-antialiases every glyph: an identical component can
@@ -238,7 +238,7 @@ const BAND_COUNT = 10;
 // whole-image pass could disagree slightly at band seams, where pixelmatch's
 // anti-aliasing detection loses its vertical neighbors.
 //
-// site-cloner change (pixel-perfect gate): images are PADDED to their UNION
+// pixeltwin change (pixel-perfect gate): images are PADDED to their UNION
 // size instead of cropped to the shared area. Cropping let a clone that is 60px
 // short (missing content / wrong spacing) still score ~99%. Each side is padded
 // with a different opaque colour (A magenta, B cyan) so padded area can never
@@ -258,7 +258,7 @@ function padTo(img, width, height, [r, g, b]) {
   return out;
 }
 
-// Noise floor (site-cloner, own implementation): when a second capture of the
+// Noise floor (pixeltwin, own implementation): when a second capture of the
 // ORIGINAL exists (`*-original-b.png`, shot in a separate context), pixels that
 // differ between the two original captures are live noise (clocks, rotating
 // logos, video frames). That mask is dilated by 2px and excluded from

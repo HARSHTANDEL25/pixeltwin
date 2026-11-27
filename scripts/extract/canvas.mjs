@@ -37,7 +37,7 @@ import {
 } from "../lib.mjs";
 
 const args = parseArgs(process.argv.slice(2));
-applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (site-cloner)
+applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (pixeltwin)
 const url = args._[0];
 if (!url) {
   console.error("Usage: node scripts/extract/canvas.mjs <url> [--seconds 6] [--index 0] [--all]");

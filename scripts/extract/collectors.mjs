@@ -290,7 +290,7 @@ export async function collectAssets(page) {
       const m = bg.match(/url\(["']?([^"')]+)["']?\)/);
       return m ? new URL(m[1], location.href).href : null;
     };
-    // site-cloner: multi-layer backgrounds and image-set() carry several urls.
+    // pixeltwin: multi-layer backgrounds and image-set() carry several urls.
     const cssUrls = (bg) =>
       [...bg.matchAll(/url\(["']?([^"')]+)["']?\)/g)].map((m) => new URL(m[1], location.href).href);
     return {
@@ -346,7 +346,7 @@ export async function collectAssets(page) {
             : null;
         })
         .filter(Boolean),
-      // site-cloner: FULL outerHTML (the old 4000-char cut produced broken path
+      // pixeltwin: FULL outerHTML (the old 4000-char cut produced broken path
       // data for complex icons/logos) plus the attributes that decide rendering.
       inlineSvgs: [...document.querySelectorAll("svg")].map((s) => ({
         outerHTML: s.outerHTML,
@@ -435,7 +435,7 @@ export async function downloadAssets(found, { pool = 8, skipExisting = true } = 
       return;
     }
     try {
-      // site-cloner: send the browser's Accept header. Format-negotiating CDNs
+      // pixeltwin: send the browser's Accept header. Format-negotiating CDNs
       // otherwise return JPEG/PNG while the browser rendered AVIF/WebP, so the
       // downloaded bytes (and pixels) differ from what the reference displays.
       // Prefer the exact bytes the browser received during capture (response cache).
@@ -675,7 +675,7 @@ export async function measureSections(page, selectors) {
         headingFontSize: h ? getComputedStyle(h).fontSize : null,
         paddingX: cs.paddingLeft + " / " + cs.paddingRight,
         fontSize: cs.fontSize,
-        // site-cloner: many sites step the html font-size at breakpoints, which
+        // pixeltwin: many sites step the html font-size at breakpoints, which
         // rescales every rem value. Builders must reproduce it (or use px).
         rootFontSize: getComputedStyle(document.documentElement).fontSize,
         exactWidth: +rect.width.toFixed(2),
@@ -735,7 +735,7 @@ export async function walkSections(page, selectors, { depth = 5 } = {}) {
         "opacity","transform","transition","animation","cursor","pointerEvents","visibility",
         "objectFit","objectPosition","mixBlendMode","filter","backdropFilter",
         "whiteSpace","textOverflow","aspectRatio","order","flexGrow","flexShrink","flexBasis",
-        // site-cloner: pixel-fidelity props (font rendering, text wrapping, per-side
+        // pixeltwin: pixel-fidelity props (font rendering, text wrapping, per-side
         // borders/radii, outline, paint, grid placement, scroll-driven, SVG paint)
         "fontStyle","fontStretch","fontFeatureSettings","fontVariationSettings","fontVariantNumeric","fontVariantLigatures","fontVariantCaps","fontKerning","fontOpticalSizing","webkitFontSmoothing","textRendering","textWrap","wordSpacing","textIndent","textShadow","hyphens","wordBreak","overflowWrap","verticalAlign","textDecorationLine","textDecorationThickness","textDecorationColor","textDecorationStyle","textUnderlineOffset","webkitTextStrokeWidth","webkitTextStrokeColor","webkitLineClamp","boxSizing","borderTopColor","borderRightColor","borderBottomColor","borderLeftColor","borderTopStyle","borderRightStyle","borderBottomStyle","borderLeftStyle","borderTopLeftRadius","borderTopRightRadius","borderBottomRightRadius","borderBottomLeftRadius","outlineWidth","outlineStyle","outlineColor","outlineOffset","backgroundRepeat","backgroundClip","backgroundOrigin","backgroundAttachment","backgroundBlendMode","maskImage","clipPath","transformOrigin","isolation","gridColumn","gridRow","gridTemplateAreas","alignSelf","justifySelf","alignContent","placeItems","scrollMarginTop","animationTimeline","viewTimelineName","fill","stroke","strokeWidth",
       ];
@@ -816,7 +816,7 @@ export async function walkSections(page, selectors, { depth = 5 } = {}) {
               }
             : undefined,
           isSvg: element.tagName.toLowerCase() === "svg" || undefined,
-          // site-cloner: 2-decimal precision. Rounding erased 333.33px columns,
+          // pixeltwin: 2-decimal precision. Rounding erased 333.33px columns,
           // 0.5px borders and sub-pixel offsets, which are exactly what pixel parity needs.
           rect: {
             x: +rect.x.toFixed(2),
@@ -950,7 +950,7 @@ export function nameFromSelector(sel, index) {
 }
 
 // ---------------------------------------------------------------------------
-// Fonts (site-cloner): every @font-face descriptor + which faces actually
+// Fonts (pixeltwin): every @font-face descriptor + which faces actually
 // LOADED. Pixel parity needs the reference's exact files, weights, unicode
 // ranges and metric overrides (size-adjust / ascent / descent / line-gap).
 // Cross-origin sheets are unreadable via CSSOM; their text (already fetched by

@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "Site clone", template: "%s | Site clone" },
-  description: "Pixel-perfect clone built with site-cloner.",
+  description: "Pixel-perfect clone built with PixelTwin.",
   // A copy of someone's real site must never be indexed or mistaken for it in search.
   robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false } },
 };

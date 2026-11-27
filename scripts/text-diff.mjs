@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Text + line-wrap parity (site-cloner; idea from ogabrielalonso/website-cloner's
+// Text + line-wrap parity (pixeltwin; idea from ogabrielalonso/website-cloner's
 // content-fidelity gate, implemented independently).
 //
 // For one section, compares on reference vs clone:

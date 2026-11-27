@@ -54,7 +54,7 @@ export function writeJson(path, data) {
 // only the last one and the orphans keep the Node event loop alive forever.
 let _browserPromise = null;
 
-// site-cloner: deterministic, realistic capture environment. Both sides
+// pixeltwin: deterministic, realistic capture environment. Both sides
 // (reference + clone) always get identical settings: light scheme, en-US, UTC,
 // DPR 1, sRGB (launch flag), no reduced motion. The user agent is the REAL
 // Chromium UA with "HeadlessChrome" swapped for "Chrome" (dittu's approach):
@@ -119,7 +119,7 @@ function diskRead(url) {
 }
 
 /**
- * site-cloner: the exact bytes the BROWSER received for `url` during capture
+ * pixeltwin: the exact bytes the BROWSER received for `url` during capture
  * (memory or disk response cache), or null. Asset downloads must prefer these:
  * format-negotiating CDNs return different encodes for different Accept headers
  * (isuzuute.com.au: Chromium's "image/jxl,image/avif,…" gets a 900KB JPEG, a
@@ -238,7 +238,7 @@ async function realUserAgent(browser) {
 }
 
 // ---------------------------------------------------------------------------
-// Capture overrides shared by every script (site-cloner).
+// Capture overrides shared by every script (pixeltwin).
 //   setHideSelectors([...])  -> display:none!important on BOTH sides (cookie banners,
 //                               chat widgets, live tickers). Report what you hide.
 //   setAcceptCookies(true)   -> seed common consent-manager cookies/localStorage so
@@ -462,7 +462,7 @@ async function imagesSettled(page, { timeout = 4000 } = {}) {
 }
 
 export async function gotoAndSettle(page, url) {
-  // site-cloner: wait for DOMContentLoaded, not `load`. Real sites (e.g. Sitecore
+  // pixeltwin: wait for DOMContentLoaded, not `load`. Real sites (e.g. Sitecore
   // CDNs) can take 40s+ to DCL and never fire `load` because one carousel image
   // hangs forever. `load` gets a bounded grace period; the fonts/images/layout
   // waits below (each capped) decide when the page is actually ready.
@@ -499,7 +499,7 @@ export async function autoScroll(page, { force = false } = {}) {
 
   if (!needed) return;
 
-  // site-cloner: drive the scroll with REAL wheel input (adapted from dittu
+  // pixeltwin: drive the scroll with REAL wheel input (adapted from dittu
   // src/capture/browser.ts autoScroll, MIT). Scripted scrollTo bypasses wheel
   // listeners and smooth-scroll libraries (Lenis/Locomotive), so reveals tied to
   // them never fire. Falls back to scrollBy when the wheel doesn't move the page
@@ -577,7 +577,7 @@ export async function transitionMs(page, selector, { min = 150, max = 4000 } = {
 // is actually correct. A near-zero duration with iteration-count 1 lands every
 // animation (including infinite spinners) on its final keyframe deterministically.
 export async function freezePage(page) {
-  // site-cloner: park every carousel on its first slide before freezing, on BOTH sides.
+  // pixeltwin: park every carousel on its first slide before freezing, on BOTH sides.
   // Autoplaying carousels (isuzuute hero: Slick, 5s) otherwise land on whatever slide the
   // timer reached during load + autoScroll, which makes the capture non-deterministic.
   // Reference: jQuery Slick API (pause, then jump to 0 without animating).
@@ -636,7 +636,7 @@ export async function freezePage(page) {
       )
     );
   });
-  // site-cloner: land Web Animations API animations (Framer Motion, Motion One,
+  // pixeltwin: land Web Animations API animations (Framer Motion, Motion One,
   // GSAP in WAAPI mode) on their end state too: the CSS override above can't touch them.
   await page
     .evaluate(() => {

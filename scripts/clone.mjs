@@ -53,7 +53,7 @@ if (!m) {
   m = loadManifest();
 } else if (m.site && new URL(m.site).hostname !== host) {
   console.error(
-    `This repo is already cloning ${m.site}. One repo clones one site: start a fresh copy of site-cloner for ${host}.`,
+    `This repo is already cloning ${m.site}. One repo clones one site: start a fresh copy of pixeltwin for ${host}.`,
   );
   process.exit(1);
 }

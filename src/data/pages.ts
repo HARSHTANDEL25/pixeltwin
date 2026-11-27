@@ -14,7 +14,7 @@ export const pages: Record<string, PageEntry> = {
     slug: "home",
     seo: {
       title: "Site clone",
-      description: "Pixel-perfect clone built with site-cloner.",
+      description: "Pixel-perfect clone built with PixelTwin.",
     },
     sections: [],
   },

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Component cleanliness + data-driven gate (site-cloner).
+// Component cleanliness + data-driven gate (pixeltwin).
 // Cleanliness rules adapted from ericshang98/Perfect-Web-Clone core/gates/cleanliness.py (MIT);
 // data-driven rules are our own. Runs in `npm run check`.
 //

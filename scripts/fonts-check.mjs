@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Font parity proof (site-cloner). Computed `font-family` only says what was
+// Font parity proof (pixeltwin). Computed `font-family` only says what was
 // REQUESTED. This asks Chromium (CDP CSS.getPlatformFontsForNode) which font
 // file actually RENDERED each text element's glyphs, on the reference and on the
 // clone, and fails on any mismatch, including silent fallback to Arial for a

@@ -40,7 +40,7 @@ import { walkSections } from "./collectors.mjs";
 import { compactWalk, toLegacy, diffTrees } from "./walk-format.mjs";
 
 const args = parseArgs(process.argv.slice(2));
-applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (site-cloner)
+applyCaptureArgs(args); // --hide "sel,sel" / --accept-cookies (pixeltwin)
 const url = args._[0];
 const selectors = toList(args.selector);
 if (!url || !selectors.length) {

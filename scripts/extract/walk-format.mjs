@@ -18,7 +18,7 @@
 export const INHERITED_PROPS = [
   "fontSize", "fontWeight", "fontFamily", "lineHeight", "letterSpacing",
   "color", "textAlign", "textTransform", "whiteSpace", "cursor", "visibility",
-  // site-cloner: must mirror collectors.mjs INHERITED
+  // pixeltwin: must mirror collectors.mjs INHERITED
   "fontStyle", "fontStretch", "fontFeatureSettings", "fontVariationSettings", "fontVariantNumeric", "fontVariantLigatures", "fontVariantCaps", "fontKerning", "fontOpticalSizing", "webkitFontSmoothing", "textRendering", "textWrap", "wordSpacing", "textIndent", "textShadow", "hyphens", "wordBreak", "overflowWrap",
 ];
 const INHERITED = new Set(INHERITED_PROPS);

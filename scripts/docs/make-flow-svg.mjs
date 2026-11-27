@@ -99,7 +99,7 @@ const content = lane({
 });
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} 600" width="${W}" height="600" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<title id="t">How site-cloner works: full page or one component</title>
+<title id="t">How PixelTwin works: full page or one component</title>
 <desc id="d">Animated flow. Lane 1, full page: crawl, recon, foundation, one spec per section, parallel builders, QA gate for every section with a fidelity-fixer loop, report. Lane 2, one component: measure, spec, lint, build, register, QA gate, with loops back when lint or the gate fails.</desc>
 <style>
   :root { --bg:#ffffff; --panel:#f6f8fa; --line:#d0d7de; --fg:#1f2328; --muted:#59636e; --warn:#b35900; }
@@ -124,7 +124,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} 600" widt
 </style>
 <defs><marker id="arrow-warn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrowhead" d="M0,0 L10,5 L0,10 z"/></marker></defs>
 <rect class="bg" x="0" y="0" width="${W}" height="600" rx="14"/>
-<text class="head" x="20" y="36">site-cloner: URL in, pixel-perfect Next.js out</text>
+<text class="head" x="20" y="36">PixelTwin: URL in, pixel-perfect Next.js out</text>
 <text class="headsub" x="20" y="56">Scripts measure · agents build from a written spec · a scored gate decides when it's done · content stays out of components</text>
 ${build}
 <line class="divider" x1="20" y1="352" x2="${W - 20}" y2="352"/>

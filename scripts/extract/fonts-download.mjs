@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Download the reference site's exact font files (site-cloner).
+// Download the reference site's exact font files (pixeltwin).
 //
 // Reads docs/research/<host>/fonts.json (written by page.mjs) and downloads, for
 // every @font-face, the best web format (woff2 > woff > ttf/otf; eot skipped) into
