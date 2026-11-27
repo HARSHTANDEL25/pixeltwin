@@ -260,17 +260,22 @@ if (css) {
   delete cssOut.blockedCount;
   writeJson(`docs/research/${host}/css.json`, cssOut);
 }
-writeJson(`docs/research/${host}/responsive.json`, {
+// pixeltwin: MERGE into responsive.json. A one-section or one-page run used to overwrite it and
+// silently drop every other section (docs/knowledge/mistakes/…-single-section-extraction-overwrote-site-wide-json.md).
+const respPath = `docs/research/${host}/responsive.json`;
+const prevResp = existsSync(respPath) ? JSON.parse(readFileSync(respPath, "utf8")) : null;
+const keepResp = (prevResp?.sections || []).filter((p) => !sections.some((s) => s.name === p.name));
+writeJson(respPath, {
   ...meta,
   viewports: { phone: 390, ipad: 768, pc: 1440 },
-  sections: sections.map((s) => ({
+  sections: [...keepResp, ...sections.map((s) => ({
     selector: s.selector,
     name: s.name,
     phone: signatures.phone[s.selector],
     ipad: signatures.ipad[s.selector],
     pc: signatures.pc[s.selector],
     summary: summarizeResponsive(signatures, s.selector),
-  })),
+  }))],
 });
 for (const s of sections) {
   const walk = walks[s.selector];
@@ -315,7 +320,7 @@ const jobs = [];
 if (doDownload) {
   jobs.push(
     downloadAssets(assetsFound, { pool: 8 }).then((manifest) => {
-      writeJson(`docs/research/${host}/assets.json`, { ...meta, ...assetsFound, downloads: manifest });
+      writeJson(`docs/research/${host}/assets.json`, mergeAssets({ ...meta, ...assetsFound, downloads: manifest }));
       const ok = manifest.filter((m) => m.ok).length;
       const cached = manifest.filter((m) => m.cached).length;
       const fail = manifest.filter((m) => !m.ok).length;
@@ -323,7 +328,7 @@ if (doDownload) {
     })
   );
 } else {
-  writeJson(`docs/research/${host}/assets.json`, { ...meta, ...assetsFound, downloads: [] });
+  writeJson(`docs/research/${host}/assets.json`, mergeAssets({ ...meta, ...assetsFound, downloads: [] }));
 }
 
 if (doShots) {
@@ -376,3 +381,25 @@ console.log(
     2
   )
 );
+
+// pixeltwin: MERGE into assets.json (every page of a site shares one inventory). Array fields are
+// unioned by url/src (later run wins); scalar fields come from this run.
+function mergeAssets(next) {
+  const path = `docs/research/${host}/assets.json`;
+  if (!existsSync(path)) return next;
+  let prev;
+  try {
+    prev = JSON.parse(readFileSync(path, "utf8"));
+  } catch {
+    return next;
+  }
+  const out = { ...prev, ...next };
+  for (const [k, v] of Object.entries(next)) {
+    if (!Array.isArray(v) || !Array.isArray(prev[k])) continue;
+    const keyOf = (x) => (x && typeof x === "object" ? x.url || x.src || x.local || JSON.stringify(x) : String(x));
+    const map = new Map(prev[k].map((x) => [keyOf(x), x]));
+    for (const x of v) map.set(keyOf(x), x);
+    out[k] = [...map.values()];
+  }
+  return out;
+}

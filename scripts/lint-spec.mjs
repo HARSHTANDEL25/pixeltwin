@@ -16,7 +16,7 @@
 // grid, tabs, or captured states is past it. The linter cross-checks the walk
 // JSON when it can find it, so the tier can't be claimed to dodge rigor.
 import { readFileSync, statSync, readdirSync, existsSync } from "node:fs";
-import { join, basename, dirname, relative, isAbsolute } from "node:path";
+import { join, basename, dirname, relative, isAbsolute, sep } from "node:path";
 import { selfReport, findPage, findSection, advanceStage } from "./manifest-lib.mjs";
 import { walkNodes } from "./extract/walk-format.mjs";
 
@@ -156,14 +156,41 @@ for (const file of files) {
     // machine-quoted, not hand-written — they don't count against the
     // complexity budget, which exists to bound what a BUILDER has to reason
     // through, and markup is what the builder translates, not extra reasoning.
+    // Generated blocks (Visual Reference images, probe tables, instance lists) don't count either:
+    // they're measured data the builder looks up, not reasoning it has to hold.
     let inFence = false;
+    let inGenerated = false;
+    let inVisual = false;
     let bodyLines = 0;
     for (const line of body.split("\n")) {
+      if (/^## /.test(line)) inVisual = line.startsWith("## Visual Reference");
+      if (/<!-- (probe|instances):start/.test(line)) inGenerated = true;
+      if (/<!-- (probe|instances):end/.test(line) || /(probe|instances):end -->/.test(line)) {
+        inGenerated = false;
+        continue;
+      }
       if (/^```/.test(line.trim())) {
         inFence = !inFence;
         continue;
       }
-      if (!inFence) bodyLines++;
+      if (!inFence && !inGenerated && !inVisual) bodyLines++;
+    }
+
+    // Visual Reference: the spec must SHOW the component, so it alone is enough to build from.
+    const vIdx = body.indexOf("## Visual Reference");
+    if (vIdx === -1) {
+      errors.push(`Missing "## Visual Reference" (embedded screenshots). Run: node scripts/spec-visuals.mjs ${file}`);
+    } else {
+      const vEnd = body.indexOf("\n## ", vIdx + 5);
+      const vBody = body.slice(vIdx, vEnd === -1 ? undefined : vEnd);
+      const links = [...vBody.matchAll(/\]\(([^)\s]+\.(?:png|jpe?g|webp|svg|gif|avif))\)|src="([^"]+)"/g)].map((m) => m[1] || m[2]);
+      const dead = links.filter((l) => !existsSync(join(dirname(file), l)));
+      if (dead.length) errors.push(`Visual Reference links ${dead.length} missing file(s), e.g. ${dead[0]}. Re-capture, then re-run spec-visuals.mjs`);
+      // `viewports: pc` in frontmatter limits this to the widths where the part exists
+      const shownVps = meta.viewports ? meta.viewports.split(",").map((s) => s.trim()) : ["phone", "ipad", "pc"];
+      for (const vp of shownVps) {
+        if (!links.some((l) => new RegExp(`-${vp}\\.png$`).test(l))) errors.push(`Visual Reference has no full-res ${vp} screenshot (…-${vp}.png)`);
+      }
     }
     if (bodyLines > MAX_BODY_LINES) {
       errors.push(`Spec body is ${bodyLines} lines outside code fences (max ${MAX_BODY_LINES}). Complexity budget exceeded — SPLIT this section into smaller components.`);
@@ -224,7 +251,7 @@ for (const file of files) {
 function markSpecd(file) {
   const name = basename(file).replace(/\.spec\.md$/, "");
   const slug = basename(dirname(file));
-  const specPath = isAbsolute(file) ? relative(process.cwd(), file) : file;
+  const specPath = (isAbsolute(file) ? relative(process.cwd(), file) : file).split(sep).join("/"); // forward slashes on Windows too
   const reported = selfReport((m) => {
     let page = findPage(m, slug === "home" ? "/" : `/${slug}`);
     let sec = findSection(page, name);
