@@ -26,7 +26,8 @@
     "docs:flow": "node scripts/docs/make-flow-svg.mjs",
     "spec:visuals": "node scripts/spec-visuals.mjs",
     "shots:states": "node scripts/extract/state-shots.mjs",
-    "a11y": "node scripts/extract/a11y.mjs"
+    "a11y": "node scripts/extract/a11y.mjs",
+    "scorecard": "node scripts/scorecard.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -41,8 +42,10 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "chrome-launcher": "1.2.3",
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
+    "lighthouse": "13.6.0",
     "pixelmatch": "7.2.0",
     "playwright": "1.65.1",
     "pngjs": "^7.0.0",

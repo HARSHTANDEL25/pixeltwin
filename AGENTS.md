@@ -36,6 +36,7 @@ Background and reasoning:
   - `qa:interactions`: no inert controls
   - `qa:sections`: pixels, text and fonts for every manifest section of a route (`--checks diff,text,fonts,sweep` adds the width sweep)
   - `qa:sweep`: layout parity at every width from 320 to 1920px plus breakpoint edges, with failing ranges bisected to 1px (`docs/PIXEL_PERFECT.md` §1)
+- `npm run scorecard -- --original <url> [--clone <url>]` runs Lighthouse on both (mobile + desktop, median of 3) and writes a side-by-side JSON + HTML report to `docs/research/scorecard/`. It is a client-facing comparison, not part of the gate.
 - `npm run setup` installs Playwright Chromium once. The scripts also auto-install it on first run.
 - `npm run lint:specs` lints every component spec. `npm run clone:status` shows the pipeline manifest.
 

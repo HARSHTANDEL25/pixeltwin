@@ -58,6 +58,18 @@ A section is done when, at 390, 768 and 1440 against a production build (`npm ru
 
 Re-check a whole page with `npm run qa:sections -- --clone http://127.0.0.1:3100/`, or one component with `/qa-component <url> "<selector>" <name>`. A failing section goes to the `fidelity-fixer` agent (3 attempts). Thresholds are never loosened. What can't be fixed is reported as a named residual.
 
+## Scorecard: same site, but faster
+
+The gate proves the clone *looks* identical. The scorecard shows what the client gains: Lighthouse performance, accessibility, best practices and SEO for the original and the clone, side by side.
+
+```bash
+npm run build && npm run qa:serve     # serve the clone on 127.0.0.1:3100
+npm run scorecard -- --original https://example.com/ --clone http://127.0.0.1:3100/
+npm run scorecard -- --original https://example.com/                 # original only (clone not built yet)
+```
+
+It runs Lighthouse (pinned, on Playwright's Chromium) at the mobile and desktop presets, 3 runs per URL by default (`--runs 5` for more), and keeps the median of every score and metric: LCP, CLS, TBT, FCP, Speed Index, page weight and request count. Output is a JSON file and a self-contained HTML report in `docs/research/scorecard/` (or `--out <dir>`). A green difference means the clone is better. `--lh-reports` also saves each run's full Lighthouse report, and `--render <json>` rebuilds the HTML from a saved JSON without re-running. Numbers are lab data, so compare original and clone from the same report. Note that a clone served from `127.0.0.1` has no network latency to its own server, which flatters it a little: for a client-facing number, also score the clone deployed to a real host.
+
 ## How it works
 
 ```mermaid
