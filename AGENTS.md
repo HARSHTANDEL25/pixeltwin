@@ -34,7 +34,8 @@ Background and reasoning:
   - `qa:text`: text and line counts
   - `qa:fonts`: which font files actually rendered
   - `qa:interactions`: no inert controls
-  - `qa:sections`: pixels, text and fonts for every manifest section of a route
+  - `qa:sections`: pixels, text and fonts for every manifest section of a route (`--checks diff,text,fonts,sweep` adds the width sweep)
+  - `qa:sweep`: layout parity at every width from 320 to 1920px plus breakpoint edges, with failing ranges bisected to 1px (`docs/PIXEL_PERFECT.md` §1)
 - `npm run setup` installs Playwright Chromium once. The scripts also auto-install it on first run.
 - `npm run lint:specs` lints every component spec. `npm run clone:status` shows the pipeline manifest.
 

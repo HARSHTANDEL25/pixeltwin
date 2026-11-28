@@ -1,14 +1,16 @@
 #!/usr/bin/env node
 // Run the full per-section gate for every section of a manifest route:
 // diff.mjs (pixels), text-diff.mjs (text + line counts) and fonts-check.mjs (rendered files),
-// at all three viewports, with the right selector PAIR for each section:
+// at all three viewports, with the right selector PAIR for each section.
+// Opt-in: --checks diff,text,fonts,sweep adds sweep.mjs (layout parity at every width
+// from 320 to 1920px, not just the three gate viewports). It's slower, so it's off by default:
 //   reference: the manifest's CSS selector  ·  clone: [data-section=<name>]
 // (diff.mjs --route --triage reuses the reference selector on the clone, which can't match
 // our data-section markup, so its per-section rows show NOT CAPTURED.)
 //
 // Usage:
 //   node scripts/qa-sections.mjs --clone http://127.0.0.1:3100/ [--route /] [--only a,b] [--concurrency 3]
-//     [--checks diff,text,fonts] [--fresh-original]
+//     [--checks diff,text,fonts[,sweep]] [--fresh-original]
 // Writes docs/research/qa/summary-<route-slug>.json and records diff scores in the manifest
 // (stage qa_passed only when all three viewports pass every check).
 import { spawn } from "node:child_process";
@@ -60,10 +62,16 @@ async function qaSection(s) {
     const r = await run("scripts/fonts-check.mjs", base);
     result.fonts = { pass: r.code === 0, tail: r.out.trim().split("\n").slice(-4) };
   }
-  result.pass = ["diff", "text", "fonts"].every((c) => !checks.includes(c) || result[c]?.pass);
+  if (checks.includes("sweep")) {
+    const r = await run("scripts/sweep.mjs", ["--original", original, "--clone", cloneUrl, "--selector", s.selector, "--clone-selector", `[data-section=${s.name}]`, "--name", s.name]);
+    result.sweep = { pass: r.code === 0, untrusted: r.code === 3, lines: r.out.split("\n").filter((l) => /^\s+(✗|!)/.test(l)) };
+  }
+  result.pass = ["diff", "text", "fonts", "sweep"].every((c) => !checks.includes(c) || result[c]?.pass);
   const mark = (ok) => (ok === undefined ? "-" : ok ? "PASS" : "FAIL");
   const sc = result.scores ? Object.entries(result.scores).map(([k, v]) => `${k} ${v}%`).join(" · ") : "";
-  console.log(`${result.pass ? "✓" : "✗"} ${s.name.padEnd(22)} diff ${mark(result.diff?.pass)} · text ${mark(result.text?.pass)} · fonts ${mark(result.fonts?.pass)}  ${sc}`);
+  const sweepMark = checks.includes("sweep") ? ` · sweep ${result.sweep?.untrusted ? "UNTRUSTED" : mark(result.sweep?.pass)}` : "";
+  console.log(`${result.pass ? "✓" : "✗"} ${s.name.padEnd(22)} diff ${mark(result.diff?.pass)} · text ${mark(result.text?.pass)} · fonts ${mark(result.fonts?.pass)}${sweepMark}  ${sc}`);
+  for (const l of result.sweep && !result.sweep.pass ? result.sweep.lines : []) console.log(`    ${l.trim()}`);
   return result;
 }
 
@@ -83,7 +91,8 @@ for (const r of results) {
   const s = fp.sections.find((x) => x.name === r.name);
   if (!s) continue;
   if (r.scores) s.scores = { ...s.scores, ...r.scores };
-  if (r.pass && checks.length === 3) s.stage = "qa_passed";
+  if (r.pass && ["diff", "text", "fonts"].every((c) => checks.includes(c))) s.stage = "qa_passed";
+  if (r.sweep) s.sweep = r.sweep.untrusted ? "untrusted" : r.sweep.pass ? "pass" : "fail";
 }
 fresh.updatedAt = new Date().toISOString();
 writeFileSync("docs/research/manifest.json", JSON.stringify(fresh, null, 2) + "\n");

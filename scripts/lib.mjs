@@ -437,7 +437,7 @@ export async function settleLayout(page, { timeout = 3000, quietMs = 150 } = {})
 // snapshotting once so images inserted AFTER the call starts (late hydration,
 // lazy-load) are still waited on — which is what lets it run concurrently with
 // networkidle instead of after it.
-async function imagesSettled(page, { timeout = 4000 } = {}) {
+export async function imagesSettled(page, { timeout = 4000 } = {}) {
   await page
     .evaluate(async (timeout) => {
       const deadline = Date.now() + timeout;
@@ -576,14 +576,17 @@ export async function transitionMs(page, selector, { min = 150, max = 4000 } = {
 // scroll-revealed content screenshots at opacity 0 and QA penalizes a clone that
 // is actually correct. A near-zero duration with iteration-count 1 lands every
 // animation (including infinite spinners) on its final keyframe deterministically.
-export async function freezePage(page) {
+// Park every carousel on its first slide, on BOTH sides (see freezePage). Returns how many
+// reference (Slick) carousels it drove. Also used by sweep.mjs after every resize, because
+// Slick re-initialises at its responsive breakpoints and restarts autoplay.
+export async function parkCarousels(page) {
   // pixeltwin: park every carousel on its first slide before freezing, on BOTH sides.
   // Autoplaying carousels (isuzuute hero: Slick, 5s) otherwise land on whatever slide the
   // timer reached during load + autoScroll, which makes the capture non-deterministic.
   // Reference: jQuery Slick API (pause, then jump to 0 without animating).
   // Clone: carousel leaves listen for the `qa:carousel-reset` window event (pause + jump to 0).
   // This changes WHEN we capture, not what is compared: both sides show their slide 0.
-  const parked = await page
+  return page
     .evaluate(() => {
       let n = 0;
       const $ = window.jQuery;
@@ -601,6 +604,12 @@ export async function freezePage(page) {
       return n;
     })
     .catch(() => 0);
+}
+
+// `clocks: false` keeps the page's timers, rAF and ResizeObserver running (sweep.mjs
+// resizes the page after freezing, and resize handlers need them).
+export async function freezePage(page, { clocks = true } = {}) {
+  const parked = await parkCarousels(page);
   // Slick's adaptiveHeight animates the list height over 500ms (jQuery animate, not CSS),
   // which the CSS override below can't skip. Let it finish.
   // The clone side needs a moment for React to apply the reset event's state update.
@@ -649,6 +658,7 @@ export async function freezePage(page) {
       }
     })
     .catch(() => {});
+  if (!clocks) return;
   // Stop the page's clocks LAST (adapted from dittu bridge/browser/freeze.js, MIT):
   // setInterval carousels, rAF loops and GSAP tickers can't advance between the
   // reference and clone captures. Originals are kept on window.__qaTimers.

@@ -10,7 +10,7 @@
 // Usage:
 //   node scripts/compare.mjs --original <url> --clone <url> --selector "css"
 //     [--clone-selector "css"]      when the clone uses different hooks
-//     [--viewport pc|ipad|phone|all|pc,phone]   default pc
+//     [--viewport pc|ipad|phone|all|pc,phone|1100]   default pc; a number = width in px
 //     [--tolerance 1]               suppress px diffs ≤ this (subpixel noise)
 //     [--depth 5]
 //
@@ -44,7 +44,10 @@ const tolerance = args.tolerance !== undefined ? Number(args.tolerance) : 0.25;
 const depth = Number(args.depth ?? 5);
 const name = args.name || slugify(selector);
 const vpArg = !args.viewport || args.viewport === true ? "pc" : String(args.viewport);
-const vpNames = vpArg === "all" ? ["pc", "ipad", "phone"] : vpArg.split(",").map((s) => s.trim()).filter((v) => VIEWPORTS[v]);
+// A bare number is a width in px (sweep.mjs prints these for failing ranges), with the
+// sweep's height for that band: phone 844, iPad 1024, desktop 900.
+const vpOf = (v) => VIEWPORTS[v] || (/^\d+$/.test(v) ? { width: +v, height: +v < 768 ? 844 : +v < 1024 ? 1024 : 900 } : null);
+const vpNames = vpArg === "all" ? ["pc", "ipad", "phone"] : vpArg.split(",").map((s) => s.trim()).filter((v) => vpOf(v));
 
 const GEOMETRY = new Set([
   "width","height","maxWidth","minWidth","maxHeight","minHeight","aspectRatio",
@@ -105,8 +108,8 @@ let anyDiff = false;
 
 for (const vp of vpNames) {
   const [orig, clone] = await Promise.all([
-    walkOne(args.original, selector, VIEWPORTS[vp]),
-    walkOne(args.clone, cloneSelector, VIEWPORTS[vp]),
+    walkOne(args.original, selector, vpOf(vp)),
+    walkOne(args.clone, cloneSelector, vpOf(vp)),
   ]);
   if (orig?.error || clone?.error) {
     console.error(`[${vp}] ${orig?.error ? `original: ${orig.error}` : ""} ${clone?.error ? `clone: ${clone.error}` : ""}`.trim());

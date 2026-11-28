@@ -23,7 +23,26 @@ Supporting gates:
 | `fonts-check.mjs` | the **rendered** font files, weights and styles are identical (CDP `getPlatformFontsForNode`), catching silent fallback for a missing weight or unicode-range |
 | `text-diff.mjs` | identical visible text **and identical line counts** per text element, the earliest signal of any typography drift |
 | `interactions.mjs` | every `[data-qa-interaction]` control changes something observable. Inert look-alikes fail |
+| `sweep.mjs` (opt-in) | layout parity at **every width from 320 to 1920px**, not just the three gate viewports. See below |
 | `lint-components.mjs` | no `<style>`, no inline-CSS dumps, no `dangerouslySetInnerHTML`, no hard-coded copy, alt text or remote URLs |
+
+### Between the viewports: `sweep.mjs`
+
+The pixel gate scores 390, 768 and 1440. A clone can pass all three and still be wrong at 1100px: `md:` (768) where the reference switches at 769, a `clamp()` with a different slope, a column count that changes at the wrong width. `npm run qa:sweep` finds those ranges:
+
+- Each side loads once and is resized through a 40px grid from 320 to 1920px, plus both sides of every breakpoint edge (the reference's `css.json` plus every stylesheet either page lets it read, which includes all of the clone's own).
+- At each width it records every **visible word and media box** inside the section root, relative to the root. Words are aligned by text and media by file name, so different markup on the two sides doesn't matter.
+- A width fails on: visible on one side only · root width >0.5px off or height >1px off · a word or media box off by more than `--tolerance` (1px) · a **wrap difference** (two words share a line on one side only) · a word or media item visible on one side only.
+- Every pass/fail boundary is **bisected to 1px**, so the report reads `✗ 769–991px @840: height 556 vs 515 …`, followed by the first moved word.
+- **Trust check:** afterwards, both sides are reloaded fresh at 390/768/1440 and compared with their own resized layout. If a site chooses its layout in JS at load time only, resizing can't reproduce it, and the sweep exits 3 (`UNTRUSTED`). Re-run with `--reload`, which loads each width fresh (slow, exact).
+
+```bash
+node scripts/sweep.mjs --original <url> --clone http://127.0.0.1:3100/ --selector "<ref css>" --clone-selector "[data-section=<name>]" --name <name>
+node scripts/sweep.mjs --clone http://127.0.0.1:3100/ --route / [--only a,b]        # every section, one load per side
+node scripts/qa-sections.mjs --clone http://127.0.0.1:3100/ --checks diff,text,fonts,sweep
+```
+
+It measures **geometry, not pixels**: colours, image bytes and anti-aliasing stay the pixel gate's job. Run it once a section passes at the three gate widths. Exit codes: 0 pass · 1 a range fails · 3 untrusted or infrastructure error. Details: `docs/research/qa/sweep-<name>.json`.
 
 **Order:** fonts, then text and line counts, then pixels, then interactions. A downstream score never overrides an upstream failure (Perfect-Web-Clone's gate order). Never loosen a threshold or add a `--hide` to make something pass. A residual is reported instead.
 
