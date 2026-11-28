@@ -10,7 +10,8 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #000000;
+  /* body colour, tokens.json → typography.body */
+  --foreground: #494949;
 
   /* Rendering parity (fonts.json → rendering). Defaults = browser defaults. */
   --ref-line-height: normal;
@@ -21,6 +22,27 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --font-rift-demi: var(--ff-rift-demi), sans-serif;
+  --font-rift-bold: var(--ff-rift-bold), sans-serif;
+  --font-aktiv: var(--ff-aktiv-grotesk), sans-serif;
+}
+
+/* isuzuute.com.au palette (tokens.json colours/backgrounds, css.json button rules). */
+@theme {
+  --color-isuzu-red: #c21300; /* .btn-primary / red bands */
+  --color-isuzu-red-dark: #8e0e00; /* .btn-primary:hover */
+  --color-isuzu-link: #ff0000; /* a */
+  --color-ink: #282828; /* headings, .btn-secondary */
+  --color-ink-hover: #303030; /* .btn-secondary:hover */
+  --color-muted: #767676;
+  --color-panel: #eeeeee; /* grey bands (buying tools) */
+  --color-panel-alt: #f0f0f0;
+  --color-line: #d0d0d0;
+  /* Verdict colours: not from the site (it has no status palette). AA on white. */
+  --color-verdict-yes: #1d7a35;
+  --color-verdict-tight: #a35200;
+  --color-verdict-no: #c21300;
+  --color-verdict-unknown: #54565a;
 }
 
 /*
@@ -30,9 +52,9 @@
  */
 @theme {
   --breakpoint-sm: 640px;
-  --breakpoint-md: 768px;
-  --breakpoint-lg: 1024px;
-  --breakpoint-xl: 1280px;
+  --breakpoint-md: 768px; /* site: min-width:768px */
+  --breakpoint-lg: 992px; /* site: min-width:992px (its main desktop query) */
+  --breakpoint-xl: 1200px; /* site: min-width:1200px */
   --breakpoint-2xl: 1536px;
 }
 
@@ -47,5 +69,9 @@
   body {
     background: var(--background);
     color: var(--foreground);
+    /* tokens.json → typography.body: aktiv_grotesk 16px/24px */
+    font-family: var(--ff-aktiv-grotesk), sans-serif;
+    font-size: 16px;
+    line-height: 24px;
   }
 }

@@ -1,0 +1,110 @@
+[
+  {
+    "width": 390,
+    "state": "yes",
+    "type": "boat",
+    "mass": "1800",
+    "braked": true,
+    "towball": "",
+    "tray": "100",
+    "occupants": "2",
+    "status": "Of 21 D-MAX models, 21 can tow it with room to spare.",
+    "file": "docs/research/tow-calculator/yes-390.png"
+  },
+  {
+    "width": 390,
+    "state": "tight",
+    "type": "caravan",
+    "mass": "3300",
+    "braked": true,
+    "towball": "",
+    "tray": "",
+    "occupants": "2",
+    "status": "Of 21 D-MAX models, 21 can tow it but are close to a limit.",
+    "file": "docs/research/tow-calculator/tight-390.png"
+  },
+  {
+    "width": 390,
+    "state": "no",
+    "type": "caravan",
+    "mass": "3500",
+    "braked": true,
+    "towball": "350",
+    "tray": "300",
+    "occupants": "4",
+    "status": "Of 21 D-MAX models, 5 can tow it but are close to a limit and 16 can’t tow it.",
+    "file": "docs/research/tow-calculator/no-390.png"
+  },
+  {
+    "width": 768,
+    "state": "yes",
+    "type": "boat",
+    "mass": "1800",
+    "braked": true,
+    "towball": "",
+    "tray": "100",
+    "occupants": "2",
+    "status": "Of 21 D-MAX models, 21 can tow it with room to spare.",
+    "file": "docs/research/tow-calculator/yes-768.png"
+  },
+  {
+    "width": 768,
+    "state": "tight",
+    "type": "caravan",
+    "mass": "3300",
+    "braked": true,
+    "towball": "",
+    "tray": "",
+    "occupants": "2",
+    "status": "Of 21 D-MAX models, 21 can tow it but are close to a limit.",
+    "file": "docs/research/tow-calculator/tight-768.png"
+  },
+  {
+    "width": 768,
+    "state": "no",
+    "type": "caravan",
+    "mass": "3500",
+    "braked": true,
+    "towball": "350",
+    "tray": "300",
+    "occupants": "4",
+    "status": "Of 21 D-MAX models, 5 can tow it but are close to a limit and 16 can’t tow it.",
+    "file": "docs/research/tow-calculator/no-768.png"
+  },
+  {
+    "width": 1440,
+    "state": "yes",
+    "type": "boat",
+    "mass": "1800",
+    "braked": true,
+    "towball": "",
+    "tray": "100",
+    "occupants": "2",
+    "status": "Of 21 D-MAX models, 21 can tow it with room to spare.",
+    "file": "docs/research/tow-calculator/yes-1440.png"
+  },
+  {
+    "width": 1440,
+    "state": "tight",
+    "type": "caravan",
+    "mass": "3300",
+    "braked": true,
+    "towball": "",
+    "tray": "",
+    "occupants": "2",
+    "status": "Of 21 D-MAX models, 21 can tow it but are close to a limit.",
+    "file": "docs/research/tow-calculator/tight-1440.png"
+  },
+  {
+    "width": 1440,
+    "state": "no",
+    "type": "caravan",
+    "mass": "3500",
+    "braked": true,
+    "towball": "350",
+    "tray": "300",
+    "occupants": "4",
+    "status": "Of 21 D-MAX models, 5 can tow it but are close to a limit and 16 can’t tow it.",
+    "file": "docs/research/tow-calculator/no-1440.png"
+  }
+]

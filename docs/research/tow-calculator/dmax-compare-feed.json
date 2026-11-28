@@ -1,0 +1,679 @@
+{
+  "pageUrl": "https://www.isuzuute.com.au/d-max/compare-models",
+  "feedUrl": "https://www.isuzuute.com.au/isuzuapi/CompareAPI/GetCompareModelData?dataSourceId=%7B81CA9928-D04D-49F8-A264-48A6F77D7072%7D",
+  "readOn": "2026-11-29",
+  "variants": [
+    {
+      "name": "4x4 BLADE Crew Cab Ute",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "2199"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "901"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 X-TERRAIN Crew Cab Ute",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "2170"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "930"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 LS-U+ Crew Cab Ute",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "2105"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "995"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 LS-U Crew Cab Ute",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "2105"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "995"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 LS-U Crew Cab Chassis",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1960"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1140"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 X-RIDER Crew Cab Ute",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "2060"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1040"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 X-RIDER Crew Cab Ute (2.2L)",
+      "engine": "2.2L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "2010"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1090"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 SX Crew Cab Ute",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "2035"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1065"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 SX Crew Cab Ute (2.2L)",
+      "engine": "2.2L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1980"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1120"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 SX Crew Cab Chassis",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1915"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1185"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 SX Crew Cab Chassis (2.2L)",
+      "engine": "2.2L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1860"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1240"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 SX Space Cab Chassis",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1860"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1240"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x4 SX Single Cab Chassis",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,100"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "6,000"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1790"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1310"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x2 LS-U Crew Cab Ute - High Ride",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,000"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "5,850"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "2015"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "985"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x2 SX Crew Cab Ute - High Ride",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,000"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "5,850"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1950"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1050"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x2 SX Crew Cab Ute (2.2L) - High Ride",
+      "engine": "2.2L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,000"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "5,850"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1895"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1105"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x2 SX Crew Cab Chassis - High Ride",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,000"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "5,850"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1825"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1175"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x2 SX Crew Cab Chassis (2.2L) - High Ride",
+      "engine": "2.2L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,000"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "5,850"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1775"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1225"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x2 SX Space Cab Chassis - High Ride",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,000"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "5,850"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1775"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1225"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x2 SX Single Cab Chassis - High Ride",
+      "engine": "3.0L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,000"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "5,850"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1700"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1300"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    },
+    {
+      "name": "4x2 SX Single Cab Chassis (2.2L) - High Ride",
+      "engine": "2.2L",
+      "unbrakedTowing": {
+        "feature": "Maximum towing mass - non-braked trailer (kg)",
+        "value": "750"
+      },
+      "brakedTowing": {
+        "feature": "Maximum towing mass - braked trailer (kg)",
+        "value": "3,500"
+      },
+      "gvm": {
+        "feature": "Gross Vehicle Mass (GVM) (kg)",
+        "value": "3,000"
+      },
+      "gcm": {
+        "feature": "Gross Combination Mass (GCM) (kg)",
+        "value": "5,850"
+      },
+      "kerbWeight": {
+        "feature": "Kerb Weight<sup>^</sup>",
+        "value": "1650"
+      },
+      "payload": {
+        "feature": "Payload<sup>~ </sup>",
+        "value": "1350"
+      },
+      "towballDownload": {
+        "feature": "Maximum tow ball download (when fitted w/ genuine Isuzu UTE tow kit) (kg)",
+        "value": "350"
+      }
+    }
+  ]
+}

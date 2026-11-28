@@ -11,7 +11,8 @@
     "clone": "node scripts/clone.mjs",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "check": "npm run lint && npm run lint:components && npm run typecheck && npm run build",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"src/**/*.test.ts\"",
+    "check": "npm run lint && npm run lint:components && npm run typecheck && npm test && npm run build",
     "setup": "playwright install chromium",
     "lint:specs": "node scripts/lint-spec.mjs docs/research/components",
     "clone:status": "node scripts/manifest.mjs status",
@@ -26,7 +27,8 @@
     "docs:flow": "node scripts/docs/make-flow-svg.mjs",
     "spec:visuals": "node scripts/spec-visuals.mjs",
     "shots:states": "node scripts/extract/state-shots.mjs",
-    "a11y": "node scripts/extract/a11y.mjs"
+    "a11y": "node scripts/extract/a11y.mjs",
+    "tow:specs": "node scripts/tow/fetch-dmax-specs.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
