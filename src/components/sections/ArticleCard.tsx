@@ -49,6 +49,7 @@ export function ArticleCard({ card, current, next, tabIndex, qaControlled }: Pro
         alt={image.alt}
         width={image.width}
         height={image.height}
+        data-defer=""
         draggable={false}
         className={cn(
           "block aspect-[1.25] h-auto w-full object-cover transition-[aspect-ratio] duration-300 ease-isz",

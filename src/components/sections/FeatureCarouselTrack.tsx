@@ -232,7 +232,7 @@ export function FeatureCarouselTrack({ slides }: { slides: FeatureSplitEntry[] }
                   active={ready && logical(p) === index}
                   clone={clone}
                   className="shrink-0"
-                  imageLoading="eager"
+                  imageLoading="deferred"
                   qaControlled={qa}
                 />
               );

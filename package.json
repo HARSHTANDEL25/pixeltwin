@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/optimize-images.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/optimize-images.mjs",
     "build": "next build",
     "start": "next start",
     "discover": "node scripts/discover.mjs",
@@ -27,7 +29,8 @@
     "spec:visuals": "node scripts/spec-visuals.mjs",
     "shots:states": "node scripts/extract/state-shots.mjs",
     "a11y": "node scripts/extract/a11y.mjs",
-    "scorecard": "node scripts/scorecard.mjs"
+    "scorecard": "node scripts/scorecard.mjs",
+    "images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -49,6 +52,7 @@
     "pixelmatch": "7.2.0",
     "playwright": "1.65.1",
     "pngjs": "^7.0.0",
+    "sharp": "0.35.5",
     "tailwindcss": "^4",
     "typescript": "^5"
   },

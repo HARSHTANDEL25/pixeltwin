@@ -121,7 +121,8 @@ export function VehiclePanel({ item, backLabel }: { item: NavItem; backLabel: st
                   alt={image.alt}
                   width={image.width}
                   height={image.height}
-                  loading="eager"
+                  loading="lazy"
+                  data-defer=""
                   className={cn(
                     "mt-[60px] block h-auto opacity-0 group-not-data-[state=closed]/item:animate-slideinvehicle group-not-data-[state=closed]/item:[animation-delay:200ms]",
                     item.panelImageSize === "large" ? "w-[480px]" : "w-[460px]",

@@ -48,8 +48,11 @@ export type FeatureSlideProps = {
   clone?: boolean;
   /** Extra classes on the slide root (carousel: `shrink-0`). */
   className?: string;
-  /** Image loading strategy (carousel slides off-screen load eagerly so a slide change never flashes). */
-  imageLoading?: "eager" | "lazy";
+  /**
+   * "deferred": carousel slides parked off-screen in the track. Lazy, plus `data-defer` so
+   * DeferredImages loads them once the section nears the viewport (a slide change never flashes).
+   */
+  imageLoading?: "lazy" | "deferred";
   /** QA hook: `data-qa-controlled` on the slide root. */
   qaControlled?: string;
 };
@@ -121,7 +124,8 @@ export function FeatureSlide({ entry, active, clone, className, imageLoading, qa
         alt={image.alt}
         width={image.width}
         height={image.height}
-        loading={imageLoading}
+        loading="lazy"
+        data-defer={imageLoading === "deferred" ? "" : undefined}
         className="hidden size-full object-cover align-middle md:absolute md:top-0 md:left-0 md:block"
       />
       <Image
@@ -129,7 +133,8 @@ export function FeatureSlide({ entry, active, clone, className, imageLoading, qa
         alt={imageMobile.alt}
         width={imageMobile.width}
         height={imageMobile.height}
-        loading={imageLoading}
+        loading="lazy"
+        data-defer={imageLoading === "deferred" ? "" : undefined}
         className="block aspect-[1.25] size-full object-cover align-middle md:hidden"
       />
 

@@ -51,10 +51,13 @@ export const aktivGroteskBold = localFont({
 });
 
 // Declared 400 normal by the reference; the file is Montserrat Black Italic (see above).
+// Not preloaded: only the feature-carousel headings use it, well below the fold, and an 89 KB
+// preload would compete with the LCP hero image.
 export const montserrat = localFont({
   src: [{ path: "../../public/fonts/montserrat-400-normal.woff2", weight: "400", style: "normal" }],
   variable: "--font-montserrat-face",
   display: "swap",
+  preload: false,
   adjustFontFallback: false,
 });
 

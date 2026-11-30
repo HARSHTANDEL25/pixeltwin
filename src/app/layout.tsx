@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { SiteFooter } from "@/components/sections/SiteFooter";
 import { SiteHeader } from "@/components/sections/SiteHeader";
+import { DeferredImages } from "@/components/ui/DeferredImages";
 import { getFooter, getNavigation } from "@/lib/content";
 import { fontVariables } from "./fonts";
 import "./globals.css";
@@ -32,6 +33,7 @@ export default async function RootLayout({
         <SiteHeader {...navigation} />
         {children}
         <SiteFooter {...footer} />
+        <DeferredImages />
       </body>
     </html>
   );

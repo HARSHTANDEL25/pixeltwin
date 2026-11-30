@@ -52,7 +52,9 @@ export function HeroCarouselSlide({ slide, priority = false }: { slide: HeroSlid
     width: image.width,
     height: image.height,
     alt: image.alt,
-    loading: "eager",
+    // Slide 0 is the LCP image. Every other slide (and clone) waits for DeferredImages, which loads
+    // them right after window.load, so autoplay never reveals an empty slide.
+    loading: priority ? "eager" : "lazy",
     fetchPriority: priority ? "high" : undefined,
   });
 
@@ -62,7 +64,7 @@ export function HeroCarouselSlide({ slide, priority = false }: { slide: HeroSlid
         <picture className="block w-full">
           <source media="(max-width: 767px)" srcSet={srcOf(imageMobile, imageMobile.alt)} />
           <source media="(max-width: 992px)" srcSet={srcOf(imageTablet, imageTablet.alt)} />
-          <img {...imgProps} alt={image.alt} className="block h-full w-full object-cover object-[50%_50%]" />
+          <img {...imgProps} data-defer={priority ? undefined : ""} alt={image.alt} className="block h-full w-full object-cover object-[50%_50%]" />
         </picture>
       </div>
       <div className="relative z-[3] h-auto bg-isz-grey-band md:absolute md:inset-0 md:flex md:w-full md:flex-col md:bg-transparent">
