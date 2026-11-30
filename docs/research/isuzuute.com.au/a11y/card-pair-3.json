@@ -1,0 +1,222 @@
+{
+  "landmark": {
+    "tag": "section",
+    "role": "",
+    "label": "",
+    "roledescription": ""
+  },
+  "headings": [],
+  "interactive": [
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "",
+      "aria": "",
+      "tabindex": null,
+      "href": "/finance",
+      "w": 705,
+      "h": 359,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Discover Isuzu UTE Finance",
+      "aria": "",
+      "tabindex": null,
+      "href": "/finance",
+      "w": 287,
+      "h": 42,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "FIND OUT MORE",
+      "aria": "",
+      "tabindex": null,
+      "href": "/finance",
+      "w": 110,
+      "h": 21,
+      "small": true,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Find Out More",
+      "aria": "",
+      "tabindex": null,
+      "href": "/finance",
+      "w": 0,
+      "h": 0,
+      "small": false,
+      "visible": false,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "",
+      "aria": "",
+      "tabindex": null,
+      "href": "/insurance",
+      "w": 705,
+      "h": 359,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Discover Isuzu UTE Insurance",
+      "aria": "",
+      "tabindex": null,
+      "href": "/insurance",
+      "w": 315,
+      "h": 42,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "FIND OUT MORE",
+      "aria": "",
+      "tabindex": null,
+      "href": "/insurance",
+      "w": 110,
+      "h": 21,
+      "small": true,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Find Out More",
+      "aria": "",
+      "tabindex": null,
+      "href": "/insurance",
+      "w": 0,
+      "h": 0,
+      "small": false,
+      "visible": false,
+      "nested": false
+    }
+  ],
+  "images": [
+    {
+      "src": "",
+      "alt": "",
+      "visible": false
+    },
+    {
+      "src": "finance-card-pair-2.jpg",
+      "alt": "",
+      "visible": true
+    },
+    {
+      "src": "",
+      "alt": "",
+      "visible": false
+    },
+    {
+      "src": "insurance-card-pair.jpg",
+      "alt": "",
+      "visible": true
+    }
+  ],
+  "svgs": [],
+  "bgImages": 0,
+  "contrast": [
+    {
+      "text": "Discover Isuzu UTE Finance",
+      "color": "rgb(40, 40, 40)",
+      "bg": "rgb(238, 238, 238)",
+      "size": "30px",
+      "ratio": 12.71,
+      "need": 3,
+      "fail": false
+    },
+    {
+      "text": "Find Out More",
+      "color": "rgb(40, 40, 40)",
+      "bg": "rgb(238, 238, 238)",
+      "size": "18px",
+      "ratio": 12.71,
+      "need": 4.5,
+      "fail": false
+    }
+  ],
+  "motion": {
+    "animated": false,
+    "transitions": true,
+    "autoplayCarousel": false,
+    "video": false
+  },
+  "tabOrder": [
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "Discover Isuzu UTE Finance",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "FIND OUT MORE",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "Discover Isuzu UTE Insurance",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "FIND OUT MORE",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    }
+  ],
+  "smallTargetsPhone": [
+    "link \"FIND OUT MORE\" 110×18",
+    "link \"FIND OUT MORE\" 110×18"
+  ],
+  "siteHasReducedMotionRules": false,
+  "section": "card-pair-3",
+  "route": "/"
+}

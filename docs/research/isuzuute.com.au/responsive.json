@@ -1,12 +1,835 @@
 {
   "url": "https://www.isuzuute.com.au",
-  "generatedAt": "2026-11-27T09:56:10.313Z",
+  "generatedAt": "2026-11-30T08:15:58.959Z",
   "viewports": {
     "phone": 390,
     "ipad": 768,
     "pc": 1440
   },
   "sections": [
+    {
+      "selector": "div.iua-nav",
+      "name": "site-header",
+      "phone": {
+        "width": 390,
+        "height": 73,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 3,
+        "visibleChildCount": 1,
+        "hiddenChildren": 2,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 73
+      },
+      "ipad": {
+        "width": 768,
+        "height": 73,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 3,
+        "visibleChildCount": 1,
+        "hiddenChildren": 2,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 73
+      },
+      "pc": {
+        "width": 1440,
+        "height": 73,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 3,
+          "itemCount": 3,
+          "gap": "normal"
+        },
+        "childCount": 3,
+        "visibleChildCount": 2,
+        "hiddenChildren": 1,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 73
+      },
+      "summary": {
+        "changes": [
+          "columns: 3 (pc) → 2 (phone)",
+          "visible children: 2 (pc) → 1 (phone)",
+          "hidden children: 1 (pc) → 2 (phone)"
+        ],
+        "ipadBehavior": "ipad matches phone layout"
+      }
+    },
+    {
+      "selector": "section.container-fluid",
+      "name": "hero-carousel",
+      "phone": {
+        "width": 390,
+        "height": 526,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 11,
+          "itemCount": 11,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "45px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 526
+      },
+      "ipad": {
+        "width": 768,
+        "height": 530,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 11,
+          "itemCount": 11,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "60px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 530
+      },
+      "pc": {
+        "width": 1440,
+        "height": 660,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 11,
+          "itemCount": 11,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "90px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 660
+      },
+      "summary": {
+        "changes": [
+          "heading size: 90px (pc) → 45px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "section#unlockyouradventure",
+      "name": "choose-your-vehicle",
+      "phone": {
+        "width": 390,
+        "height": 486,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 3,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 485.94
+      },
+      "ipad": {
+        "width": 768,
+        "height": 548,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 3,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "48px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 548.28
+      },
+      "pc": {
+        "width": 1440,
+        "height": 723,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 3,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "70px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 723
+      },
+      "summary": {
+        "changes": [
+          "heading size: 70px (pc) → 30px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "div.ch-buying-tools",
+      "name": "buying-tools",
+      "phone": {
+        "width": 390,
+        "height": 368,
+        "display": "inline-block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 4,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "32px / 32px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 368.19
+      },
+      "ipad": {
+        "width": 768,
+        "height": 216,
+        "display": "inline-block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 4,
+          "itemCount": 4,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "32px / 32px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 215.59
+      },
+      "pc": {
+        "width": 1440,
+        "height": 216,
+        "display": "inline-block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 4,
+          "itemCount": 4,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "32px / 32px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 215.59
+      },
+      "summary": {
+        "changes": [
+          "columns: 4 (pc) → 2 (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "section.theme-light--bg",
+      "name": "feature-carousel",
+      "phone": {
+        "width": 390,
+        "height": 654,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "column",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 654
+      },
+      "ipad": {
+        "width": 768,
+        "height": 598,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 598
+      },
+      "pc": {
+        "width": 1440,
+        "height": 602,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "48px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 602
+      },
+      "summary": {
+        "changes": [
+          "flex direction: row (pc) → column (phone)",
+          "heading size: 48px (pc) → 30px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(11) > :nth-child(1)",
+      "name": "feature-carousel-2",
+      "phone": {
+        "width": 390,
+        "height": 684,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 7,
+          "itemCount": 7,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 684
+      },
+      "ipad": {
+        "width": 768,
+        "height": 730,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 7,
+          "itemCount": 7,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 730
+      },
+      "pc": {
+        "width": 1440,
+        "height": 698,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 7,
+          "itemCount": 7,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "48px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 698
+      },
+      "summary": {
+        "changes": [
+          "heading size: 48px (pc) → 30px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "section#partnerships",
+      "name": "range-page-title",
+      "phone": {
+        "width": 390,
+        "height": 99,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 99
+      },
+      "ipad": {
+        "width": 768,
+        "height": 99,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 99
+      },
+      "pc": {
+        "width": 1440,
+        "height": 117,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "48px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 117
+      },
+      "summary": {
+        "changes": [
+          "heading size: 48px (pc) → 30px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "section#financeampinsurance",
+      "name": "range-page-title-2",
+      "phone": {
+        "width": 390,
+        "height": 99,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 99
+      },
+      "ipad": {
+        "width": 768,
+        "height": 99,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 99
+      },
+      "pc": {
+        "width": 1440,
+        "height": 117,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "48px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 117
+      },
+      "summary": {
+        "changes": [
+          "heading size: 48px (pc) → 30px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "section#latestnewsstories",
+      "name": "range-page-title-3",
+      "phone": {
+        "width": 390,
+        "height": 99,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 99
+      },
+      "ipad": {
+        "width": 768,
+        "height": 99,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 99
+      },
+      "pc": {
+        "width": 1440,
+        "height": 117,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "48px",
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 117
+      },
+      "summary": {
+        "changes": [
+          "heading size: 48px (pc) → 30px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "div.ch-sticky-cta",
+      "name": "sticky-cta",
+      "phone": {
+        "width": 390,
+        "height": 78,
+        "display": "grid",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "grid",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": 2,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "12px"
+        },
+        "childCount": 2,
+        "visibleChildCount": 2,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "16px / 16px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 77.8
+      },
+      "ipad": {
+        "width": 346,
+        "height": 76,
+        "display": "grid",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "grid",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": 2,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "12px"
+        },
+        "childCount": 2,
+        "visibleChildCount": 2,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "16px / 16px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 345.72,
+        "exactHeight": 76
+      },
+      "pc": {
+        "width": 346,
+        "height": 76,
+        "display": "grid",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "grid",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": 2,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "12px"
+        },
+        "childCount": 2,
+        "visibleChildCount": 2,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "16px / 16px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 345.72,
+        "exactHeight": 76
+      },
+      "summary": {
+        "changes": [
+          "no layout change across viewports"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
     {
       "selector": "section.card-pair",
       "name": "card-pair",
@@ -251,6 +1074,252 @@
           "columns: 2 (pc) → 1 (phone)"
         ],
         "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1)",
+      "name": "card-carousel",
+      "phone": {
+        "width": 390,
+        "height": 662,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 9,
+          "itemCount": 9,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 662.39
+      },
+      "ipad": {
+        "width": 768,
+        "height": 659,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 9,
+          "itemCount": 9,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 659.19
+      },
+      "pc": {
+        "width": 1440,
+        "height": 688,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 9,
+          "itemCount": 9,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 688.39
+      },
+      "summary": {
+        "changes": [
+          "no layout change across viewports"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "section#anchorBuyingTool",
+      "name": "anchor-buying-tool",
+      "phone": {
+        "width": 390,
+        "height": 360,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": null,
+          "itemCount": 1,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "30px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 360
+      },
+      "ipad": {
+        "width": 768,
+        "height": 365,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 4,
+          "itemCount": 4,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "48px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 365
+      },
+      "pc": {
+        "width": 1440,
+        "height": 365,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 4,
+          "itemCount": 4,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "48px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 365
+      },
+      "summary": {
+        "changes": [
+          "heading size: 48px (pc) → 30px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+      "name": "site-footer",
+      "phone": {
+        "width": 390,
+        "height": 379,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 379
+      },
+      "ipad": {
+        "width": 768,
+        "height": 355,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 355
+      },
+      "pc": {
+        "width": 1440,
+        "height": 753,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 5,
+          "itemCount": 5,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 753
+      },
+      "summary": {
+        "changes": [
+          "columns: 5 (pc) → 1 (phone)"
+        ],
+        "ipadBehavior": "ipad matches phone layout"
       }
     }
   ]

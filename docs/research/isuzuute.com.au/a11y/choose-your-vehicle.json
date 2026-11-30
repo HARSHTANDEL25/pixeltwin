@@ -1,0 +1,162 @@
+{
+  "landmark": {
+    "tag": "section",
+    "role": "",
+    "label": "",
+    "roledescription": ""
+  },
+  "headings": [
+    {
+      "level": "2",
+      "text": "Unlock your Adventure"
+    }
+  ],
+  "interactive": [
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Unlock your adventure",
+      "aria": "",
+      "tabindex": null,
+      "href": "/d-max/overview",
+      "w": 517,
+      "h": 16,
+      "small": true,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "EXPLORE THE D-MAX",
+      "aria": "",
+      "tabindex": null,
+      "href": "/d-max/overview",
+      "w": 178,
+      "h": 50,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "MU-X",
+      "aria": "",
+      "tabindex": null,
+      "href": "/mu-x/overview",
+      "w": 517,
+      "h": 16,
+      "small": true,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "EXPLORE THE MU-X",
+      "aria": "",
+      "tabindex": null,
+      "href": "/mu-x/overview",
+      "w": 171,
+      "h": 50,
+      "small": false,
+      "visible": true,
+      "nested": false
+    }
+  ],
+  "images": [
+    {
+      "src": "outline-d-max-new.png",
+      "alt": "D-MAX Outline ",
+      "visible": true
+    },
+    {
+      "src": "unlock-adventure-d-max-4x4-x-terrain-crew-cab_2x.png",
+      "alt": "Unlock your adventure",
+      "visible": true
+    },
+    {
+      "src": "outline-mu-x-new.png",
+      "alt": "MU-x Outline ",
+      "visible": true
+    },
+    {
+      "src": "unlock-adventure-mu-x_2x.png",
+      "alt": "MU-X",
+      "visible": true
+    }
+  ],
+  "svgs": [],
+  "bgImages": 1,
+  "contrast": [
+    {
+      "text": "Unlock your Adventure",
+      "color": "rgb(255, 0, 0)",
+      "size": "70px",
+      "ratio": null,
+      "note": "over image: check visually"
+    },
+    {
+      "text": "Go wherever adventure takes yo",
+      "color": "rgb(73, 73, 73)",
+      "size": "16px",
+      "ratio": null,
+      "note": "over image: check visually"
+    },
+    {
+      "text": "EXPLORE THE",
+      "color": "rgb(0, 0, 0)",
+      "size": "16px",
+      "ratio": null,
+      "note": "over image: check visually"
+    }
+  ],
+  "motion": {
+    "animated": false,
+    "transitions": true,
+    "autoplayCarousel": false,
+    "video": false
+  },
+  "tabOrder": [
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "Unlock your adventure",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "EXPLORE THE D-MAX",
+      "visible": true,
+      "indicator": "none"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "MU-X",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "EXPLORE THE MU-X",
+      "visible": true,
+      "indicator": "none"
+    }
+  ],
+  "smallTargetsPhone": [
+    "link \"Unlock your adventure\" 165×16",
+    "link \"MU-X\" 165×16"
+  ],
+  "siteHasReducedMotionRules": false,
+  "section": "choose-your-vehicle",
+  "route": "/"
+}

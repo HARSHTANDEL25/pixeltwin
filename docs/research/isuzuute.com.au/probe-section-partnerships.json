@@ -1,0 +1,156 @@
+{
+  "url": "https://www.isuzuute.com.au",
+  "selectors": [
+    "section#partnerships",
+    "section#partnerships h1, section#partnerships h2, section#partnerships h3",
+    "section#partnerships p",
+    "section#partnerships a, section#partnerships button"
+  ],
+  "generatedAt": "2026-11-30T07:59:58.087Z",
+  "results": {
+    "phone": {
+      "section#partnerships": {
+        "_height": "99px",
+        "_width": "390px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "390px",
+        "maxWidth": "none",
+        "display": "block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "section#partnerships h1, section#partnerships h2, section#partnerships h3": {
+        "_height": "30px",
+        "_width": "340px",
+        "fontSize": "30px",
+        "fontWeight": "500",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "20px",
+        "marginBottom": "0px",
+        "width": "340px",
+        "maxWidth": "none",
+        "display": "block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "section#partnerships p": {
+        "error": "not found"
+      },
+      "section#partnerships a, section#partnerships button": {
+        "error": "not found"
+      }
+    },
+    "ipad": {
+      "section#partnerships": {
+        "_height": "99px",
+        "_width": "768px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "768px",
+        "maxWidth": "none",
+        "display": "block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "section#partnerships h1, section#partnerships h2, section#partnerships h3": {
+        "_height": "30px",
+        "_width": "718px",
+        "fontSize": "30px",
+        "fontWeight": "500",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "20px",
+        "marginBottom": "0px",
+        "width": "718px",
+        "maxWidth": "none",
+        "display": "block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "section#partnerships p": {
+        "error": "not found"
+      },
+      "section#partnerships a, section#partnerships button": {
+        "error": "not found"
+      }
+    },
+    "pc": {
+      "section#partnerships": {
+        "_height": "117px",
+        "_width": "1440px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "1440px",
+        "maxWidth": "none",
+        "display": "block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "section#partnerships h1, section#partnerships h2, section#partnerships h3": {
+        "_height": "48px",
+        "_width": "1390px",
+        "fontSize": "48px",
+        "fontWeight": "500",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "20px",
+        "marginBottom": "0px",
+        "width": "1390px",
+        "maxWidth": "none",
+        "display": "block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "section#partnerships p": {
+        "error": "not found"
+      },
+      "section#partnerships a, section#partnerships button": {
+        "error": "not found"
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "landmark": {
+    "tag": "section",
+    "role": "",
+    "label": "",
+    "roledescription": ""
+  },
+  "headings": [
+    {
+      "level": "2",
+      "text": "Buying Tools"
+    }
+  ],
+  "interactive": [
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "TEST DRIVE",
+      "aria": "",
+      "tabindex": null,
+      "href": "/request-a-test-drive",
+      "w": 65,
+      "h": 85,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "BROCHURE",
+      "aria": "",
+      "tabindex": null,
+      "href": "/request-a-brochure",
+      "w": 64,
+      "h": 85,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "BUILD & QUOTE",
+      "aria": "",
+      "tabindex": null,
+      "href": "/build-and-quote",
+      "w": 86,
+      "h": 85,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "FIND A DEALER",
+      "aria": "",
+      "tabindex": null,
+      "href": "/find-a-dealer",
+      "w": 84,
+      "h": 85,
+      "small": false,
+      "visible": true,
+      "nested": false
+    }
+  ],
+  "images": [
+    {
+      "src": "buying-tools-icons_test-drive.svg",
+      "alt": "",
+      "visible": true
+    },
+    {
+      "src": "buying-tools-icons_brochure.svg",
+      "alt": "Brochure",
+      "visible": true
+    },
+    {
+      "src": "buying-tools-icons_build-quote.svg",
+      "alt": "Build and Quote",
+      "visible": true
+    },
+    {
+      "src": "buying-tools-icons_find-a-dealer.svg",
+      "alt": "",
+      "visible": true
+    }
+  ],
+  "svgs": [],
+  "bgImages": 0,
+  "contrast": [
+    {
+      "text": "Buying Tools",
+      "color": "rgb(40, 40, 40)",
+      "bg": "rgb(229, 229, 229)",
+      "size": "48px",
+      "ratio": 11.7,
+      "need": 3,
+      "fail": false
+    },
+    {
+      "text": "Test Drive",
+      "color": "rgb(40, 40, 39)",
+      "bg": "rgb(229, 229, 229)",
+      "size": "18px",
+      "ratio": 11.71,
+      "need": 4.5,
+      "fail": false
+    }
+  ],
+  "motion": {
+    "animated": true,
+    "transitions": true,
+    "autoplayCarousel": false,
+    "video": false
+  },
+  "tabOrder": [
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "TEST DRIVE",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "BROCHURE",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "BUILD & QUOTE",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "FIND A DEALER",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    }
+  ],
+  "smallTargetsPhone": [],
+  "siteHasReducedMotionRules": false,
+  "section": "anchor-buying-tool",
+  "route": "/"
+}

@@ -1,0 +1,156 @@
+{
+  "url": "https://www.isuzuute.com.au",
+  "selectors": [
+    "div.ch-sticky-cta",
+    "div.ch-sticky-cta h1, div.ch-sticky-cta h2, div.ch-sticky-cta h3",
+    "div.ch-sticky-cta p",
+    "div.ch-sticky-cta a, div.ch-sticky-cta button"
+  ],
+  "generatedAt": "2026-11-30T08:02:44.694Z",
+  "results": {
+    "phone": {
+      "div.ch-sticky-cta": {
+        "_height": "78px",
+        "_width": "390px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "12px",
+        "paddingRight": "16px",
+        "paddingBottom": "12px",
+        "paddingLeft": "16px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "390px",
+        "maxWidth": "none",
+        "display": "grid",
+        "flexDirection": "row",
+        "gap": "12px",
+        "gridTemplateColumns": "173px 173px"
+      },
+      "div.ch-sticky-cta h1, div.ch-sticky-cta h2, div.ch-sticky-cta h3": {
+        "error": "not found"
+      },
+      "div.ch-sticky-cta p": {
+        "error": "not found"
+      },
+      "div.ch-sticky-cta a, div.ch-sticky-cta button": {
+        "_height": "54px",
+        "_width": "173px",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "19.8px",
+        "letterSpacing": "normal",
+        "paddingTop": "16px",
+        "paddingRight": "12px",
+        "paddingBottom": "16px",
+        "paddingLeft": "12px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "173px",
+        "maxWidth": "none",
+        "display": "flex",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      }
+    },
+    "ipad": {
+      "div.ch-sticky-cta": {
+        "_height": "76px",
+        "_width": "346px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "12px",
+        "paddingRight": "16px",
+        "paddingBottom": "12px",
+        "paddingLeft": "16px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "345.719px",
+        "maxWidth": "none",
+        "display": "grid",
+        "flexDirection": "row",
+        "gap": "12px",
+        "gridTemplateColumns": "150.859px 150.859px"
+      },
+      "div.ch-sticky-cta h1, div.ch-sticky-cta h2, div.ch-sticky-cta h3": {
+        "error": "not found"
+      },
+      "div.ch-sticky-cta p": {
+        "error": "not found"
+      },
+      "div.ch-sticky-cta a, div.ch-sticky-cta button": {
+        "_height": "52px",
+        "_width": "151px",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "paddingTop": "16px",
+        "paddingRight": "24px",
+        "paddingBottom": "16px",
+        "paddingLeft": "24px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "150.859px",
+        "maxWidth": "none",
+        "display": "flex",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      }
+    },
+    "pc": {
+      "div.ch-sticky-cta": {
+        "_height": "76px",
+        "_width": "346px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "12px",
+        "paddingRight": "16px",
+        "paddingBottom": "12px",
+        "paddingLeft": "16px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "345.719px",
+        "maxWidth": "none",
+        "display": "grid",
+        "flexDirection": "row",
+        "gap": "12px",
+        "gridTemplateColumns": "150.859px 150.859px"
+      },
+      "div.ch-sticky-cta h1, div.ch-sticky-cta h2, div.ch-sticky-cta h3": {
+        "error": "not found"
+      },
+      "div.ch-sticky-cta p": {
+        "error": "not found"
+      },
+      "div.ch-sticky-cta a, div.ch-sticky-cta button": {
+        "_height": "52px",
+        "_width": "151px",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "paddingTop": "16px",
+        "paddingRight": "24px",
+        "paddingBottom": "16px",
+        "paddingLeft": "24px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "150.859px",
+        "maxWidth": "none",
+        "display": "flex",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      }
+    }
+  }
+}

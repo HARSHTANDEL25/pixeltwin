@@ -1,0 +1,156 @@
+{
+  "url": "https://www.isuzuute.com.au",
+  "selectors": [
+    "div.ch-buying-tools",
+    "div.ch-buying-tools h1, div.ch-buying-tools h2, div.ch-buying-tools h3",
+    "div.ch-buying-tools p",
+    "div.ch-buying-tools a, div.ch-buying-tools button"
+  ],
+  "generatedAt": "2026-11-30T07:53:40.059Z",
+  "results": {
+    "phone": {
+      "div.ch-buying-tools": {
+        "_height": "368px",
+        "_width": "390px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "32px",
+        "paddingRight": "32px",
+        "paddingBottom": "32px",
+        "paddingLeft": "32px",
+        "marginTop": "32px",
+        "marginBottom": "32px",
+        "width": "390px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "div.ch-buying-tools h1, div.ch-buying-tools h2, div.ch-buying-tools h3": {
+        "error": "not found"
+      },
+      "div.ch-buying-tools p": {
+        "error": "not found"
+      },
+      "div.ch-buying-tools a, div.ch-buying-tools button": {
+        "_height": "88px",
+        "_width": "65px",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "64.5469px",
+        "maxWidth": "none",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      }
+    },
+    "ipad": {
+      "div.ch-buying-tools": {
+        "_height": "216px",
+        "_width": "768px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "32px",
+        "paddingRight": "32px",
+        "paddingBottom": "32px",
+        "paddingLeft": "32px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "768px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "div.ch-buying-tools h1, div.ch-buying-tools h2, div.ch-buying-tools h3": {
+        "error": "not found"
+      },
+      "div.ch-buying-tools p": {
+        "error": "not found"
+      },
+      "div.ch-buying-tools a, div.ch-buying-tools button": {
+        "_height": "88px",
+        "_width": "65px",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "64.5469px",
+        "maxWidth": "none",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      }
+    },
+    "pc": {
+      "div.ch-buying-tools": {
+        "_height": "216px",
+        "_width": "1440px",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "paddingTop": "32px",
+        "paddingRight": "32px",
+        "paddingBottom": "32px",
+        "paddingLeft": "32px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "1440px",
+        "maxWidth": "none",
+        "display": "inline-block",
+        "flexDirection": "row",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "div.ch-buying-tools h1, div.ch-buying-tools h2, div.ch-buying-tools h3": {
+        "error": "not found"
+      },
+      "div.ch-buying-tools p": {
+        "error": "not found"
+      },
+      "div.ch-buying-tools a, div.ch-buying-tools button": {
+        "_height": "88px",
+        "_width": "65px",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "paddingTop": "0px",
+        "paddingRight": "0px",
+        "paddingBottom": "0px",
+        "paddingLeft": "0px",
+        "marginTop": "0px",
+        "marginBottom": "0px",
+        "width": "64.5469px",
+        "maxWidth": "none",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      }
+    }
+  }
+}

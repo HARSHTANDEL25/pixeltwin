@@ -1,0 +1,11 @@
+{
+  "url": "https://www.isuzuute.com.au",
+  "viewport": "pc",
+  "generatedAt": "2026-11-30T07:40:31.050Z",
+  "selector": "section.container-fluid",
+  "trigger": "click:section.container-fluid > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(3) > :nth-child(1) > :nth-child(2)",
+  "settleMs": 800,
+  "diff": [],
+  "added": [],
+  "removed": []
+}

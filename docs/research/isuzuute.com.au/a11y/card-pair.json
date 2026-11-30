@@ -1,0 +1,222 @@
+{
+  "landmark": {
+    "tag": "section",
+    "role": "",
+    "label": "",
+    "roledescription": ""
+  },
+  "headings": [],
+  "interactive": [
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "",
+      "aria": "",
+      "tabindex": null,
+      "href": "/offers",
+      "w": 705,
+      "h": 359,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Isuzu Offers",
+      "aria": "",
+      "tabindex": null,
+      "href": "/offers",
+      "w": 135,
+      "h": 42,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "FIND OUT MORE",
+      "aria": "",
+      "tabindex": null,
+      "href": "/offers",
+      "w": 110,
+      "h": 21,
+      "small": true,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Find Out More",
+      "aria": "",
+      "tabindex": null,
+      "href": "/offers",
+      "w": 0,
+      "h": 0,
+      "small": false,
+      "visible": false,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Two experienced technicians",
+      "aria": "",
+      "tabindex": null,
+      "href": "/service-plus/overview",
+      "w": 705,
+      "h": 359,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Service Plus means peace of mind",
+      "aria": "",
+      "tabindex": null,
+      "href": "/service-plus/overview",
+      "w": 362,
+      "h": 42,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "FIND OUT MORE",
+      "aria": "",
+      "tabindex": null,
+      "href": "/service-plus/overview",
+      "w": 110,
+      "h": 21,
+      "small": true,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "FIND OUT MORE",
+      "aria": "",
+      "tabindex": null,
+      "href": "/service-plus/overview",
+      "w": 0,
+      "h": 0,
+      "small": false,
+      "visible": false,
+      "nested": false
+    }
+  ],
+  "images": [
+    {
+      "src": "",
+      "alt": "",
+      "visible": false
+    },
+    {
+      "src": "offers-card-pair_desktop.jpg",
+      "alt": "",
+      "visible": true
+    },
+    {
+      "src": "",
+      "alt": "Two experienced technicians",
+      "visible": false
+    },
+    {
+      "src": "2-card-set-sp.jpg",
+      "alt": "Two experienced technicians",
+      "visible": true
+    }
+  ],
+  "svgs": [],
+  "bgImages": 0,
+  "contrast": [
+    {
+      "text": "Isuzu Offers",
+      "color": "rgb(40, 40, 40)",
+      "bg": "rgb(238, 238, 238)",
+      "size": "30px",
+      "ratio": 12.71,
+      "need": 3,
+      "fail": false
+    },
+    {
+      "text": "Find Out More",
+      "color": "rgb(40, 40, 40)",
+      "bg": "rgb(238, 238, 238)",
+      "size": "18px",
+      "ratio": 12.71,
+      "need": 4.5,
+      "fail": false
+    }
+  ],
+  "motion": {
+    "animated": false,
+    "transitions": true,
+    "autoplayCarousel": false,
+    "video": false
+  },
+  "tabOrder": [
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "Isuzu Offers",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "FIND OUT MORE",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "Two experienced technicians",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "Service Plus means peace of mind",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "FIND OUT MORE",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    }
+  ],
+  "smallTargetsPhone": [
+    "link \"FIND OUT MORE\" 110×18",
+    "link \"FIND OUT MORE\" 110×18"
+  ],
+  "siteHasReducedMotionRules": false,
+  "section": "card-pair",
+  "route": "/"
+}

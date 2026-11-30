@@ -1,0 +1,79 @@
+{
+  "landmark": {
+    "tag": "div",
+    "role": "",
+    "label": "",
+    "roledescription": ""
+  },
+  "headings": [],
+  "interactive": [
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Get Quote",
+      "aria": "",
+      "tabindex": null,
+      "href": "/build-and-quote",
+      "w": 151,
+      "h": 52,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Enquire Now",
+      "aria": "",
+      "tabindex": null,
+      "href": "/enquire",
+      "w": 151,
+      "h": 52,
+      "small": false,
+      "visible": true,
+      "nested": false
+    }
+  ],
+  "images": [],
+  "svgs": [],
+  "bgImages": 0,
+  "contrast": [
+    {
+      "text": "Get Quote",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(40, 40, 40)",
+      "size": "18px",
+      "ratio": 14.74,
+      "need": 4.5,
+      "fail": false
+    }
+  ],
+  "motion": {
+    "animated": false,
+    "transitions": true,
+    "autoplayCarousel": false,
+    "video": false
+  },
+  "tabOrder": [
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "Get Quote",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "Enquire Now",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    }
+  ],
+  "smallTargetsPhone": [],
+  "siteHasReducedMotionRules": false,
+  "section": "sticky-cta",
+  "route": "/"
+}

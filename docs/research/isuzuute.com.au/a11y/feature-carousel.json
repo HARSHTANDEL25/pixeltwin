@@ -1,0 +1,141 @@
+{
+  "landmark": {
+    "tag": "section",
+    "role": "",
+    "label": "",
+    "roledescription": ""
+  },
+  "headings": [
+    {
+      "level": "2",
+      "text": "THE D-MAX BLADE"
+    }
+  ],
+  "interactive": [
+    {
+      "tag": "div",
+      "role": "tabpanel",
+      "name": "THE D-MAX BLADE The D-MAX BLADE has been engineere",
+      "aria": "aria-hidden=\"false\" aria-describedby=\"slick-slide-control00\"",
+      "tabindex": "0",
+      "href": "",
+      "w": 1440,
+      "h": 570,
+      "small": false,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "EXPLORE THE D-MAX BLADE",
+      "aria": "",
+      "tabindex": "0",
+      "href": "/d-max-blade",
+      "w": 158,
+      "h": 24,
+      "small": true,
+      "visible": true,
+      "nested": false
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "aria": "aria-disabled=\"true\"",
+      "tabindex": "-1",
+      "href": "",
+      "w": 0,
+      "h": 0,
+      "small": false,
+      "visible": false,
+      "nested": false
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "aria": "aria-disabled=\"true\"",
+      "tabindex": "-1",
+      "href": "",
+      "w": 0,
+      "h": 0,
+      "small": false,
+      "visible": false,
+      "nested": false
+    }
+  ],
+  "images": [
+    {
+      "src": "blade-quarry-featured-carousel-desktop_2x.jpg",
+      "alt": "",
+      "visible": true
+    },
+    {
+      "src": "blade-quarry-featured-carousel-mobile_2x.jpg",
+      "alt": "",
+      "visible": false
+    }
+  ],
+  "svgs": [],
+  "bgImages": 0,
+  "contrast": [
+    {
+      "text": "THE D-MAX BLADE",
+      "color": "rgb(40, 40, 40)",
+      "bg": "rgb(255, 255, 255)",
+      "size": "48px",
+      "ratio": 14.74,
+      "need": 3,
+      "fail": false
+    },
+    {
+      "text": "The",
+      "color": "rgb(73, 73, 73)",
+      "bg": "rgb(255, 255, 255)",
+      "size": "16px",
+      "ratio": 9,
+      "need": 4.5,
+      "fail": false
+    },
+    {
+      "text": "EXPLORE THE D-MAX BLADE",
+      "color": "rgb(40, 40, 40)",
+      "bg": "rgb(255, 255, 255)",
+      "size": "18px",
+      "ratio": 14.74,
+      "need": 4.5,
+      "fail": false
+    }
+  ],
+  "motion": {
+    "animated": false,
+    "transitions": true,
+    "autoplayCarousel": false,
+    "video": false
+  },
+  "tabOrder": [
+    {
+      "inside": true,
+      "tag": "div",
+      "role": "tabpanel",
+      "name": "THE D-MAX BLADE The D-MAX BLADE has been engineere",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    },
+    {
+      "inside": true,
+      "tag": "a",
+      "role": "",
+      "name": "EXPLORE THE D-MAX BLADE",
+      "visible": true,
+      "indicator": "outline 1px auto rgb(16, 16, 16)"
+    }
+  ],
+  "smallTargetsPhone": [
+    "link \"EXPLORE THE D-MAX BLADE\" 158×24"
+  ],
+  "siteHasReducedMotionRules": false,
+  "section": "feature-carousel",
+  "route": "/"
+}

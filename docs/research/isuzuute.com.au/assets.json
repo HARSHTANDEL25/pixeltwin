@@ -1,6 +1,6 @@
 {
   "url": "https://www.isuzuute.com.au",
-  "generatedAt": "2026-11-27T09:56:10.313Z",
+  "generatedAt": "2026-11-30T08:15:58.959Z",
   "images": [
     {
       "src": "https://cdn-iua.dataweavers.io/-/media/other/logos/isuzu-logo-nav.png?rev=c45faffcf821488ea16f4c033bc169f4",
@@ -61,114 +61,6 @@
       "srcset": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_brochure.svg?rev=67be31256d2041908b4c457409f4c840 2x",
       "sizes": null,
       "pictureSources": null,
-      "renderedWidth": 40,
-      "renderedHeight": 40,
-      "objectFit": "fill",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 150,
-      "naturalHeight": 150,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "buying-tools__link",
-      "local": "public/images/buying-tools-icons_brochure.svg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_build-quote.svg?rev=ed35e7fc545949e6b95f2e7ab17c00de",
-      "srcset": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_build-quote.svg?rev=ed35e7fc545949e6b95f2e7ab17c00de 2x",
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 40,
-      "renderedHeight": 40,
-      "objectFit": "fill",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 150,
-      "naturalHeight": 150,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "buying-tools__link",
-      "local": "public/images/buying-tools-icons_build-quote.svg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_test-drive.svg?rev=3bb90a3ca7e347d798be29a1ed8acce4",
-      "srcset": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_test-drive.svg?rev=3bb90a3ca7e347d798be29a1ed8acce4 2x",
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 40,
-      "renderedHeight": 40,
-      "objectFit": "fill",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 150,
-      "naturalHeight": 150,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "buying-tools__link",
-      "local": "public/images/buying-tools-icons_test-drive.svg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_find-a-dealer.svg?rev=bb3ebecef9724bdca30c54a2d6a55d05",
-      "srcset": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_find-a-dealer.svg?rev=bb3ebecef9724bdca30c54a2d6a55d05 2x",
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 40,
-      "renderedHeight": 40,
-      "objectFit": "fill",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 150,
-      "naturalHeight": 150,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "buying-tools__link",
-      "local": "public/images/buying-tools-icons_find-a-dealer.svg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_finance.svg?rev=e2c16b3ff0c24058ac731af8efb45f86",
-      "srcset": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_finance.svg?rev=e2c16b3ff0c24058ac731af8efb45f86 2x",
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 40,
-      "renderedHeight": 37.5,
-      "objectFit": "fill",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 160,
-      "naturalHeight": 150,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "buying-tools__link",
-      "local": "public/images/buying-tools-icons_finance.svg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_insurance.svg?rev=e7a5fba5eeae4f01a28fa62474aca3d9",
-      "srcset": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_insurance.svg?rev=e7a5fba5eeae4f01a28fa62474aca3d9 2x",
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 40,
-      "renderedHeight": 40,
-      "objectFit": "fill",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 150,
-      "naturalHeight": 150,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "buying-tools__link",
-      "local": "public/images/buying-tools-icons_insurance.svg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_brochure.svg?rev=67be31256d2041908b4c457409f4c840",
-      "srcset": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_brochure.svg?rev=67be31256d2041908b4c457409f4c840 2x",
-      "sizes": null,
-      "pictureSources": null,
       "renderedWidth": 0,
       "renderedHeight": 0,
       "objectFit": "contain",
@@ -456,228 +348,6 @@
       "zIndex": "auto",
       "parentClasses": "hero-carousel__picture",
       "local": "public/images/finance-header-banner_desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_desktop_2x.jpg?rev=b303591070ff45948f93f829e0287a86",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": [
-        {
-          "media": "(max-width: 767px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_mobile_2x.jpg?rev=de0a4abcfacf46cfb84067b185b281d7",
-          "sizes": null
-        },
-        {
-          "media": "(max-width: 992px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_tablet_2x.jpg?rev=fcb5db6901f34aa9a5c69784175b0f22",
-          "sizes": null
-        },
-        {
-          "media": "(min-width: 993px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_desktop_2x.jpg?rev=b303591070ff45948f93f829e0287a86",
-          "sizes": null
-        }
-      ],
-      "renderedWidth": 1440,
-      "renderedHeight": 630,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3840,
-      "naturalHeight": 1400,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "hero-carousel__picture",
-      "local": "public/images/insurance-header-banner_desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/d-max/d-max-header-banner_desktop_2x.jpg?rev=f8160278e2aa48c696b0fc5140660cb1",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": [
-        {
-          "media": "(max-width: 767px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/d-max/d-max-header-banner_mobile_2x.jpg?rev=6f9a118eaef3455b81d149c1c0e84d21",
-          "sizes": null
-        },
-        {
-          "media": "(max-width: 992px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/d-max/d-max-header-banner_tablet_2x.jpg?rev=8bc4a2cad7a94c938be21904078ef50c",
-          "sizes": null
-        },
-        {
-          "media": "(min-width: 993px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/d-max/d-max-header-banner_desktop_2x.jpg?rev=f8160278e2aa48c696b0fc5140660cb1",
-          "sizes": null
-        }
-      ],
-      "renderedWidth": 1440,
-      "renderedHeight": 630,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3840,
-      "naturalHeight": 1400,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "hero-carousel__picture",
-      "local": "public/images/d-max-header-banner_desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/mu-x/mu-x-header-banner_desktop_2x.jpg?rev=7026680726ca407bad232eebe6f78caa",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": [
-        {
-          "media": "(max-width: 767px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/mu-x/mu-x-header-banner_mobile_2x.jpg?rev=40b48f795e6a48f2acfb318cf86ee656",
-          "sizes": null
-        },
-        {
-          "media": "(max-width: 992px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/mu-x/mu-x-header-banner_tablet_2x.jpg?rev=79a13d2d33ae4627a58490944f9836c0",
-          "sizes": null
-        },
-        {
-          "media": "(min-width: 993px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/mu-x/mu-x-header-banner_desktop_2x.jpg?rev=7026680726ca407bad232eebe6f78caa",
-          "sizes": null
-        }
-      ],
-      "renderedWidth": 1440,
-      "renderedHeight": 630,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3840,
-      "naturalHeight": 1400,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "hero-carousel__picture",
-      "local": "public/images/mu-x-header-banner_desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2024/lr---lyow-q4/blade/d-max-blade-header-banner_desktop_2x.jpg?rev=12e44bbedcdb483389e830426ff972cd",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": [
-        {
-          "media": "(max-width: 767px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2024/lr---lyow-q4/blade/blade-final_mobile_2x_2x.jpg?rev=c38dbc4e04a340fc91d3711033de1263",
-          "sizes": null
-        },
-        {
-          "media": "(max-width: 992px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2024/lr---lyow-q4/blade/blade_tablet_2x.jpg?rev=ee91815331064fd28fb23fff6a8f0d91",
-          "sizes": null
-        },
-        {
-          "media": "(min-width: 993px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2024/lr---lyow-q4/blade/d-max-blade-header-banner_desktop_2x.jpg?rev=12e44bbedcdb483389e830426ff972cd",
-          "sizes": null
-        }
-      ],
-      "renderedWidth": 1440,
-      "renderedHeight": 630,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3840,
-      "naturalHeight": 1400,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "hero-carousel__picture",
-      "local": "public/images/d-max-blade-header-banner_desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/finance-header-banner_desktop_2x.jpg?rev=601671a5e53044ea8003de2f3f2a384b",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": [
-        {
-          "media": "(max-width: 767px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/finance-header-banner_mobile_2x.jpg?rev=d82dccc26d244f2d8b0b6f2f12cd1e60",
-          "sizes": null
-        },
-        {
-          "media": "(max-width: 992px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/finance-header-banner_tablet_2x.jpg?rev=a56b8a855a244c7aadf7a1e89886b4f4",
-          "sizes": null
-        },
-        {
-          "media": "(min-width: 993px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/finance-header-banner_desktop_2x.jpg?rev=601671a5e53044ea8003de2f3f2a384b",
-          "sizes": null
-        }
-      ],
-      "renderedWidth": 1440,
-      "renderedHeight": 630,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3840,
-      "naturalHeight": 1400,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "hero-carousel__picture",
-      "local": "public/images/finance-header-banner_desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_desktop_2x.jpg?rev=b303591070ff45948f93f829e0287a86",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": [
-        {
-          "media": "(max-width: 767px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_mobile_2x.jpg?rev=de0a4abcfacf46cfb84067b185b281d7",
-          "sizes": null
-        },
-        {
-          "media": "(max-width: 992px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_tablet_2x.jpg?rev=fcb5db6901f34aa9a5c69784175b0f22",
-          "sizes": null
-        },
-        {
-          "media": "(min-width: 993px)",
-          "type": null,
-          "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_desktop_2x.jpg?rev=b303591070ff45948f93f829e0287a86",
-          "sizes": null
-        }
-      ],
-      "renderedWidth": 1440,
-      "renderedHeight": 630,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3840,
-      "naturalHeight": 1400,
-      "siblingImgs": 1,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "hero-carousel__picture",
-      "local": "public/images/insurance-header-banner_desktop_2x.jpg"
     },
     {
       "src": "https://cdn-iua.dataweavers.io/-/media/homepage/d-max-and-mu-x-outlines/outline-d-max-new.png?rev=436394b34eb6440ca26e98616dfebb84",
@@ -896,24 +566,6 @@
       "local": "public/images/card-pair---service-plus_mobile.jpg"
     },
     {
-      "src": "",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 0,
-      "renderedHeight": 0,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 0,
-      "naturalHeight": 0,
-      "siblingImgs": 2,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "cta",
-      "local": null
-    },
-    {
       "src": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/2-card-set/i-venture-club/card-pair---i-venture-club_desktop.jpg?rev=a7780f2e526b401fb8ea2e4a30ea6d21",
       "srcset": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/2-card-set/i-venture-club/card-pair---i-venture-club_desktop_2x.jpg?rev=e8e5d93e2f2f4b12a5e5115ef6bf4eba 2x",
       "sizes": null,
@@ -930,24 +582,6 @@
       "zIndex": "auto",
       "parentClasses": "cta",
       "local": "public/images/card-pair---i-venture-club_desktop.jpg"
-    },
-    {
-      "src": "",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 0,
-      "renderedHeight": 0,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 0,
-      "naturalHeight": 0,
-      "siblingImgs": 2,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "cta",
-      "local": null
     },
     {
       "src": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/get-the-most-out-of-your-isuzu-ute---25my-update/card-pair---get-the-most-out-of-your-vehicle.jpg?rev=f1bbcf13aaf948199a40a3246fd0b5dd",
@@ -1054,114 +688,6 @@
       "siblingImgs": 2,
       "position": "absolute",
       "zIndex": "auto",
-      "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide slick-cu",
-      "local": "public/images/slsa-featured-carousel-desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/slsa/slsa-featured-carousel-mobile_2x.jpg?rev=23e986e44c1d469295d996376b25e6d6",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 0,
-      "renderedHeight": 0,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 0,
-      "naturalHeight": 0,
-      "siblingImgs": 2,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide slick-cu",
-      "local": "public/images/slsa-featured-carousel-mobile_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/fa/football-australia-featured-carousel-desktop_2x.jpg?rev=b18c02d6346346f895c7aaa8b6758f99",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 1440,
-      "renderedHeight": 618,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3260,
-      "naturalHeight": 1460,
-      "siblingImgs": 2,
-      "position": "absolute",
-      "zIndex": "auto",
-      "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide",
-      "local": "public/images/football-australia-featured-carousel-desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/fa/football-australia-featured-carousel-mobile_2x.jpg?rev=ebf1e0109bcc451887364307a66db0e8",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 0,
-      "renderedHeight": 0,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 0,
-      "naturalHeight": 0,
-      "siblingImgs": 2,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide",
-      "local": "public/images/football-australia-featured-carousel-mobile_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/rfds/rfds-featured-carousel-desktop_2x.jpg?rev=a9fa1a0643b94642ab7675501ddf43dc",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 1440,
-      "renderedHeight": 618,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3260,
-      "naturalHeight": 1460,
-      "siblingImgs": 2,
-      "position": "absolute",
-      "zIndex": "auto",
-      "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide",
-      "local": "public/images/rfds-featured-carousel-desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/rfds/rfds-featured-carousel-mobile_2x.jpg?rev=c4829baed6bf480389efb6f32b7d3b5d",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 0,
-      "renderedHeight": 0,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 0,
-      "naturalHeight": 0,
-      "siblingImgs": 2,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide",
-      "local": "public/images/rfds-featured-carousel-mobile_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/slsa/slsa-featured-carousel-desktop_2x.jpg?rev=e1e09d1290fc4a28b834a9f73e15ac7b",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 1440,
-      "renderedHeight": 618,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3260,
-      "naturalHeight": 1460,
-      "siblingImgs": 2,
-      "position": "absolute",
-      "zIndex": "auto",
       "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide slick-cl",
       "local": "public/images/slsa-featured-carousel-desktop_2x.jpg"
     },
@@ -1218,60 +744,6 @@
       "zIndex": "auto",
       "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide slick-cl",
       "local": "public/images/football-australia-featured-carousel-mobile_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/rfds/rfds-featured-carousel-desktop_2x.jpg?rev=a9fa1a0643b94642ab7675501ddf43dc",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 1440,
-      "renderedHeight": 618,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 3260,
-      "naturalHeight": 1460,
-      "siblingImgs": 2,
-      "position": "absolute",
-      "zIndex": "auto",
-      "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide slick-cl",
-      "local": "public/images/rfds-featured-carousel-desktop_2x.jpg"
-    },
-    {
-      "src": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/rfds/rfds-featured-carousel-mobile_2x.jpg?rev=c4829baed6bf480389efb6f32b7d3b5d",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 0,
-      "renderedHeight": 0,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 0,
-      "naturalHeight": 0,
-      "siblingImgs": 2,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "ch-feature-carousel__slide ch-theme-light ch-alignment-left slick-slide slick-cl",
-      "local": "public/images/rfds-featured-carousel-mobile_2x.jpg"
-    },
-    {
-      "src": "",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 0,
-      "renderedHeight": 0,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 0,
-      "naturalHeight": 0,
-      "siblingImgs": 2,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "cta",
-      "local": null
     },
     {
       "src": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/finance-and-insurance/finance-card-pair-2.jpg?rev=c7771001b514445ea1fcd59a8dc5dc01",
@@ -1290,24 +762,6 @@
       "zIndex": "auto",
       "parentClasses": "cta",
       "local": "public/images/finance-card-pair-2.jpg"
-    },
-    {
-      "src": "",
-      "srcset": null,
-      "sizes": null,
-      "pictureSources": null,
-      "renderedWidth": 0,
-      "renderedHeight": 0,
-      "objectFit": "cover",
-      "objectPosition": "50% 50%",
-      "alt": "",
-      "naturalWidth": 0,
-      "naturalHeight": 0,
-      "siblingImgs": 2,
-      "position": "static",
-      "zIndex": "auto",
-      "parentClasses": "cta",
-      "local": null
     },
     {
       "src": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/finance-and-insurance/insurance-card-pair.jpg?rev=8c7196a160dd4a90983c539afe4edebe",
@@ -1751,386 +1205,392 @@
       "local": "public/images/isuzu-logo-nav.png",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/d-max/overview/range_24my/d-max-4x4-x-terrain-crew-cab-sunstone-orange-metallic.png?rev=12336598808948c4839f8fe2467afd6b",
       "local": "public/images/d-max-4x4-x-terrain-crew-cab-sunstone-orange-metallic.png",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/mu-x/product-pages/range/25my-model-line-up/mu-x-x-terrain-slate-grey-metallic.png?rev=f43cfe6c2d4d44268fbc6917901f7119",
       "local": "public/images/mu-x-x-terrain-slate-grey-metallic.png",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_brochure.svg?rev=67be31256d2041908b4c457409f4c840",
       "local": "public/images/buying-tools-icons_brochure.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_build-quote.svg?rev=ed35e7fc545949e6b95f2e7ab17c00de",
       "local": "public/images/buying-tools-icons_build-quote.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_test-drive.svg?rev=3bb90a3ca7e347d798be29a1ed8acce4",
       "local": "public/images/buying-tools-icons_test-drive.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_find-a-dealer.svg?rev=bb3ebecef9724bdca30c54a2d6a55d05",
       "local": "public/images/buying-tools-icons_find-a-dealer.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_finance.svg?rev=e2c16b3ff0c24058ac731af8efb45f86",
       "local": "public/images/buying-tools-icons_finance.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/icons/buying-tools/buying-tools-icons_insurance.svg?rev=e7a5fba5eeae4f01a28fa62474aca3d9",
       "local": "public/images/buying-tools-icons_insurance.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/insurance-header-banner_desktop_2x.jpg?rev=b303591070ff45948f93f829e0287a86",
       "local": "public/images/insurance-header-banner_desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/d-max/d-max-header-banner_desktop_2x.jpg?rev=f8160278e2aa48c696b0fc5140660cb1",
       "local": "public/images/d-max-header-banner_desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2026/q1/mu-x/mu-x-header-banner_desktop_2x.jpg?rev=7026680726ca407bad232eebe6f78caa",
       "local": "public/images/mu-x-header-banner_desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/d-max-and-mu-x-campaign-banner/2024/lr---lyow-q4/blade/d-max-blade-header-banner_desktop_2x.jpg?rev=12e44bbedcdb483389e830426ff972cd",
       "local": "public/images/d-max-blade-header-banner_desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/header-banner/finance-and-insurance/finance-header-banner_desktop_2x.jpg?rev=601671a5e53044ea8003de2f3f2a384b",
       "local": "public/images/finance-header-banner_desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/d-max-and-mu-x-outlines/outline-d-max-new.png?rev=436394b34eb6440ca26e98616dfebb84",
       "local": "public/images/outline-d-max-new.png",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/unlock-your-adventure/unlock-adventure-d-max-4x4-x-terrain-crew-cab_2x.png?rev=171a6c1992d349a38384fea0380f74c6",
       "local": "public/images/unlock-adventure-d-max-4x4-x-terrain-crew-cab_2x.png",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/d-max-and-mu-x-outlines/outline-mu-x-new.png?rev=ede31de629bb46d18284418e846fd163",
       "local": "public/images/outline-mu-x-new.png",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/unlock-your-adventure/unlock-adventure-mu-x_2x.png?rev=3ff101079a0e43ceb94a5391055a78dd",
       "local": "public/images/unlock-adventure-mu-x_2x.png",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/d-max-blade/blade-quarry-featured-carousel-desktop_2x.jpg?rev=248528f757234266b682c31ff5f8736c",
       "local": "public/images/blade-quarry-featured-carousel-desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/d-max-blade/blade-quarry-featured-carousel-mobile_2x.jpg?rev=98ec273245a04f56997cf2248e564d73",
       "local": "public/images/blade-quarry-featured-carousel-mobile_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/2-card-set/offers/offers-card-pair_desktop.jpg?rev=3cb9c545be9a4365929cfcdf59a0f53b",
       "local": "public/images/offers-card-pair_desktop.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/2-card-set/service-plus/2-card-set-sp.jpg?rev=28dbb25170814ec5a06735d61d3a775a",
       "local": "public/images/2-card-set-sp.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/2-card-set/offers/offers-card-pair_mobile.jpg?rev=d249efdf964a4e19bd6413a68f0256ef",
       "local": "public/images/offers-card-pair_mobile.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/2-card-set/service-plus/card-pair---service-plus_mobile.jpg?rev=e8a94549d3604b5493ff2af88af728f0",
       "local": "public/images/card-pair---service-plus_mobile.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/2-card-set/i-venture-club/card-pair---i-venture-club_desktop.jpg?rev=a7780f2e526b401fb8ea2e4a30ea6d21",
       "local": "public/images/card-pair---i-venture-club_desktop.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/get-the-most-out-of-your-isuzu-ute---25my-update/card-pair---get-the-most-out-of-your-vehicle.jpg?rev=f1bbcf13aaf948199a40a3246fd0b5dd",
       "local": "public/images/card-pair---get-the-most-out-of-your-vehicle.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/2-card-set/i-venture-club/card-pair---i-venture-club_mobile.jpg?rev=f1cc3a9112fa4bf6aad0858c02cb8bc7",
       "local": "public/images/card-pair---i-venture-club_mobile.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/get-the-most-out-of-your-isuzu-ute---25my-update/card-pair---get-the-most-out-of-your-vehicle_mobile.jpg?rev=23e61431f3134cbc9b56489d485a9442",
       "local": "public/images/card-pair---get-the-most-out-of-your-vehicle_mobile.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/rfds/rfds-featured-carousel-desktop_2x.jpg?rev=a9fa1a0643b94642ab7675501ddf43dc",
       "local": "public/images/rfds-featured-carousel-desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/rfds/rfds-featured-carousel-mobile_2x.jpg?rev=c4829baed6bf480389efb6f32b7d3b5d",
       "local": "public/images/rfds-featured-carousel-mobile_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/slsa/slsa-featured-carousel-desktop_2x.jpg?rev=e1e09d1290fc4a28b834a9f73e15ac7b",
       "local": "public/images/slsa-featured-carousel-desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/slsa/slsa-featured-carousel-mobile_2x.jpg?rev=23e986e44c1d469295d996376b25e6d6",
       "local": "public/images/slsa-featured-carousel-mobile_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/fa/football-australia-featured-carousel-desktop_2x.jpg?rev=b18c02d6346346f895c7aaa8b6758f99",
       "local": "public/images/football-australia-featured-carousel-desktop_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/featured-carousel/partnerships/fa/football-australia-featured-carousel-mobile_2x.jpg?rev=ebf1e0109bcc451887364307a66db0e8",
       "local": "public/images/football-australia-featured-carousel-mobile_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/finance-and-insurance/finance-card-pair-2.jpg?rev=c7771001b514445ea1fcd59a8dc5dc01",
       "local": "public/images/finance-card-pair-2.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/finance-and-insurance/insurance-card-pair.jpg?rev=8c7196a160dd4a90983c539afe4edebe",
       "local": "public/images/insurance-card-pair.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/finance-and-insurance/finance-card-pair_mobile-2.jpg?rev=3368032545044a148acf570bb5f4c075",
       "local": "public/images/finance-card-pair_mobile-2.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/homepage/cards/finance-and-insurance/insurance-card-pair_mobile.jpg?rev=de3267baed6d4fc59c1a45dfc3b55ab2",
       "local": "public/images/insurance-card-pair_mobile.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://www.isuzuute.com.au/shared/-/media/Themes/IUA/IUA/images/Components/FeatureCarousel/left.svg",
       "local": "public/images/left.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/partners/beach-day,-thaiday-style/beach-day-thaiday_card-carousel_2x.jpg?rev=82c5cd653c37449d88c4ed62b6fdae73",
       "local": "public/images/beach-day-thaiday_card-carousel_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/tech-head/building-the-ultimate-accessories-wish-list/ultimate-accessories-card-carousel_2x.jpg?rev=011eb82b21ad45b18e4cc0c1c1622023",
       "local": "public/images/ultimate-accessories-card-carousel_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/off-road-adventure/old-mates,-empty-beaches-and-an-honest-ute/old-mates_card-carousel_2x.jpg?rev=fb2824e260ad4df99a3308ababf83802",
       "local": "public/images/old-mates_card-carousel_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/off-road-adventure/chasing-wildflowers/chasing-wildflowers-card-carousel_2x.jpg?rev=d48c96f2319b43f0a2b942354bc61d3f",
       "local": "public/images/chasing-wildflowers-card-carousel_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/best-of-the-best/mu-x-fits-the-australian-way/mu-x-fits-the-way_card-carousel_2x.jpg?rev=34d16298b32d4b88879b08c70bb0c206",
       "local": "public/images/mu-x-fits-the-way_card-carousel_2x.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://www.isuzuute.com.au/shared/-/media/Themes/IUA/IUA/images/Components/FeatureCarousel/right.svg",
       "local": "public/images/right.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://www.isuzuute.com.au/-/media/icons/buying-tools/buying-tools-icons_test-drive.svg",
       "local": "public/images/buying-tools-icons_test-drive-ffbb13.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://www.isuzuute.com.au/-/media/icons/buying-tools/buying-tools-icons_brochure.svg",
       "local": "public/images/buying-tools-icons_brochure-ed70de.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://www.isuzuute.com.au/-/media/icons/buying-tools/buying-tools-icons_build-quote.svg",
       "local": "public/images/buying-tools-icons_build-quote-a17fd7.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://www.isuzuute.com.au/-/media/icons/buying-tools/buying-tools-icons_find-a-dealer.svg",
       "local": "public/images/buying-tools-icons_find-a-dealer-3b43c7.svg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/feature/image-text-blocks/unlock-adventure-mountain-bg/unlock-adventure-mountain-bg_v2.jpg?rev=cac2975e0d3a4b74af5feb4d6e55c563",
       "local": "public/images/unlock-adventure-mountain-bg_v2.jpg",
       "kind": "image",
       "ok": true,
-      "source": "browser"
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/best-of-the-best/d-max-blade/d-max-blade-card-carousel_2x.jpg?rev=79feb6ac57134ce1b8a838f0af90cebd",
       "local": "public/images/d-max-blade-card-carousel_2x.jpg",
       "kind": "image",
-      "ok": true
+      "ok": true,
+      "cached": true
     },
     {
       "remote": "https://www.isuzuute.com.au/-/media/project/apple-touch-icon.png",
       "local": "public/seo/apple-touch-icon.png",
       "kind": "seo",
-      "ok": true
+      "ok": true,
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/off-road-adventure/outback-state-of-mind/kimberley-card-carousel_2x.jpg?rev=623c8aa8d8844796b18df55b12cd6589",
       "local": "public/images/kimberley-card-carousel_2x.jpg",
       "kind": "image",
-      "ok": true
+      "ok": true,
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/other/open-graph-images/iua_og-image_homepage.jpg?rev=42e72438d64e46f5be25dad2f68751d6",
       "local": "public/seo/iua_og-image_homepage.jpg",
       "kind": "seo",
-      "ok": true
+      "ok": true,
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/off-road-adventure/the-ultimate-ski-wagon/the-ultimate-ski-wagon-card-carousel_2x.jpg?rev=62aae799c9c6436ba8d930ffe1717ff6",
       "local": "public/images/the-ultimate-ski-wagon-card-carousel_2x.jpg",
       "kind": "image",
-      "ok": true
+      "ok": true,
+      "cached": true
     },
     {
       "remote": "https://cdn-iua.dataweavers.io/-/media/discover/featured-story/off-road-adventure/one-tank-treks/one-tank-treks-card-carousel_2x.jpg?rev=632e8e41e35042fe806d70d6b3c83374",
       "local": "public/images/one-tank-treks-card-carousel_2x.jpg",
       "kind": "image",
-      "ok": true
+      "ok": true,
+      "cached": true
     }
   ]
 }

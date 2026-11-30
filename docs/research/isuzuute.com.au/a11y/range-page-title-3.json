@@ -1,0 +1,40 @@
+{
+  "landmark": {
+    "tag": "section",
+    "role": "",
+    "label": "",
+    "roledescription": ""
+  },
+  "headings": [
+    {
+      "level": "1",
+      "text": "Latest News & Stories"
+    }
+  ],
+  "interactive": [],
+  "images": [],
+  "svgs": [],
+  "bgImages": 0,
+  "contrast": [
+    {
+      "text": "Latest News & Stories",
+      "color": "rgb(40, 40, 40)",
+      "bg": "rgb(255, 255, 255)",
+      "size": "48px",
+      "ratio": 14.74,
+      "need": 3,
+      "fail": false
+    }
+  ],
+  "motion": {
+    "animated": false,
+    "transitions": false,
+    "autoplayCarousel": false,
+    "video": false
+  },
+  "tabOrder": [],
+  "smallTargetsPhone": [],
+  "siteHasReducedMotionRules": false,
+  "section": "range-page-title-3",
+  "route": "/"
+}

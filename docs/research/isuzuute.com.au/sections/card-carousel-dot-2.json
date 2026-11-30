@@ -1,0 +1,30 @@
+{
+  "url": "https://www.isuzuute.com.au",
+  "viewport": "pc",
+  "generatedAt": "2026-11-30T08:09:05.659Z",
+  "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1)",
+  "trigger": "click:body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(1) > :nth-child(2) > :nth-child(1) > :nth-child(2)",
+  "settleMs": 500,
+  "diff": [
+    {
+      "path": "section > div[0] > div[0] > div[0] > div[0] > button[0]",
+      "prop": "opacity",
+      "before": "0.25",
+      "after": "0.75"
+    },
+    {
+      "path": "section > div[0] > div[0] > div[0] > div[0] > button[0]::before",
+      "prop": "opacity",
+      "before": "0.25",
+      "after": "0.75"
+    },
+    {
+      "path": "section > div[0] > div[0] > div[0] > div[0] > button[0]",
+      "prop": "(classes)",
+      "before": "slick-prev slick-arrow slick-disabled",
+      "after": "slick-prev slick-arrow"
+    }
+  ],
+  "added": [],
+  "removed": []
+}

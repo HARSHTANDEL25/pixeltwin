@@ -1,0 +1,3329 @@
+{
+  "url": "https://www.isuzuute.com.au",
+  "generatedAt": "2026-11-30T08:15:58.959Z",
+  "viewport": "pc",
+  "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+  "format": "compact-v1",
+  "tree": {
+    "tag": "footer",
+    "classes": null,
+    "text": null,
+    "rect": {
+      "x": 0,
+      "y": 5919.7,
+      "pageX": 0,
+      "pageY": 5919.7,
+      "w": 1440,
+      "h": 753
+    },
+    "childCount": 1,
+    "style": "s1",
+    "children": [
+      {
+        "tag": "div",
+        "classes": "container",
+        "text": null,
+        "rect": {
+          "x": 45,
+          "y": 5953.7,
+          "pageX": 45,
+          "pageY": 5953.7,
+          "w": 1350,
+          "h": 625
+        },
+        "childCount": 3,
+        "style": "s2",
+        "children": [
+          {
+            "tag": "div",
+            "classes": "footer-row",
+            "text": null,
+            "rect": {
+              "x": 70,
+              "y": 5953.7,
+              "pageX": 70,
+              "pageY": 5953.7,
+              "w": 1300,
+              "h": 273
+            },
+            "childCount": 5,
+            "style": "s3",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 70,
+                  "y": 5953.7,
+                  "pageX": 70,
+                  "pageY": 5953.7,
+                  "w": 260,
+                  "h": 273
+                },
+                "childCount": 2,
+                "style": "s4",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "https://www.isuzuute.com.au/d-max/overview",
+                    "rect": {
+                      "x": 70,
+                      "y": 6013.7,
+                      "pageX": 70,
+                      "pageY": 6013.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s5",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "D-MAX",
+                        "rect": {
+                          "x": 70,
+                          "y": 6013.7,
+                          "pageX": 70,
+                          "pageY": 6013.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s6",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 70,
+                      "y": 6056.7,
+                      "pageX": 70,
+                      "pageY": 6056.7,
+                      "w": 260,
+                      "h": 170
+                    },
+                    "childCount": 10,
+                    "style": "s7",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6056.7,
+                          "pageX": 70,
+                          "pageY": 6056.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6073.7,
+                          "pageX": 70,
+                          "pageY": 6073.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6090.7,
+                          "pageX": 70,
+                          "pageY": 6090.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6107.7,
+                          "pageX": 70,
+                          "pageY": 6107.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6124.7,
+                          "pageX": 70,
+                          "pageY": 6124.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6141.7,
+                          "pageX": 70,
+                          "pageY": 6141.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6158.7,
+                          "pageX": 70,
+                          "pageY": 6158.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6175.7,
+                          "pageX": 70,
+                          "pageY": 6175.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6192.7,
+                          "pageX": 70,
+                          "pageY": 6192.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6209.7,
+                          "pageX": 70,
+                          "pageY": 6209.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 330,
+                  "y": 5953.7,
+                  "pageX": 330,
+                  "pageY": 5953.7,
+                  "w": 260,
+                  "h": 273
+                },
+                "childCount": 2,
+                "style": "s4",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "https://www.isuzuute.com.au/mu-x/overview",
+                    "rect": {
+                      "x": 330,
+                      "y": 6013.7,
+                      "pageX": 330,
+                      "pageY": 6013.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s5",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "MU-X",
+                        "rect": {
+                          "x": 330,
+                          "y": 6013.7,
+                          "pageX": 330,
+                          "pageY": 6013.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s6",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 330,
+                      "y": 6056.7,
+                      "pageX": 330,
+                      "pageY": 6056.7,
+                      "w": 260,
+                      "h": 170
+                    },
+                    "childCount": 10,
+                    "style": "s7",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6056.7,
+                          "pageX": 330,
+                          "pageY": 6056.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6073.7,
+                          "pageX": 330,
+                          "pageY": 6073.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6090.7,
+                          "pageX": 330,
+                          "pageY": 6090.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6107.7,
+                          "pageX": 330,
+                          "pageY": 6107.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6124.7,
+                          "pageX": 330,
+                          "pageY": 6124.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6141.7,
+                          "pageX": 330,
+                          "pageY": 6141.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6158.7,
+                          "pageX": 330,
+                          "pageY": 6158.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6175.7,
+                          "pageX": 330,
+                          "pageY": 6175.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6192.7,
+                          "pageX": 330,
+                          "pageY": 6192.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6209.7,
+                          "pageX": 330,
+                          "pageY": 6209.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 590,
+                  "y": 5953.7,
+                  "pageX": 590,
+                  "pageY": 5953.7,
+                  "w": 260,
+                  "h": 137
+                },
+                "childCount": 2,
+                "style": "s9",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "https://www.isuzuute.com.au/offers/current-offers",
+                    "rect": {
+                      "x": 590,
+                      "y": 6013.7,
+                      "pageX": 590,
+                      "pageY": 6013.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s5",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "Offers",
+                        "rect": {
+                          "x": 590,
+                          "y": 6013.7,
+                          "pageX": 590,
+                          "pageY": 6013.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s6",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 590,
+                      "y": 6056.7,
+                      "pageX": 590,
+                      "pageY": 6056.7,
+                      "w": 260,
+                      "h": 34
+                    },
+                    "childCount": 2,
+                    "style": "s10",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6056.7,
+                          "pageX": 590,
+                          "pageY": 6056.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6073.7,
+                          "pageX": 590,
+                          "pageY": 6073.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 850,
+                  "y": 5953.7,
+                  "pageX": 850,
+                  "pageY": 5953.7,
+                  "w": 260,
+                  "h": 205
+                },
+                "childCount": 2,
+                "style": "s11",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "https://www.isuzuute.com.au/service-plus/overview",
+                    "rect": {
+                      "x": 850,
+                      "y": 6013.7,
+                      "pageX": 850,
+                      "pageY": 6013.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s5",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "Service Plus",
+                        "rect": {
+                          "x": 850,
+                          "y": 6013.7,
+                          "pageX": 850,
+                          "pageY": 6013.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s6",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 850,
+                      "y": 6056.7,
+                      "pageX": 850,
+                      "pageY": 6056.7,
+                      "w": 260,
+                      "h": 102
+                    },
+                    "childCount": 6,
+                    "style": "s12",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 850,
+                          "y": 6056.7,
+                          "pageX": 850,
+                          "pageY": 6056.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 850,
+                          "y": 6073.7,
+                          "pageX": 850,
+                          "pageY": 6073.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 850,
+                          "y": 6090.7,
+                          "pageX": 850,
+                          "pageY": 6090.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 850,
+                          "y": 6107.7,
+                          "pageX": 850,
+                          "pageY": 6107.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 850,
+                          "y": 6124.7,
+                          "pageX": 850,
+                          "pageY": 6124.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 850,
+                          "y": 6141.7,
+                          "pageX": 850,
+                          "pageY": 6141.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col mbl-col",
+                "text": null,
+                "rect": {
+                  "x": 1110,
+                  "y": 5953.7,
+                  "pageX": 1110,
+                  "pageY": 5953.7,
+                  "w": 260,
+                  "h": 207
+                },
+                "childCount": 3,
+                "style": "s13",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "/offers/sign-up-to-isuzu-news-and-offers",
+                    "rect": {
+                      "x": 1110,
+                      "y": 6013.7,
+                      "pageX": 1110,
+                      "pageY": 6013.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s5",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "subscribe for news and offers",
+                        "rect": {
+                          "x": 1110,
+                          "y": 6013.7,
+                          "pageX": 1110,
+                          "pageY": 6013.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s6",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "a",
+                    "classes": "sgn-up-btn btn-round",
+                    "text": "SUBSCRIBE",
+                    "href": "/offers/sign-up-to-isuzu-news-and-offers",
+                    "rect": {
+                      "x": 1110,
+                      "y": 6056.7,
+                      "pageX": 1110,
+                      "pageY": 6056.7,
+                      "w": 138.69,
+                      "h": 44
+                    },
+                    "pseudo": {
+                      "::after": {
+                        "content": "\"\"",
+                        "width": "12px",
+                        "height": "12px",
+                        "backgroundImage": "url(\"https://cdn-iua.dataweavers.io/app/b49d073844cecfbf13d700671f65d1d1.png\")",
+                        "backgroundSize": "100% auto",
+                        "opacity": "1",
+                        "display": "inline-block",
+                        "borderColor": "rgb(255, 255, 255)",
+                        "margin": "0px 0px 0px 14px",
+                        "transition": "all"
+                      }
+                    },
+                    "childCount": 0,
+                    "style": "s14",
+                    "children": []
+                  },
+                  {
+                    "tag": "div",
+                    "classes": "footer-social-links",
+                    "text": null,
+                    "rect": {
+                      "x": 1110,
+                      "y": 6130.7,
+                      "pageX": 1110,
+                      "pageY": 6130.7,
+                      "w": 260,
+                      "h": 30
+                    },
+                    "childCount": 4,
+                    "style": "s15",
+                    "children": [
+                      {
+                        "tag": "a",
+                        "classes": null,
+                        "text": null,
+                        "href": "https://www.facebook.com/isuzuute",
+                        "rect": {
+                          "x": 1110,
+                          "y": 6140.7,
+                          "pageX": 1110,
+                          "pageY": 6140.7,
+                          "w": 35,
+                          "h": 13
+                        },
+                        "childCount": 1,
+                        "style": "s5",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "span"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "classes": null,
+                        "text": null,
+                        "href": "https://www.instagram.com/isuzuute_aus",
+                        "rect": {
+                          "x": 1148.56,
+                          "y": 6140.7,
+                          "pageX": 1148.56,
+                          "pageY": 6140.7,
+                          "w": 35,
+                          "h": 13
+                        },
+                        "childCount": 1,
+                        "style": "s5",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "span"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "classes": null,
+                        "text": null,
+                        "href": "https://www.youtube.com/user/IsuzuUTE",
+                        "rect": {
+                          "x": 1187.13,
+                          "y": 6140.7,
+                          "pageX": 1187.13,
+                          "pageY": 6140.7,
+                          "w": 43.13,
+                          "h": 13
+                        },
+                        "childCount": 1,
+                        "style": "s5",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "span"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "classes": null,
+                        "text": null,
+                        "href": "https://www.linkedin.com/company/isuzuuteaustralia/",
+                        "rect": {
+                          "x": 1233.81,
+                          "y": 6140.7,
+                          "pageX": 1233.81,
+                          "pageY": 6140.7,
+                          "w": 20,
+                          "h": 13
+                        },
+                        "childCount": 1,
+                        "style": "s5",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "span"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": "footer-row scd-row",
+            "text": null,
+            "rect": {
+              "x": 70,
+              "y": 6226.7,
+              "pageX": 70,
+              "pageY": 6226.7,
+              "w": 1300,
+              "h": 273
+            },
+            "childCount": 5,
+            "style": "s3",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 70,
+                  "y": 6226.7,
+                  "pageX": 70,
+                  "pageY": 6226.7,
+                  "w": 260,
+                  "h": 188
+                },
+                "childCount": 2,
+                "style": "s16",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "https://www.isuzuute.com.au/events/i-venture-club",
+                    "rect": {
+                      "x": 70,
+                      "y": 6286.7,
+                      "pageX": 70,
+                      "pageY": 6286.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s17",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "I-Venture Club",
+                        "rect": {
+                          "x": 70,
+                          "y": 6286.7,
+                          "pageX": 70,
+                          "pageY": 6286.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s18",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 70,
+                      "y": 6329.7,
+                      "pageX": 70,
+                      "pageY": 6329.7,
+                      "w": 260,
+                      "h": 85
+                    },
+                    "childCount": 5,
+                    "style": "s19",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6329.7,
+                          "pageX": 70,
+                          "pageY": 6329.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6346.7,
+                          "pageX": 70,
+                          "pageY": 6346.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6363.7,
+                          "pageX": 70,
+                          "pageY": 6363.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6380.7,
+                          "pageX": 70,
+                          "pageY": 6380.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 70,
+                          "y": 6397.7,
+                          "pageX": 70,
+                          "pageY": 6397.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 330,
+                  "y": 6226.7,
+                  "pageX": 330,
+                  "pageY": 6226.7,
+                  "w": 260,
+                  "h": 205
+                },
+                "childCount": 2,
+                "style": "s11",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "https://www.isuzuute.com.au/owners/get-the-most-out-of-your-isuzu",
+                    "rect": {
+                      "x": 330,
+                      "y": 6286.7,
+                      "pageX": 330,
+                      "pageY": 6286.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s17",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "Owners",
+                        "rect": {
+                          "x": 330,
+                          "y": 6286.7,
+                          "pageX": 330,
+                          "pageY": 6286.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s18",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 330,
+                      "y": 6329.7,
+                      "pageX": 330,
+                      "pageY": 6329.7,
+                      "w": 260,
+                      "h": 102
+                    },
+                    "childCount": 6,
+                    "style": "s12",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6329.7,
+                          "pageX": 330,
+                          "pageY": 6329.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6346.7,
+                          "pageX": 330,
+                          "pageY": 6346.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6363.7,
+                          "pageX": 330,
+                          "pageY": 6363.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6380.7,
+                          "pageX": 330,
+                          "pageY": 6380.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6397.7,
+                          "pageX": 330,
+                          "pageY": 6397.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 330,
+                          "y": 6414.7,
+                          "pageX": 330,
+                          "pageY": 6414.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 590,
+                  "y": 6226.7,
+                  "pageX": 590,
+                  "pageY": 6226.7,
+                  "w": 260,
+                  "h": 273
+                },
+                "childCount": 2,
+                "style": "s4",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "https://www.isuzuute.com.au/discover/experience-isuzu",
+                    "rect": {
+                      "x": 590,
+                      "y": 6286.7,
+                      "pageX": 590,
+                      "pageY": 6286.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s17",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "Discover",
+                        "rect": {
+                          "x": 590,
+                          "y": 6286.7,
+                          "pageX": 590,
+                          "pageY": 6286.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s18",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 590,
+                      "y": 6329.7,
+                      "pageX": 590,
+                      "pageY": 6329.7,
+                      "w": 260,
+                      "h": 170
+                    },
+                    "childCount": 10,
+                    "style": "s7",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6329.7,
+                          "pageX": 590,
+                          "pageY": 6329.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6346.7,
+                          "pageX": 590,
+                          "pageY": 6346.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6363.7,
+                          "pageX": 590,
+                          "pageY": 6363.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6380.7,
+                          "pageX": 590,
+                          "pageY": 6380.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6397.7,
+                          "pageX": 590,
+                          "pageY": 6397.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6414.7,
+                          "pageX": 590,
+                          "pageY": 6414.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6431.7,
+                          "pageX": 590,
+                          "pageY": 6431.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6448.7,
+                          "pageX": 590,
+                          "pageY": 6448.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6465.7,
+                          "pageX": 590,
+                          "pageY": 6465.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 590,
+                          "y": 6482.7,
+                          "pageX": 590,
+                          "pageY": 6482.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 850,
+                  "y": 6226.7,
+                  "pageX": 850,
+                  "pageY": 6226.7,
+                  "w": 260,
+                  "h": 120
+                },
+                "childCount": 2,
+                "style": "s20",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "https://www.isuzuute.com.au/fleet/fleet-enquiries",
+                    "rect": {
+                      "x": 850,
+                      "y": 6286.7,
+                      "pageX": 850,
+                      "pageY": 6286.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s17",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "Fleet",
+                        "rect": {
+                          "x": 850,
+                          "y": 6286.7,
+                          "pageX": 850,
+                          "pageY": 6286.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s18",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 850,
+                      "y": 6329.7,
+                      "pageX": 850,
+                      "pageY": 6329.7,
+                      "w": 260,
+                      "h": 17
+                    },
+                    "childCount": 1,
+                    "style": "s21",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 850,
+                          "y": 6329.7,
+                          "pageX": 850,
+                          "pageY": 6329.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col d-none d-lg-block",
+                "text": null,
+                "rect": {
+                  "x": 1110,
+                  "y": 6226.7,
+                  "pageX": 1110,
+                  "pageY": 6226.7,
+                  "w": 260,
+                  "h": 205
+                },
+                "childCount": 2,
+                "style": "s11",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": null,
+                    "href": "/request-a-brochure",
+                    "rect": {
+                      "x": 1110,
+                      "y": 6286.7,
+                      "pageX": 1110,
+                      "pageY": 6286.7,
+                      "w": 260,
+                      "h": 18
+                    },
+                    "childCount": 1,
+                    "style": "s17",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": "footer-nav-title",
+                        "text": "Buying Tools",
+                        "rect": {
+                          "x": 1110,
+                          "y": 6286.7,
+                          "pageX": 1110,
+                          "pageY": 6286.7,
+                          "w": 260,
+                          "h": 18
+                        },
+                        "childCount": 0,
+                        "style": "s18",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": null,
+                    "text": null,
+                    "rect": {
+                      "x": 1110,
+                      "y": 6329.7,
+                      "pageX": 1110,
+                      "pageY": 6329.7,
+                      "w": 260,
+                      "h": 102
+                    },
+                    "childCount": 6,
+                    "style": "s12",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 1110,
+                          "y": 6329.7,
+                          "pageX": 1110,
+                          "pageY": 6329.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 1110,
+                          "y": 6346.7,
+                          "pageX": 1110,
+                          "pageY": 6346.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 1110,
+                          "y": 6363.7,
+                          "pageX": 1110,
+                          "pageY": 6363.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 1110,
+                          "y": 6380.7,
+                          "pageX": 1110,
+                          "pageY": 6380.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 1110,
+                          "y": 6397.7,
+                          "pageX": 1110,
+                          "pageY": 6397.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": null,
+                        "text": null,
+                        "rect": {
+                          "x": 1110,
+                          "y": 6414.7,
+                          "pageX": 1110,
+                          "pageY": 6414.7,
+                          "w": 260,
+                          "h": 17
+                        },
+                        "childCount": 1,
+                        "style": "s8",
+                        "children": [
+                          {
+                            "truncated": true,
+                            "tag": "a"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": "footer-row thd-row d-lg-flex",
+            "text": null,
+            "rect": {
+              "x": 70,
+              "y": 6499.7,
+              "pageX": 70,
+              "pageY": 6499.7,
+              "w": 1300,
+              "h": 79
+            },
+            "childCount": 2,
+            "style": "s22",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "footer-col footer-col--60 order-lg-1 order-0 mbl-col align-self-center",
+                "text": null,
+                "rect": {
+                  "x": 590,
+                  "y": 6554.7,
+                  "pageX": 590,
+                  "pageY": 6554.7,
+                  "w": 780,
+                  "h": 24
+                },
+                "childCount": 4,
+                "style": "s23",
+                "children": [
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": "Privacy Policy",
+                    "href": "https://www.isuzuute.com.au/privacy-policy",
+                    "rect": {
+                      "x": 602,
+                      "y": 6557.7,
+                      "pageX": 602,
+                      "pageY": 6557.7,
+                      "w": 81.34,
+                      "h": 19.5
+                    },
+                    "childCount": 0,
+                    "style": "s24",
+                    "children": []
+                  },
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": "Terms Of Use",
+                    "href": "https://www.isuzuute.com.au/terms-of-use",
+                    "rect": {
+                      "x": 710.91,
+                      "y": 6557.7,
+                      "pageX": 710.91,
+                      "pageY": 6557.7,
+                      "w": 79.13,
+                      "h": 19.5
+                    },
+                    "childCount": 0,
+                    "style": "s25",
+                    "children": []
+                  },
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": "Collection Notice",
+                    "href": "https://www.isuzuute.com.au/collection-notice-website-and-customer-relations",
+                    "rect": {
+                      "x": 817.59,
+                      "y": 6557.7,
+                      "pageX": 817.59,
+                      "pageY": 6557.7,
+                      "w": 101.97,
+                      "h": 19.5
+                    },
+                    "childCount": 0,
+                    "style": "s26",
+                    "children": []
+                  },
+                  {
+                    "tag": "a",
+                    "classes": null,
+                    "text": "Glossary",
+                    "href": "https://www.isuzuute.com.au/glossary",
+                    "rect": {
+                      "x": 947.13,
+                      "y": 6557.7,
+                      "pageX": 947.13,
+                      "pageY": 6557.7,
+                      "w": 52.48,
+                      "h": 19.5
+                    },
+                    "childCount": 0,
+                    "style": "s27",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": "footer-col footer-col--40 order-lg-0 order-1 mbl-col align-self-center",
+                "text": null,
+                "rect": {
+                  "x": 70,
+                  "y": 6554.7,
+                  "pageX": 70,
+                  "pageY": 6554.7,
+                  "w": 520,
+                  "h": 24
+                },
+                "childCount": 1,
+                "style": "s28",
+                "children": [
+                  {
+                    "tag": "span",
+                    "classes": "cpy-rght",
+                    "text": "© Isuzu UTE Australia 2026",
+                    "rect": {
+                      "x": 70,
+                      "y": 6560.7,
+                      "pageX": 70,
+                      "pageY": 6560.7,
+                      "w": 159.02,
+                      "h": 13
+                    },
+                    "childCount": 0,
+                    "style": "s29",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styleTable": {
+    "s1": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "aktiv_grotesk",
+      "lineHeight": "24px",
+      "color": "rgb(73, 73, 73)",
+      "textAlign": "left",
+      "backgroundColor": "rgb(40, 40, 40)",
+      "backgroundPosition": "0% 0%",
+      "paddingTop": "34px",
+      "paddingBottom": "94px",
+      "width": "1440px",
+      "height": "753px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "fontStretch": "100%",
+      "textWrap": "wrap",
+      "hyphens": "manual",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "720px 376.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s2": {
+      "backgroundPosition": "0% 0%",
+      "paddingRight": "25px",
+      "paddingLeft": "25px",
+      "marginRight": "45px",
+      "marginLeft": "45px",
+      "width": "1350px",
+      "height": "625px",
+      "maxWidth": "1350px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "675px 312.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s3": {
+      "backgroundPosition": "0% 0%",
+      "width": "1300px",
+      "height": "273px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "overflow": "hidden",
+      "overflowX": "hidden",
+      "overflowY": "hidden",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "650px 136.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s4": {
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "273px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 136.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s5": {
+      "fontSize": "13px",
+      "lineHeight": "19.5px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundPosition": "0% 0%",
+      "display": "inline",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(255, 255, 255)",
+      "opacity": "1",
+      "transition": "all",
+      "cursor": "pointer",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(255, 255, 255)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(255, 255, 255)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(255, 255, 255)",
+      "borderRightColor": "rgb(255, 255, 255)",
+      "borderBottomColor": "rgb(255, 255, 255)",
+      "borderLeftColor": "rgb(255, 255, 255)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(255, 255, 255)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "0px 0px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s6": {
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "fontFamily": "riftdemi",
+      "lineHeight": "18px",
+      "backgroundPosition": "0% 0%",
+      "marginTop": "60px",
+      "marginBottom": "25px",
+      "width": "260px",
+      "height": "18px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(255, 255, 255)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(255, 255, 255)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(255, 255, 255)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(255, 255, 255)",
+      "borderRightColor": "rgb(255, 255, 255)",
+      "borderBottomColor": "rgb(255, 255, 255)",
+      "borderLeftColor": "rgb(255, 255, 255)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(255, 255, 255)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 9px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s7": {
+      "lineHeight": "16px",
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "170px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 85px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s8": {
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "17px",
+      "display": "list-item",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 8.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s9": {
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "137px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 68.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s10": {
+      "lineHeight": "16px",
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "34px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 17px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s11": {
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "205px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 102.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s12": {
+      "lineHeight": "16px",
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "102px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 51px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s13": {
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "207px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 103.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s14": {
+      "fontSize": "18px",
+      "fontFamily": "riftdemi",
+      "lineHeight": "18px",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "uppercase",
+      "backgroundColor": "rgb(194, 19, 0)",
+      "backgroundPosition": "0% 0%",
+      "paddingTop": "12px",
+      "paddingRight": "22.4px",
+      "paddingBottom": "12px",
+      "paddingLeft": "22.4px",
+      "marginBottom": "30px",
+      "width": "138.688px",
+      "height": "44px",
+      "display": "inline-block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderRadius": "25px",
+      "borderTopWidth": "1px",
+      "borderBottomWidth": "1px",
+      "borderLeftWidth": "1px",
+      "borderRightWidth": "1px",
+      "borderColor": "rgb(194, 19, 0)",
+      "borderStyle": "solid",
+      "opacity": "1",
+      "transition": "0.8s",
+      "cursor": "pointer",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(255, 255, 255)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(255, 255, 255)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(194, 19, 0)",
+      "borderRightColor": "rgb(194, 19, 0)",
+      "borderBottomColor": "rgb(194, 19, 0)",
+      "borderLeftColor": "rgb(194, 19, 0)",
+      "borderTopStyle": "solid",
+      "borderRightStyle": "solid",
+      "borderBottomStyle": "solid",
+      "borderLeftStyle": "solid",
+      "borderTopLeftRadius": "25px",
+      "borderTopRightRadius": "25px",
+      "borderBottomRightRadius": "25px",
+      "borderBottomLeftRadius": "25px",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(255, 255, 255)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "69.3438px 22px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s15": {
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "30px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 15px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s16": {
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "188px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 94px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s17": {
+      "fontSize": "13px",
+      "lineHeight": "19.5px",
+      "color": "rgb(118, 118, 118)",
+      "backgroundPosition": "0% 0%",
+      "display": "inline",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(118, 118, 118)",
+      "opacity": "1",
+      "transition": "all",
+      "cursor": "pointer",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(118, 118, 118)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(118, 118, 118)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(118, 118, 118)",
+      "borderRightColor": "rgb(118, 118, 118)",
+      "borderBottomColor": "rgb(118, 118, 118)",
+      "borderLeftColor": "rgb(118, 118, 118)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(118, 118, 118)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "0px 0px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s18": {
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "fontFamily": "riftdemi",
+      "lineHeight": "18px",
+      "backgroundPosition": "0% 0%",
+      "marginTop": "60px",
+      "marginBottom": "25px",
+      "width": "260px",
+      "height": "18px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(118, 118, 118)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(118, 118, 118)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(118, 118, 118)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(118, 118, 118)",
+      "borderRightColor": "rgb(118, 118, 118)",
+      "borderBottomColor": "rgb(118, 118, 118)",
+      "borderLeftColor": "rgb(118, 118, 118)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(118, 118, 118)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 9px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s19": {
+      "lineHeight": "16px",
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "85px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 42.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s20": {
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "120px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 60px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s21": {
+      "lineHeight": "16px",
+      "backgroundPosition": "0% 0%",
+      "width": "260px",
+      "height": "17px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "130px 8.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s22": {
+      "backgroundPosition": "0% 0%",
+      "paddingTop": "55px",
+      "width": "1300px",
+      "height": "79px",
+      "display": "flex",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "overflow": "hidden",
+      "overflowX": "hidden",
+      "overflowY": "hidden",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "650px 39.5px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s23": {
+      "backgroundPosition": "0% 0%",
+      "width": "780px",
+      "height": "24px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "1",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "390px 12px",
+      "alignSelf": "center",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s24": {
+      "fontSize": "13px",
+      "lineHeight": "19.5px",
+      "color": "rgb(118, 118, 118)",
+      "backgroundPosition": "0% 0%",
+      "marginRight": "12px",
+      "marginLeft": "12px",
+      "width": "81.3438px",
+      "height": "19.5px",
+      "display": "inline-block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(118, 118, 118)",
+      "opacity": "1",
+      "transition": "all",
+      "cursor": "pointer",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(118, 118, 118)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(118, 118, 118)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(118, 118, 118)",
+      "borderRightColor": "rgb(118, 118, 118)",
+      "borderBottomColor": "rgb(118, 118, 118)",
+      "borderLeftColor": "rgb(118, 118, 118)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(118, 118, 118)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "40.6719px 9.75px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s25": {
+      "fontSize": "13px",
+      "lineHeight": "19.5px",
+      "color": "rgb(118, 118, 118)",
+      "backgroundPosition": "0% 0%",
+      "marginRight": "12px",
+      "marginLeft": "12px",
+      "width": "79.125px",
+      "height": "19.5px",
+      "display": "inline-block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(118, 118, 118)",
+      "opacity": "1",
+      "transition": "all",
+      "cursor": "pointer",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(118, 118, 118)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(118, 118, 118)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(118, 118, 118)",
+      "borderRightColor": "rgb(118, 118, 118)",
+      "borderBottomColor": "rgb(118, 118, 118)",
+      "borderLeftColor": "rgb(118, 118, 118)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(118, 118, 118)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "39.5625px 9.75px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s26": {
+      "fontSize": "13px",
+      "lineHeight": "19.5px",
+      "color": "rgb(118, 118, 118)",
+      "backgroundPosition": "0% 0%",
+      "marginRight": "12px",
+      "marginLeft": "12px",
+      "width": "101.969px",
+      "height": "19.5px",
+      "display": "inline-block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(118, 118, 118)",
+      "opacity": "1",
+      "transition": "all",
+      "cursor": "pointer",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(118, 118, 118)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(118, 118, 118)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(118, 118, 118)",
+      "borderRightColor": "rgb(118, 118, 118)",
+      "borderBottomColor": "rgb(118, 118, 118)",
+      "borderLeftColor": "rgb(118, 118, 118)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(118, 118, 118)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "50.9844px 9.75px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s27": {
+      "fontSize": "13px",
+      "lineHeight": "19.5px",
+      "color": "rgb(118, 118, 118)",
+      "backgroundPosition": "0% 0%",
+      "marginRight": "12px",
+      "marginLeft": "12px",
+      "width": "52.4844px",
+      "height": "19.5px",
+      "display": "inline-block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(118, 118, 118)",
+      "opacity": "1",
+      "transition": "all",
+      "cursor": "pointer",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(118, 118, 118)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(118, 118, 118)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(118, 118, 118)",
+      "borderRightColor": "rgb(118, 118, 118)",
+      "borderBottomColor": "rgb(118, 118, 118)",
+      "borderLeftColor": "rgb(118, 118, 118)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(118, 118, 118)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "26.2422px 9.75px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s28": {
+      "backgroundPosition": "0% 0%",
+      "width": "520px",
+      "height": "24px",
+      "display": "block",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(73, 73, 73)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(73, 73, 73)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(73, 73, 73)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(73, 73, 73)",
+      "borderRightColor": "rgb(73, 73, 73)",
+      "borderBottomColor": "rgb(73, 73, 73)",
+      "borderLeftColor": "rgb(73, 73, 73)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(73, 73, 73)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "260px 12px",
+      "alignSelf": "center",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    },
+    "s29": {
+      "fontSize": "13px",
+      "lineHeight": "19.5px",
+      "color": "rgb(118, 118, 118)",
+      "backgroundPosition": "0% 0%",
+      "display": "inline",
+      "flexDirection": "row",
+      "flexWrap": "nowrap",
+      "gridAutoFlow": "row",
+      "borderColor": "rgb(118, 118, 118)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%",
+      "textOverflow": "clip",
+      "order": "0",
+      "flexGrow": "0",
+      "flexShrink": "1",
+      "verticalAlign": "baseline",
+      "textDecorationColor": "rgb(118, 118, 118)",
+      "textDecorationStyle": "solid",
+      "webkitTextStrokeColor": "rgb(118, 118, 118)",
+      "boxSizing": "border-box",
+      "borderTopColor": "rgb(118, 118, 118)",
+      "borderRightColor": "rgb(118, 118, 118)",
+      "borderBottomColor": "rgb(118, 118, 118)",
+      "borderLeftColor": "rgb(118, 118, 118)",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(118, 118, 118)",
+      "backgroundRepeat": "repeat",
+      "backgroundClip": "border-box",
+      "backgroundOrigin": "padding-box",
+      "backgroundAttachment": "scroll",
+      "transformOrigin": "0px 0px",
+      "fill": "rgb(0, 0, 0)",
+      "strokeWidth": "1px"
+    }
+  }
+}
