@@ -5,6 +5,7 @@
  * change these functions to fetch and map into the same types. Components and
  * pages don't change. Only call this from Server Components.
  */
+import { demoIndex } from "@/data/demo";
 import { pages } from "@/data/pages";
 import type { PageEntry } from "@/types/sections";
 
@@ -14,4 +15,8 @@ export async function getPage(slug: string): Promise<PageEntry | null> {
 
 export async function getAllPageSlugs(): Promise<string[]> {
   return Object.keys(pages);
+}
+
+export async function getDemoIndex(): Promise<typeof demoIndex> {
+  return demoIndex;
 }

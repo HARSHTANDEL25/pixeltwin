@@ -1,0 +1,8 @@
+# Files the Vercel build does not need (the CLI already skips node_modules, .next, .git, .vercel).
+/.next-dev
+/docs
+/.claude
+/.playwright
+/temp
+*.log
+/.env*
