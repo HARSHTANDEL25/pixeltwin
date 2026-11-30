@@ -1,0 +1,81 @@
+import type { FeatureCarouselEntry } from "@/types/sections";
+
+/** Partnerships feature carousel (spec: docs/research/components/home/feature-carousel.spec.md). Verbatim copy. */
+export const featureCarouselPartnerships: FeatureCarouselEntry = {
+  id: "section-feature-carousel-2",
+  type: "sectionFeatureCarousel",
+  slides: [
+    {
+      id: "section-feature-split-slsa",
+      type: "sectionFeatureSplit",
+      heading: "SURF LIFE SAVING AUSTRALIA",
+      body: "Isuzu UTE Australia is pledging support to the national symbol of beach safety, Surf Life Saving Australia, with a fleet of Isuzu D-MAX utes and MU-X SUVs.",
+      cta: { label: "Find Out More", href: "/surf-life-saving-australia" },
+      image: {
+        url: "/images/slsa-featured-carousel-desktop_2x.jpg",
+        alt: "",
+        width: 3260,
+        height: 1460,
+        mimeType: "image/jpeg",
+      },
+      imageMobile: {
+        url: "/images/slsa-featured-carousel-mobile_2x.jpg",
+        alt: "",
+        width: 1538,
+        height: 1232,
+        mimeType: "image/jpeg",
+      },
+      panelTheme: "light",
+      alignment: "left",
+      textAlign: "left",
+    },
+    {
+      id: "section-feature-split-football-australia",
+      type: "sectionFeatureSplit",
+      heading: "FOOTBALL AUSTRALIA",
+      body: "Isuzu UTE Australia is proud to be the Official Automotive Partner of Football Australia, supporting the CommBank Socceroos, CommBank Matildas and the next generation of footballers across the nation.",
+      cta: { label: "Find Out More", href: "/discover/news/football-australia-partnership" },
+      image: {
+        url: "/images/football-australia-featured-carousel-desktop_2x.jpg",
+        alt: "",
+        width: 3260,
+        height: 1460,
+        mimeType: "image/jpeg",
+      },
+      imageMobile: {
+        url: "/images/football-australia-featured-carousel-mobile_2x.jpg",
+        alt: "",
+        width: 1538,
+        height: 1232,
+        mimeType: "image/jpeg",
+      },
+      panelTheme: "light",
+      alignment: "left",
+      textAlign: "left",
+    },
+    {
+      id: "section-feature-split-rfds",
+      type: "sectionFeatureSplit",
+      heading: "ROYAL FLYING DOCTOR SERVICE",
+      body: "Isuzu UTE Australia is proud to be a Major National Partner of the Royal Flying Doctor Service (RFDS), delivering better health outcomes to Australians living beyond the reach of mainstream medical services.",
+      cta: { label: "Find Out More", href: "/royal-flying-doctor-service" },
+      image: {
+        url: "/images/rfds-featured-carousel-desktop_2x.jpg",
+        alt: "",
+        width: 3260,
+        height: 1460,
+        mimeType: "image/jpeg",
+      },
+      imageMobile: {
+        url: "/images/rfds-featured-carousel-mobile_2x.jpg",
+        alt: "",
+        width: 1538,
+        height: 1232,
+        mimeType: "image/jpeg",
+      },
+      panelTheme: "light",
+      alignment: "left",
+      textAlign: "left",
+    },
+  ],
+};

@@ -1,0 +1,257 @@
+{
+  "url": "https://www.isuzuute.com.au",
+  "generatedAt": "2026-11-27T09:56:10.313Z",
+  "viewports": {
+    "phone": 390,
+    "ipad": 768,
+    "pc": 1440
+  },
+  "sections": [
+    {
+      "selector": "section.card-pair",
+      "name": "card-pair",
+      "phone": {
+        "width": 390,
+        "height": 843,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 843.36
+      },
+      "ipad": {
+        "width": 768,
+        "height": 364,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 363.84
+      },
+      "pc": {
+        "width": 1440,
+        "height": 469,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 468.91
+      },
+      "summary": {
+        "changes": [
+          "columns: 2 (pc) → 1 (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8)",
+      "name": "card-pair-2",
+      "phone": {
+        "width": 390,
+        "height": 843,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 842.84
+      },
+      "ipad": {
+        "width": 768,
+        "height": 364,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 363.84
+      },
+      "pc": {
+        "width": 1440,
+        "height": 469,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 468.91
+      },
+      "summary": {
+        "changes": [
+          "columns: 2 (pc) → 1 (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    },
+    {
+      "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(13)",
+      "name": "card-pair-3",
+      "phone": {
+        "width": 390,
+        "height": 813,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 1,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 813.36
+      },
+      "ipad": {
+        "width": 768,
+        "height": 334,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 333.84
+      },
+      "pc": {
+        "width": 1440,
+        "height": 469,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "flex",
+          "flexDirection": "row",
+          "flexWrap": "wrap",
+          "gridColumns": null,
+          "realColumns": 2,
+          "itemCount": 2,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": null,
+        "paddingX": "0px / 0px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 468.91
+      },
+      "summary": {
+        "changes": [
+          "columns: 2 (pc) → 1 (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    }
+  ]
+}

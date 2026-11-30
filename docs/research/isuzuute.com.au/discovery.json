@@ -1,0 +1,1286 @@
+{
+  "site": "https://www.isuzuute.com.au",
+  "generatedAt": "2026-11-27T09:55:26.315Z",
+  "pageCount": 4,
+  "componentCount": 22,
+  "sectionCount": 59,
+  "failures": [],
+  "components": [
+    {
+      "name": "SiteHeader",
+      "kebab": "site-header",
+      "kind": "global",
+      "instanceCount": 4,
+      "pages": [
+        "/",
+        "/find-a-dealer",
+        "/d-max/overview",
+        "/d-max/range"
+      ],
+      "hints": {
+        "images": 15,
+        "links": 76,
+        "buttons": 12,
+        "carousel": false,
+        "tabs": false,
+        "accordion": true,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "div.iua-nav",
+          "heading": "",
+          "height": 73,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--01.png"
+        },
+        {
+          "route": "/find-a-dealer",
+          "url": "https://www.isuzuute.com.au/find-a-dealer",
+          "selector": "div.iua-nav",
+          "heading": "",
+          "height": 73,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/find-a-dealer--01.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "div.iua-nav",
+          "heading": "",
+          "height": 73,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--01.png"
+        },
+        {
+          "route": "/d-max/range",
+          "url": "https://www.isuzuute.com.au/d-max/range",
+          "selector": "div.iua-nav",
+          "heading": "",
+          "height": 73,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-range--01.png"
+        }
+      ]
+    },
+    {
+      "name": "HeroCarousel",
+      "kebab": "hero-carousel",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 22,
+        "links": 11,
+        "buttons": 18,
+        "carousel": true,
+        "tabs": true,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "section.container-fluid",
+          "heading": "ISUZU UTEINSURANCE",
+          "height": 660,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--02.png"
+        }
+      ]
+    },
+    {
+      "name": "ChooseYourVehicle",
+      "kebab": "choose-your-vehicle",
+      "kind": "section",
+      "instanceCount": 2,
+      "pages": [
+        "/",
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 5,
+        "links": 4,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "section#unlockyouradventure",
+          "heading": "Unlock your Adventure",
+          "height": 723,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--03.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#chooseyourengine",
+          "heading": "Choose Your Engine",
+          "height": 675,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--28.png"
+        }
+      ]
+    },
+    {
+      "name": "BuyingTools",
+      "kebab": "buying-tools",
+      "kind": "section",
+      "instanceCount": 2,
+      "pages": [
+        "/",
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 4,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "div.ch-buying-tools",
+          "heading": "",
+          "height": 216,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--04.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "div.ch-buying-tools",
+          "heading": "",
+          "height": 216,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--25.png"
+        }
+      ]
+    },
+    {
+      "name": "FeatureCarousel",
+      "kebab": "feature-carousel",
+      "kind": "section",
+      "instanceCount": 5,
+      "pages": [
+        "/",
+        "/d-max/overview",
+        "/d-max/range"
+      ],
+      "hints": {
+        "images": 2,
+        "links": 1,
+        "buttons": 2,
+        "carousel": true,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "section.theme-light--bg",
+          "heading": "THE D-MAX BLADE",
+          "height": 602,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--05.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(11) > :nth-child(1)",
+          "heading": "ROYAL FLYING DOCTOR SERVICE",
+          "height": 698,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--09.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8) > :nth-child(1)",
+          "heading": "THE D-MAX X-RIDER",
+          "height": 626,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--09.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(17) > :nth-child(1)",
+          "heading": "",
+          "height": 581,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--17.png"
+        },
+        {
+          "route": "/d-max/range",
+          "url": "https://www.isuzuute.com.au/d-max/range",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "heading": "THE D-MAX BLADE",
+          "height": 602,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-range--04.png"
+        }
+      ]
+    },
+    {
+      "name": "CardPair",
+      "kebab": "card-pair",
+      "kind": "section",
+      "instanceCount": 5,
+      "pages": [
+        "/",
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 4,
+        "links": 8,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "section.card-pair",
+          "heading": "",
+          "height": 469,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--06.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8)",
+          "heading": "",
+          "height": 469,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--07.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(13)",
+          "heading": "",
+          "height": 469,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--11.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section.card-pair",
+          "heading": "",
+          "height": 527,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--12.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(31)",
+          "heading": "",
+          "height": 503,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--29.png"
+        }
+      ]
+    },
+    {
+      "name": "RangePageTitle",
+      "kebab": "range-page-title",
+      "kind": "section",
+      "instanceCount": 13,
+      "pages": [
+        "/",
+        "/d-max/overview",
+        "/d-max/range"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 0,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "section#partnerships",
+          "heading": "Partnerships",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--08.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "section#financeampinsurance",
+          "heading": "Finance & Insurance",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--10.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "section#latestnewsstories",
+          "heading": "Latest News & Stories",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--12.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#dmaxhighlights",
+          "heading": "D-MAX HIGHLIGHTS",
+          "height": 152,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--05.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#standoutfromthecrowd",
+          "heading": "STAND OUT FROM THE CROWD",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--08.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#yourchoiceofengine",
+          "heading": "YOUR CHOICE OF ENGINE",
+          "height": 246,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--11.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#adventureiseverywhere",
+          "heading": "ADVENTURE IS EVERYWHERE",
+          "height": 128,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--16.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#offroadcapability",
+          "heading": "OFF-ROAD CAPABILITY",
+          "height": 152,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--18.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#powerfultechnology",
+          "heading": "POWERFUL TECHNOLOGY",
+          "height": 152,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--20.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#safetydriverassistance",
+          "heading": "SAFETY & DRIVER ASSISTANCE",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--23.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#compareisuzudmaxmodels",
+          "heading": "COMPARE ISUZU D-MAX MODELS",
+          "height": 294,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--26.png"
+        },
+        {
+          "route": "/d-max/range",
+          "url": "https://www.isuzuute.com.au/d-max/range",
+          "selector": "section#isuzudmaxrangemodels",
+          "heading": "ISUZU D-MAX RANGE & MODELS",
+          "height": 234,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-range--02.png"
+        },
+        {
+          "route": "/d-max/range",
+          "url": "https://www.isuzuute.com.au/d-max/range",
+          "selector": "section#standoutfromthecrowd",
+          "heading": "STAND OUT FROM THE CROWD",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-range--03.png"
+        }
+      ]
+    },
+    {
+      "name": "CardCarousel",
+      "kebab": "card-carousel",
+      "kind": "section",
+      "instanceCount": 5,
+      "pages": [
+        "/",
+        "/d-max/overview",
+        "/d-max/range"
+      ],
+      "hints": {
+        "images": 11,
+        "links": 9,
+        "buttons": 6,
+        "carousel": true,
+        "tabs": true,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1)",
+          "heading": "Beach Day, Thaiday Style",
+          "height": 688,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--13.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(5) > :nth-child(1)",
+          "heading": "CHOOSE YOUR ENGINE",
+          "height": 578,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--06.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(9) > :nth-child(1)",
+          "heading": "ENGINEERED FOR ADVENTURE",
+          "height": 673,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--10.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(29) > :nth-child(1)",
+          "heading": "",
+          "height": 793,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--27.png"
+        },
+        {
+          "route": "/d-max/range",
+          "url": "https://www.isuzuute.com.au/d-max/range",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(5) > :nth-child(1)",
+          "heading": "SUPERIOR COMFORT & STYLE",
+          "height": 625,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-range--05.png"
+        }
+      ]
+    },
+    {
+      "name": "AnchorBuyingTool",
+      "kebab": "anchor-buying-tool",
+      "kind": "section",
+      "instanceCount": 2,
+      "pages": [
+        "/",
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 4,
+        "links": 4,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "section#anchorBuyingTool",
+          "heading": "Buying Tools",
+          "height": 365,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--14.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section#anchorBuyingTool",
+          "heading": "Buying Tools",
+          "height": 365,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--32.png"
+        }
+      ]
+    },
+    {
+      "name": "StickyCta",
+      "kebab": "sticky-cta",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 2,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "div.ch-sticky-cta",
+          "heading": "",
+          "height": 76,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--15.png"
+        }
+      ]
+    },
+    {
+      "name": "SiteFooter",
+      "kebab": "site-footer",
+      "kind": "global",
+      "instanceCount": 4,
+      "pages": [
+        "/",
+        "/find-a-dealer",
+        "/d-max/overview",
+        "/d-max/range"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 75,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "heading": "",
+          "height": 753,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--16.png"
+        },
+        {
+          "route": "/find-a-dealer",
+          "url": "https://www.isuzuute.com.au/find-a-dealer",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "heading": "",
+          "height": 753,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/find-a-dealer--03.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "heading": "",
+          "height": 753,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--02.png"
+        },
+        {
+          "route": "/d-max/range",
+          "url": "https://www.isuzuute.com.au/d-max/range",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "heading": "",
+          "height": 753,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-range--07.png"
+        }
+      ]
+    },
+    {
+      "name": "FindDealer",
+      "kebab": "find-dealer",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/find-a-dealer"
+      ],
+      "hints": {
+        "images": 67,
+        "links": 3,
+        "buttons": 17,
+        "carousel": false,
+        "tabs": false,
+        "accordion": true,
+        "form": true,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/find-a-dealer",
+          "url": "https://www.isuzuute.com.au/find-a-dealer",
+          "selector": "main#content",
+          "heading": "Find An Isuzu Ute Dealer",
+          "height": 791,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/find-a-dealer--02.png"
+        }
+      ]
+    },
+    {
+      "name": "Carousel",
+      "kebab": "carousel",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 3,
+        "links": 0,
+        "buttons": 0,
+        "carousel": true,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": true
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section.container-fluid",
+          "heading": "ISUZU D-MAX",
+          "height": 660,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--03.png"
+        }
+      ]
+    },
+    {
+      "name": "ImageTextBlock",
+      "kebab": "image-text-block",
+      "kind": "section",
+      "instanceCount": 4,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 2,
+        "links": 1,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "heading": "Explore the Isuzu D-MAX",
+          "height": 471,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--04.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(21)",
+          "heading": "ADVANCED TECH",
+          "height": 459,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--21.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(25)",
+          "heading": "5-Star ANCAP Safety Rating",
+          "height": 634,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--24.png"
+        },
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(33)",
+          "heading": "",
+          "height": 476,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--30.png"
+        }
+      ]
+    },
+    {
+      "name": "FwBlackLinks",
+      "kebab": "fw-black-links",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 1,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section.iua-container",
+          "heading": "",
+          "height": 80,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--07.png"
+        }
+      ]
+    },
+    {
+      "name": "TonneTowingSection",
+      "kebab": "tonne-towing-section",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 2,
+        "links": 1,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section.bg-image-text-2",
+          "heading": "3.5 Tonne Towing+ Capacity",
+          "height": 500,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--13.png"
+        }
+      ]
+    },
+    {
+      "name": "ThreesixtyApp",
+      "kebab": "threesixty-app",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 0,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section.iua-container.threesixty-app",
+          "heading": "",
+          "height": 859,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--14.png"
+        }
+      ]
+    },
+    {
+      "name": "BtnTertiary",
+      "kebab": "btn-tertiary",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 0,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "a.btn.btn-tertiary",
+          "heading": "",
+          "height": 50,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--15.png"
+        }
+      ]
+    },
+    {
+      "name": "MediaCarousel",
+      "kebab": "media-carousel",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 8,
+        "links": 4,
+        "buttons": 4,
+        "carousel": true,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section.ch-media-carousel",
+          "heading": "",
+          "height": 654,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--19.png"
+        }
+      ]
+    },
+    {
+      "name": "IuaCardDeck",
+      "kebab": "iua-card-deck",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 8,
+        "links": 0,
+        "buttons": 0,
+        "carousel": true,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(23)",
+          "heading": "",
+          "height": 491,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--22.png"
+        }
+      ]
+    },
+    {
+      "name": "FwGraySingleLinkBlock",
+      "kebab": "fw-gray-single-link-block",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/d-max/overview"
+      ],
+      "hints": {
+        "images": 2,
+        "links": 1,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section.iua-container.fw-gray-single-link-block",
+          "heading": "",
+          "height": 140,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--31.png"
+        }
+      ]
+    },
+    {
+      "name": "DisclaimerAccordionContainer",
+      "kebab": "disclaimer-accordion-container",
+      "kind": "section",
+      "instanceCount": 2,
+      "pages": [
+        "/d-max/overview",
+        "/d-max/range"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 2,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/d-max/overview",
+          "url": "https://www.isuzuute.com.au/d-max/overview",
+          "selector": "section.container",
+          "heading": "",
+          "height": 327,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-overview--33.png"
+        },
+        {
+          "route": "/d-max/range",
+          "url": "https://www.isuzuute.com.au/d-max/range",
+          "selector": "section.container",
+          "heading": "",
+          "height": 217,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/d-max-range--06.png"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "url": "https://www.isuzuute.com.au",
+      "title": "Isuzu UTE Australia – Home of the Isuzu D-MAX & MU-X",
+      "sections": [
+        {
+          "component": "SiteHeader",
+          "selector": "div.iua-nav",
+          "heading": ""
+        },
+        {
+          "component": "HeroCarousel",
+          "selector": "section.container-fluid",
+          "heading": "ISUZU UTEINSURANCE"
+        },
+        {
+          "component": "ChooseYourVehicle",
+          "selector": "section#unlockyouradventure",
+          "heading": "Unlock your Adventure"
+        },
+        {
+          "component": "BuyingTools",
+          "selector": "div.ch-buying-tools",
+          "heading": ""
+        },
+        {
+          "component": "FeatureCarousel",
+          "selector": "section.theme-light--bg",
+          "heading": "THE D-MAX BLADE"
+        },
+        {
+          "component": "CardPair",
+          "selector": "section.card-pair",
+          "heading": ""
+        },
+        {
+          "component": "CardPair",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8)",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#partnerships",
+          "heading": "Partnerships"
+        },
+        {
+          "component": "FeatureCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(11) > :nth-child(1)",
+          "heading": "ROYAL FLYING DOCTOR SERVICE"
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#financeampinsurance",
+          "heading": "Finance & Insurance"
+        },
+        {
+          "component": "CardPair",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(13)",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#latestnewsstories",
+          "heading": "Latest News & Stories"
+        },
+        {
+          "component": "CardCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1)",
+          "heading": "Beach Day, Thaiday Style"
+        },
+        {
+          "component": "AnchorBuyingTool",
+          "selector": "section#anchorBuyingTool",
+          "heading": "Buying Tools"
+        },
+        {
+          "component": "StickyCta",
+          "selector": "div.ch-sticky-cta",
+          "heading": ""
+        },
+        {
+          "component": "SiteFooter",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "heading": ""
+        }
+      ]
+    },
+    {
+      "route": "/find-a-dealer",
+      "url": "https://www.isuzuute.com.au/find-a-dealer",
+      "title": "Find a Dealer | Isuzu UTE Australia",
+      "sections": [
+        {
+          "component": "SiteHeader",
+          "selector": "div.iua-nav",
+          "heading": ""
+        },
+        {
+          "component": "FindDealer",
+          "selector": "main#content",
+          "heading": "Find An Isuzu Ute Dealer"
+        },
+        {
+          "component": "SiteFooter",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(1)",
+          "heading": ""
+        }
+      ]
+    },
+    {
+      "route": "/d-max/overview",
+      "url": "https://www.isuzuute.com.au/d-max/overview",
+      "title": "Isuzu D-MAX Ute Features & Range | Isuzu UTE Australia",
+      "sections": [
+        {
+          "component": "SiteHeader",
+          "selector": "div.iua-nav",
+          "heading": ""
+        },
+        {
+          "component": "SiteFooter",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "heading": ""
+        },
+        {
+          "component": "Carousel",
+          "selector": "section.container-fluid",
+          "heading": "ISUZU D-MAX"
+        },
+        {
+          "component": "ImageTextBlock",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "heading": "Explore the Isuzu D-MAX"
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#dmaxhighlights",
+          "heading": "D-MAX HIGHLIGHTS"
+        },
+        {
+          "component": "CardCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(5) > :nth-child(1)",
+          "heading": "CHOOSE YOUR ENGINE"
+        },
+        {
+          "component": "FwBlackLinks",
+          "selector": "section.iua-container",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#standoutfromthecrowd",
+          "heading": "STAND OUT FROM THE CROWD"
+        },
+        {
+          "component": "FeatureCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8) > :nth-child(1)",
+          "heading": "THE D-MAX X-RIDER"
+        },
+        {
+          "component": "CardCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(9) > :nth-child(1)",
+          "heading": "ENGINEERED FOR ADVENTURE"
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#yourchoiceofengine",
+          "heading": "YOUR CHOICE OF ENGINE"
+        },
+        {
+          "component": "CardPair",
+          "selector": "section.card-pair",
+          "heading": ""
+        },
+        {
+          "component": "TonneTowingSection",
+          "selector": "section.bg-image-text-2",
+          "heading": "3.5 Tonne Towing+ Capacity"
+        },
+        {
+          "component": "ThreesixtyApp",
+          "selector": "section.iua-container.threesixty-app",
+          "heading": ""
+        },
+        {
+          "component": "BtnTertiary",
+          "selector": "a.btn.btn-tertiary",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#adventureiseverywhere",
+          "heading": "ADVENTURE IS EVERYWHERE"
+        },
+        {
+          "component": "FeatureCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(17) > :nth-child(1)",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#offroadcapability",
+          "heading": "OFF-ROAD CAPABILITY"
+        },
+        {
+          "component": "MediaCarousel",
+          "selector": "section.ch-media-carousel",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#powerfultechnology",
+          "heading": "POWERFUL TECHNOLOGY"
+        },
+        {
+          "component": "ImageTextBlock",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(21)",
+          "heading": "ADVANCED TECH"
+        },
+        {
+          "component": "IuaCardDeck",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(23)",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#safetydriverassistance",
+          "heading": "SAFETY & DRIVER ASSISTANCE"
+        },
+        {
+          "component": "ImageTextBlock",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(25)",
+          "heading": "5-Star ANCAP Safety Rating"
+        },
+        {
+          "component": "BuyingTools",
+          "selector": "div.ch-buying-tools",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#compareisuzudmaxmodels",
+          "heading": "COMPARE ISUZU D-MAX MODELS"
+        },
+        {
+          "component": "CardCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(29) > :nth-child(1)",
+          "heading": ""
+        },
+        {
+          "component": "ChooseYourVehicle",
+          "selector": "section#chooseyourengine",
+          "heading": "Choose Your Engine"
+        },
+        {
+          "component": "CardPair",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(31)",
+          "heading": ""
+        },
+        {
+          "component": "ImageTextBlock",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(33)",
+          "heading": ""
+        },
+        {
+          "component": "FwGraySingleLinkBlock",
+          "selector": "section.iua-container.fw-gray-single-link-block",
+          "heading": ""
+        },
+        {
+          "component": "AnchorBuyingTool",
+          "selector": "section#anchorBuyingTool",
+          "heading": "Buying Tools"
+        },
+        {
+          "component": "DisclaimerAccordionContainer",
+          "selector": "section.container",
+          "heading": ""
+        }
+      ]
+    },
+    {
+      "route": "/d-max/range",
+      "url": "https://www.isuzuute.com.au/d-max/range",
+      "title": "Isuzu D-MAX Range: Single and Dual Cab | Isuzu UTE Australia",
+      "sections": [
+        {
+          "component": "SiteHeader",
+          "selector": "div.iua-nav",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#isuzudmaxrangemodels",
+          "heading": "ISUZU D-MAX RANGE & MODELS"
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#standoutfromthecrowd",
+          "heading": "STAND OUT FROM THE CROWD"
+        },
+        {
+          "component": "FeatureCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "heading": "THE D-MAX BLADE"
+        },
+        {
+          "component": "CardCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(5) > :nth-child(1)",
+          "heading": "SUPERIOR COMFORT & STYLE"
+        },
+        {
+          "component": "DisclaimerAccordionContainer",
+          "selector": "section.container",
+          "heading": ""
+        },
+        {
+          "component": "SiteFooter",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "heading": ""
+        }
+      ]
+    }
+  ]
+}

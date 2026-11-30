@@ -3,38 +3,222 @@
 /*
  * FOUNDATION STYLESHEET: orchestrator-owned. Builders never edit this file.
  *
- * Starts neutral. The foundation step fills it from docs/research/<host>/{tokens,fonts,css}.json:
- * palette, font tokens, the reference's breakpoints, --ref-* rendering values and
- * Preflight overrides. Nothing here is eyeballed.
+ * Reference: isuzuute.com.au (Sitecore + Bootstrap 4 reboot + `.ch-redesign` theme).
+ * Values come from docs/research/isuzuute.com.au/{tokens,fonts,css}.json and the
+ * site's own stylesheets (pre-optimized-min.css). Nothing here is eyeballed.
  */
 
 :root {
-  --background: #ffffff;
-  --foreground: #000000;
+  /* palette: measured computed colours (tokens.json, by use count) */
+  --background: #ffffff; /* body background */
+  --foreground: #494949; /* rgb(73,73,73): body copy, 557 uses */
+  --isz-ink: #282828; /* rgb(40,40,40): headings, CTAs */
+  --isz-black: #000000;
+  --isz-red: #ff0000; /* rgb(255,0,0) */
+  --isz-brand-red: #c21300; /* rgb(194,19,0): CTA underline, buttons */
+  --isz-brand-red-dark: #8e0e00; /* rgb(142,14,0): CTA chevron */
+  --isz-grey: #767676; /* rgb(118,118,118) */
+  --isz-grey-light: #d0d0d0; /* rgb(208,208,208) */
+  --isz-grey-lighter: #c4c4c4; /* rgb(196,196,196) */
+  --isz-panel-dark: #282828; /* .ch-theme-dark panel */
+  --isz-panel-black: #1c1c1c; /* .ch-theme-black panel */
+  --isz-grey-rule: #54565a; /* rgb(84,86,90): footer legal-row top border <992px */
+  --isz-grey-band: #e5e5e5; /* rgb(229,229,229): buying-tools panel band, bar dividers/borders */
+  --isz-grey-hover: #eeeeee; /* rgb(238,238,238): buying-tools bar item hover */
+  --isz-ink-soft: #282827; /* rgb(40,40,39): buying-tools panel + header buying-tools links (≠ isz-ink) */
+  --isz-blackout: rgba(0, 0, 0, 0.8); /* header mega-menu blackout */
+  /* header borders #eeeeee = --isz-grey-hover; burger lines rgb(84,86,90) = --isz-grey-rule */
 
-  /* Rendering parity (fonts.json → rendering). Defaults = browser defaults. */
-  --ref-line-height: normal;
+  /* icomoon glyphs used via `before:content-(--isz-icon-…)` (no escaping in class names) */
+  --isz-icon-chevron-right: "\e943";
+  --isz-icon-facebook: "\ea91";
+  --isz-icon-instagram: "\ea92";
+  --isz-icon-youtube: "\ea9d";
+  --isz-icon-linkedin: "\e9a6";
+  /* site header glyphs */
+  --isz-icon-location: "\e957";
+  --isz-icon-email: "\e92c";
+  --isz-icon-dollar: "\e929";
+  --isz-icon-book: "\e916";
+  --isz-icon-service: "\e975";
+  --isz-icon-club: "\e931";
+  --isz-icon-owners: "\e95d";
+  --isz-icon-offroad: "\e926";
+  --isz-icon-news: "\e95c";
+  --isz-icon-about: "\e917";
+
+  /* parity values measured on the reference <html>/<body> */
+  --ref-line-height: 1.5; /* 16px / 24px */
   --ref-text-rendering: auto;
   --ref-font-feature-settings: normal;
 }
 
+/* Font stacks copied verbatim from the reference CSS (fallbacks included). */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-isz-ink: var(--isz-ink);
+  --color-isz-black: var(--isz-black);
+  --color-isz-red: var(--isz-red);
+  --color-isz-brand-red: var(--isz-brand-red);
+  --color-isz-brand-red-dark: var(--isz-brand-red-dark);
+  --color-isz-grey: var(--isz-grey);
+  --color-isz-grey-light: var(--isz-grey-light);
+  --color-isz-grey-lighter: var(--isz-grey-lighter);
+  --color-isz-panel-dark: var(--isz-panel-dark);
+  --color-isz-panel-black: var(--isz-panel-black);
+  --color-isz-grey-rule: var(--isz-grey-rule);
+  --color-isz-grey-band: var(--isz-grey-band);
+  --color-isz-grey-hover: var(--isz-grey-hover);
+  --color-isz-ink-soft: var(--isz-ink-soft);
+  --color-isz-blackout: var(--isz-blackout);
+
+  --font-sans: var(--font-aktiv-face), sans-serif; /* body: font-family: aktiv_grotesk */
+  --font-aktiv: var(--font-aktiv-face), sans-serif;
+  --font-aktiv-bold: var(--font-aktiv-bold-face), sans-serif;
+  --font-rift-demi: var(--font-rift-demi-face), var(--font-aktiv-face), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  --font-rift-bold: var(--font-rift-bold-face), var(--font-aktiv-face), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  --font-montserrat: var(--font-montserrat-face), var(--font-aktiv-face), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  --font-icomoon: var(--font-icomoon-face);
 }
 
 /*
- * Breakpoints: copy the reference's media queries (css.json), ALL in px.
- * Mixing rem and px breakpoints makes Tailwind sort them wrongly
- * (docs/knowledge/mistakes/2026-11-26-tailwind-rem-and-px-breakpoints-sorted-wrong.md).
+ * Breakpoints. The reference media queries (pre-optimized-min.css) use min-width 768 / 1024 /
+ * 1280 / 1630. Tailwind's md (48rem=768), lg (64rem=1024) and xl (80rem=1280) are EXACT
+ * matches. 1630 is added as `wide:`. Phone-only Bootstrap rules use max-width 767.98px,
+ * i.e. the same edge as `md`.
  */
 @theme {
+  /* ALL breakpoints in px, not Tailwind's default rem. The reference has Bootstrap edges
+     (576/992/1200/1400/1680) that components write as arbitrary `min-[992px]:` variants.
+     Tailwind v4 can't order rem against px media queries, so it emitted `md:` (48rem) AFTER
+     `min-[992px]:` and `md:h-[500px]` beat `min-[992px]:h-[700px]` at 1440 (hero 131px short).
+     Same values (root font-size is 16px at every width), one numeric sort order. */
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 1024px;
   --breakpoint-xl: 1280px;
   --breakpoint-2xl: 1536px;
+  --breakpoint-wide: 1630px;
+
+  /* Reference easing curves (pre-optimized-min.css). Tailwind's own `ease-in-out` is
+     cubic-bezier(.4,0,.2,1), NOT the CSS keyword the reference uses. */
+  --ease-isz: ease-in-out; /* CTA underline, panel slide-in */
+  --ease-isz-reveal: cubic-bezier(0.25, 0, 0, 1); /* .ch-u-intersection-observer scale-in */
+
+  /* Buying-tools panel icon load-in (reference @keyframes slideicons). Per-item delays
+     .05/.15/.25/.35s are applied by the component with `[animation-delay:…]`. */
+  --animate-slideicons: slideicons 0.3s ease-out forwards;
+
+  /* Hero slide text (reference MoveUp / MoveDown, used as `.5s ease .5s both`). */
+  --animate-hero-move-up: hero-move-up 0.5s ease 0.5s both;
+  --animate-hero-move-down: hero-move-down 0.5s ease 0.5s both;
+  @keyframes hero-move-up {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, 10%, 0);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes hero-move-down {
+    0% {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+      transform: translate3d(0, 10%, 0);
+    }
+  }
+
+  /* Site header (reference app.css keyframes; specs site-header*.spec.md). Delays are
+     applied per element by the components with `[animation-delay:…]`. */
+  --animate-shownavdropdown: shownavdropdown 0.3s ease-out forwards;
+  --animate-hidenavdropdown: hidenavdropdown 0.2s ease-in forwards;
+  --animate-slideinvehicle: slideinvehicle 0.5s ease-out forwards;
+  --animate-slidevehicleicons: slidevehicleicons 0.3s ease-out forwards;
+  --animate-slidecolumns: slidecolumns 0.3s ease-out forwards;
+  --animate-showmobilenav: showmobilenav 0.3s ease-out forwards;
+  --animate-hidemobilenav: hidemobilenav 0.3s ease-out forwards;
+  @keyframes shownavdropdown {
+    0% {
+      height: 0;
+    }
+    100% {
+      height: 490px;
+    }
+  }
+  @keyframes hidenavdropdown {
+    0% {
+      height: 490px;
+    }
+    100% {
+      height: 0;
+    }
+  }
+  @keyframes slideinvehicle {
+    0% {
+      opacity: 0;
+      margin-left: -20px;
+    }
+    100% {
+      opacity: 1;
+      margin-left: 0;
+    }
+  }
+  @keyframes slidevehicleicons {
+    0% {
+      opacity: 0;
+      margin-top: 60px;
+    }
+    100% {
+      opacity: 1;
+      margin-top: 0;
+    }
+  }
+  @keyframes slidecolumns {
+    0% {
+      opacity: 0;
+      margin-top: 60px;
+    }
+    100% {
+      opacity: 1;
+      margin-top: 0;
+    }
+  }
+  @keyframes showmobilenav {
+    0% {
+      left: 0;
+    }
+    100% {
+      left: -100%;
+    }
+  }
+  @keyframes hidemobilenav {
+    0% {
+      left: -100%;
+    }
+    100% {
+      left: 0;
+    }
+  }
+  @keyframes slideicons {
+    0% {
+      opacity: 0;
+      margin-top: -20px;
+    }
+    to {
+      opacity: 1;
+      margin-top: 0;
+    }
+  }
 }
+
+/* The reference applies :hover on every device (Bootstrap). Tailwind v4 wraps `hover:`
+   in @media (hover: hover); restore plain :hover to match. */
+@custom-variant hover (&:hover);
 
 @layer base {
   html {
@@ -44,8 +228,32 @@
     -webkit-text-size-adjust: 100%;
   }
 
+  /* Bootstrap 4 reboot body, as computed on the reference */
   body {
+    margin: 0;
     background: var(--background);
     color: var(--foreground);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    /* The reference sets this whenever a sticky CTA is on the page. `clip` (not hidden)
+       keeps body from becoming a scroll container, so position:sticky still works. */
+    overflow-x: clip;
+    /* Fixed 73px header (reference body.main-nav-sticky { margin-top: 73px }). */
+    margin-top: 73px;
+  }
+
+  /* Tailwind v4 Preflight sets cursor: default on buttons; the reference uses pointer. */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  /* Bootstrap reboot: img/svg vertical-align: middle (Preflight makes them block; components set display explicitly). */
+  img,
+  svg {
+    vertical-align: middle;
   }
 }
