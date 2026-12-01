@@ -45,6 +45,33 @@ npm run clone -- https://example.com --selector "section.hero" --name hero   # o
 
 That writes the manifest, the extraction JSON, screenshots, downloaded assets and spec scaffolds under `docs/research/`.
 
+## POC: one section first, then the full page
+
+For a client pitch, `/poc` proves **one** section first and stops for approval before cloning the whole page:
+
+```
+/poc https://example.com/            # discover → pilot (hero by default) → gate → private preview → STOP
+/poc https://example.com/ site-header   # pick a different pilot section
+/poc continue                         # the yes: full page, gate every section, scorecard, report
+/poc status                           # where it is, time per phase, next command
+/poc publish                          # only on request: makes the clone public (still noindex)
+```
+
+1. **Discover** the page's sections (`scripts/discover.mjs`) and show them with a thumbnail each.
+2. **Pick a pilot:** the section you name, or the hero (the first non-global section at least 300px tall).
+3. **Clone the pilot** with the component pipeline and the unchanged gate at 390 · 768 · 1440 (fidelity-fixer, 3 attempts).
+4. **Show it:** gate table, original-vs-clone images, and a **private** Vercel preview link. Times are recorded per phase.
+5. **Approval gate:** "Pilot section passes. Clone the full page?" Nothing continues without a yes.
+6. **Full page**, gate on every section, a new private preview.
+7. **Scorecard** (Lighthouse, original vs the private preview) with **what the clone leaves out**: every third-party host the live page requests and the clone doesn't.
+8. **Report** in `docs/research/poc/<host>/POC.md` (pilot: `pilot.md`).
+
+State lives in `docs/research/manifest.json` → `poc` and is driven by `node scripts/poc.mjs` (`status` prints the next command), so a POC survives a closed session.
+
+**Private by default.** `scripts/vercel-deploy.mjs` creates a new Vercel project per POC (`poc-<site>`). Because a project's first deployment goes to production and production `*.vercel.app` aliases are public, it first deploys a static "Private" placeholder to production, then deploys the clone as a **preview**, which sits behind Vercel Authentication. It then checks anonymously that the preview redirects to the Vercel login and production shows only the placeholder, and (with an automation-bypass secret it never prints) that the clone sends noindex in both the meta tag and `X-Robots-Tag`. Any failed check stops the flow. It deploys with `--project`, so no `.vercel/` or `.env.local` is written into the repo. Team: `$PIXELTWIN_VERCEL_SCOPE`, default `team_VLCYy63YAxaKtx0IrffWWqqc`.
+
+**Smaller images (opt-in, measured).** The default build serves the reference's own image bytes. Build with `PIXELTWIN_IMAGES=optimized` to serve `next/image` images as AVIF/WebP at the requested size (quality 90), then re-run `node scripts/poc.mjs gate`: it records which mode it measured, and `deploy` ships that mode. Keep it only when the gate still passes. CSS background images and raw `<img>` tags are not covered.
+
 ## The gate
 
 A section is done when, at 390, 768 and 1440 against a production build (`npm run build && npm run qa:serve`):

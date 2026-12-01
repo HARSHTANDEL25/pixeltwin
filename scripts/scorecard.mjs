@@ -15,6 +15,13 @@
 //   --name           → file name stem (default <host>-<path>)
 //   --render <json>  → only rebuild the HTML from a saved JSON (no Lighthouse runs)
 //   --lh-reports     → also save every run's full Lighthouse HTML report under <out>/lighthouse/
+//   --clone-bypass-env <VAR> → the clone is a PRIVATE Vercel preview: send the automation-bypass
+//                      secret from env var VAR as x-vercel-protection-bypass on the clone's runs only.
+//                      The secret is read from the environment and never written to the report.
+//
+// Each side also records the hosts it requested (first successful run per preset: requests and
+// transfer bytes per host, with Lighthouse's entity name, category and first-party flag). The
+// report's "What the clone leaves out" section is written from that.
 //
 // Output: <out>/<name>-<YYYYMMDD-HHmm>.json and .html (self-contained, no scripts).
 //
@@ -30,6 +37,7 @@ import * as chromeLauncher from "chrome-launcher";
 import lighthouse from "lighthouse";
 import desktopConfig from "lighthouse/core/config/desktop-config.js";
 import { parseArgs, slugify } from "./lib.mjs";
+import { leftOutData } from "./scorecard-lib.mjs";
 
 const require = createRequire(import.meta.url);
 const LH_VERSION = require("lighthouse/package.json").version;
@@ -49,6 +57,9 @@ const sides = RENDER_ONLY ? [] : [{ key: "original", url: new URL(args.original)
 if (typeof args.clone === "string") sides.push({ key: "clone", url: new URL(args.clone).href });
 const NAME = typeof args.name === "string" ? slugify(args.name) : RENDER_ONLY ? "" : slugify(sides[0].url.replace(/[?#].*$/, ""));
 const LH_REPORTS = args["lh-reports"] === true;
+const BYPASS_VAR = typeof args["clone-bypass-env"] === "string" ? args["clone-bypass-env"] : null;
+const BYPASS = BYPASS_VAR ? process.env[BYPASS_VAR] || "" : "";
+if (BYPASS_VAR && !BYPASS) throw new Error(`--clone-bypass-env ${BYPASS_VAR}: that environment variable is empty`);
 
 const CATEGORIES = [
   { id: "performance", label: "Performance" },
@@ -87,7 +98,31 @@ function extract(lhr) {
     metrics[m.id] = m.id === "requests" ? (a?.details?.items?.length ?? null) : (a?.numericValue ?? null);
     metricScores[m.id] = typeof a?.score === "number" ? a.score : null;
   }
-  return { scores, metrics, metricScores, finalUrl: lhr.finalDisplayedUrl, warnings: lhr.runWarnings || [] };
+  return { scores, metrics, metricScores, hosts: hostsOf(lhr), finalUrl: lhr.finalDisplayedUrl, warnings: lhr.runWarnings || [] };
+}
+
+// Requests and transfer bytes per host, largest first, with Lighthouse's entity name
+// ("Google Tag Manager", "Facebook" …), category and first-party flag where it knows them.
+// Ported from contentful-poc's scorecard (htandel25/isuzu-features).
+function hostsOf(lhr) {
+  const entityOf = new Map();
+  for (const e of lhr.entities || []) for (const o of e.origins || []) entityOf.set(o, e);
+  const byHost = new Map();
+  for (const it of lhr.audits["network-requests"]?.details?.items || []) {
+    let u;
+    try {
+      u = new URL(it.url);
+    } catch {
+      continue;
+    }
+    if (!/^https?:$/.test(u.protocol)) continue;
+    const e = entityOf.get(u.origin);
+    const h = byHost.get(u.host) || { host: u.host, entity: e?.name || null, category: e?.category || null, firstParty: !!e?.isFirstParty, requests: 0, bytes: 0 };
+    h.requests++;
+    h.bytes += it.transferSize || 0;
+    byHost.set(u.host, h);
+  }
+  return [...byHost.values()].sort((a, b) => b.bytes - a.bytes);
 }
 
 // --render <file.json>: rebuild the HTML next to a saved JSON (after a report-template
@@ -99,13 +134,16 @@ if (RENDER_ONLY) {
   process.exit(0);
 }
 
-async function runOnce(port, url, preset) {
+async function runOnce(port, url, preset, extraHeaders) {
   const flags = { port, logLevel: "error", output: LH_REPORTS ? ["json", "html"] : "json", onlyCategories: CATEGORIES.map((c) => c.id) };
+  if (extraHeaders) flags.extraHeaders = extraHeaders;
   const result = await lighthouse(url, flags, preset === "desktop" ? desktopConfig : undefined);
   if (!result) throw new Error("Lighthouse returned no result");
   const { lhr } = result;
   if (lhr.runtimeError) throw new Error(`${lhr.runtimeError.code}: ${lhr.runtimeError.message}`);
-  return { lhr, html: LH_REPORTS ? result.report[1] : null };
+  // The LHR echoes configSettings.extraHeaders: never let the bypass secret reach a saved report.
+  const html = LH_REPORTS ? (BYPASS ? result.report[1].split(BYPASS).join("[redacted]") : result.report[1]) : null;
+  return { lhr, html };
 }
 
 const startedAt = new Date();
@@ -128,7 +166,8 @@ try {
       for (const side of sides) {
         const t0 = Date.now();
         try {
-          const { lhr, html } = await runOnce(chrome.port, side.url, preset);
+          const headers = side.key === "clone" && BYPASS ? { "x-vercel-protection-bypass": BYPASS, "x-vercel-set-bypass-cookie": "true" } : null;
+          const { lhr, html } = await runOnce(chrome.port, side.url, preset, headers);
           environment ??= { userAgent: lhr.environment?.hostUserAgent, benchmarkIndex: lhr.environment?.benchmarkIndex };
           const x = extract(lhr);
           runs[preset][side.key].push(x);
@@ -177,6 +216,7 @@ for (const preset of PRESETS) {
         scores: Object.fromEntries(CATEGORIES.map((c) => [c.id, spread(pick("scores", c.id))])),
         metrics: Object.fromEntries(METRICS.map((m) => [m.id, spread(pick("metrics", m.id))])),
       },
+      hosts: rs[0].hosts,
       finalUrl: rs[0].finalUrl,
       warnings: [...new Set(rs.flatMap((r) => r.warnings))],
     };
@@ -194,6 +234,7 @@ const report = {
   aggregation: "median of each score and metric across runs, computed independently",
   throttling: { mobile: "Lighthouse default: simulated slow 4G, 4× CPU slowdown, Moto G Power viewport", desktop: "Lighthouse desktop preset: simulated cable, no CPU slowdown, 1350×940" },
   urls: Object.fromEntries(sides.map((s) => [s.key, s.url])),
+  cloneAccess: BYPASS ? "private Vercel preview, automation-bypass header (secret not stored)" : "anonymous",
   presets: PRESETS,
   results,
   runs,
@@ -255,6 +296,20 @@ function band(score01) {
 // A difference is "even" when it's below what the run-to-run noise could explain.
 function evenThreshold(m) {
   return { ms: 50, bytes: 10e3, count: 0.5 }[m.unit] ?? 0.005;
+}
+
+function renderLeftOut(r) {
+  const d = leftOutData(r);
+  if (!d) return "";
+  const kb = (b) => (b >= 1e6 ? `${(b / 1e6).toFixed(2)} MB` : `${Math.round(b / 1e3)} KB`);
+  const rows = d.rows
+    .map((g) => `<tr><th scope="row">${esc(g.entity)}</th><td>${esc(g.category)}</td><td>${g.hosts.map(esc).join("<br>")}</td><td class="num">${g.requests}</td><td class="num">${esc(kb(g.bytes))}</td></tr>`)
+    .join("");
+  return `<section class="leftout">
+  <h2>What the clone leaves out</h2>
+  <p>On the ${esc(d.preset)} run the original page requested <strong>${d.originalHostCount} host(s)</strong>; the clone requested ${d.cloneOwnDomainOnly ? "<strong>only its own domain</strong>" : `${d.cloneHosts.length} host(s)`} (${d.cloneHosts.map(esc).join(", ")}). These are the original's requests the clone does not make: ${d.requests} requests, ${esc(kb(d.bytes))} transferred. Part of the speed gap is this, not engineering; adding back the tags a business needs gives some of it back.</p>
+  ${rows ? `<table><thead><tr><th scope="col">Who</th><th scope="col">Category</th><th scope="col">Hosts</th><th scope="col">Requests</th><th scope="col">Bytes</th></tr></thead><tbody>${rows}</tbody></table>` : "<p>None: both sides requested the same hosts.</p>"}
+</section>`;
 }
 
 function renderHtml(r) {
@@ -328,6 +383,8 @@ function renderHtml(r) {
     headline = `<p class="headline">Baseline of the original page. The clone column appears once the clone is built and the scorecard is re-run with <code>--clone</code>.</p>`;
   }
 
+  const leftOut = hasClone ? renderLeftOut(r) : "";
+
   const failed = r.failures.length
     ? `<p class="warn">${r.failures.length} run(s) failed and were left out of the medians: ${r.failures.map((f) => esc(`${f.preset}/${f.side} #${f.run} (${f.error})`)).join("; ")}.</p>`
     : "";
@@ -371,6 +428,10 @@ small{display:block;color:var(--muted);font-size:11px}
 .delta.worse{color:var(--poor);background:var(--poor-bg)}
 .delta.even,.delta.na{color:var(--muted)}
 .warn{color:var(--avg);font-size:13px}
+.leftout{border:1px solid var(--line);border-radius:12px;padding:18px 16px;margin-top:24px}
+.leftout p{margin:0 0 12px}
+.leftout td,.leftout th{text-align:left}
+.leftout td.num{text-align:right}
 footer{margin-top:28px;color:var(--muted);font-size:13px}
 footer p{margin:0 0 6px}
 code{font-size:13px}
@@ -390,6 +451,7 @@ ${hasClone ? `<dt>Clone</dt><dd><a href="${esc(r.urls.clone)}">${esc(r.urls.clon
 <div class="grid">
 ${sections}
 </div>
+${leftOut}
 ${failed}
 <footer>
 <p>Scores: 90–100 good, 50–89 needs improvement, 0–49 poor. Metric colours use Lighthouse's own per-metric thresholds. Lower is better for every metric.${hasClone ? " A green difference means the clone is better; grey means the gap is within run-to-run noise." : ""}</p>

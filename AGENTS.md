@@ -37,6 +37,7 @@ Background and reasoning:
   - `qa:sections`: pixels, text and fonts for every manifest section of a route (`--checks diff,text,fonts,sweep` adds the width sweep)
   - `qa:sweep`: layout parity at every width from 320 to 1920px plus breakpoint edges, with failing ranges bisected to 1px (`docs/PIXEL_PERFECT.md` §1)
 - `npm run scorecard -- --original <url> [--clone <url>]` runs Lighthouse on both (mobile + desktop, median of 3) and writes a side-by-side JSON + HTML report to `docs/research/scorecard/`. It is a client-facing comparison, not part of the gate.
+- `node scripts/poc.mjs <cmd>` drives `/poc` (pilot section → approval gate → full page → scorecard → report; state in the manifest under `poc`). `node scripts/vercel-deploy.mjs preview|check|publish|private` is the private-by-default Vercel deploy it uses.
 - `npm run setup` installs Playwright Chromium once. The scripts also auto-install it on first run.
 - `npm run lint:specs` lints every component spec. `npm run clone:status` shows the pipeline manifest.
 
@@ -101,7 +102,8 @@ public/images|videos|fonts|seo
 
 ## Cloning workflow rules (summary — full procedures in `.claude/skills/`)
 
-- **Entry point:** `/clone <url>` for a full page, `/clone <url> "<selector>" [Name]` for one component. It routes to `clone-page` or `clone-component`.
+- **Entry point:** `/clone <url>` for a full page, `/clone <url> "<selector>" [Name]` for one component. It routes to `clone-page` or `clone-component`. For a client POC use `/poc <url>`: one pilot section first, then an approval gate before the full page.
+- **POC deploys are private.** Never deploy a clone with `--prod`; only `/poc publish` (an explicit user request) makes it public. Never commit `.vercel/` or `.env.local`.
 - **Measure, never guess.** Every number comes from `scripts/` (computed styles, probes, pixel diffs), not from eyeballing a screenshot.
 - **The extraction JSON is ground truth.** Specs summarise it. If they disagree, the JSON wins.
 - **No spec, no build.** Every section gets `docs/research/components/<route>/<name>.spec.md`, including a `## Props` table. It must pass `node scripts/lint-spec.mjs` before anyone builds it.

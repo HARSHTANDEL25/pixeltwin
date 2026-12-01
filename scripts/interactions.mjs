@@ -34,6 +34,7 @@ const SNAPSHOT = (id) => {
     return {
       expanded: el.getAttribute("aria-expanded"),
       selected: el.getAttribute("aria-selected"),
+      current: el.getAttribute("aria-current"),
       pressed: el.getAttribute("aria-pressed"),
       checked: el.getAttribute("aria-checked"),
       open: el.hasAttribute("open"),
@@ -59,7 +60,23 @@ for (const vp of vpNames) {
     await page.waitForTimeout(300);
     const ids = await page.evaluate(() => [...new Set([...document.querySelectorAll("[data-qa-interaction]")].map((e) => e.getAttribute("data-qa-interaction")))]);
     console.log(`\n## interactions @ ${vp}: ${ids.length} control(s)`);
-    for (const id of ids) {
+    // A trigger that is already in its target state (the current dot/tab) can't show a change
+    // when clicked, so it goes to the back of the queue: by then another control has moved the
+    // state away and its click is observable again. Deferred once only, so nothing loops.
+    const queue = [...ids];
+    const deferred = new Set();
+    while (queue.length) {
+      const id = queue.shift();
+      const isCurrent = await page
+        .locator(`[data-qa-interaction="${id}"]`)
+        .first()
+        .evaluate((el) => el.getAttribute("aria-current") === "true" || el.getAttribute("aria-selected") === "true")
+        .catch(() => false);
+      if (isCurrent && !deferred.has(id) && queue.length) {
+        deferred.add(id);
+        queue.push(id);
+        continue;
+      }
       total++;
       const loc = page.locator(`[data-qa-interaction="${id}"]`).first();
       if (!(await loc.isVisible().catch(() => false))) {

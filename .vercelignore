@@ -1,0 +1,13 @@
+# Upload only what the Next.js build needs (scripts/vercel-deploy.mjs deploys the repo root).
+# docs/ alone is 50–120 MB of extraction JSON and reference screenshots per site.
+.git
+.claude
+.next
+.next-dev
+node_modules
+docs
+scripts
+temp
+.env*
+.vercel
+*.tsbuildinfo

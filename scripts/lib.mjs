@@ -691,6 +691,7 @@ export async function freezePage(page, { clocks = true } = {}) {
 // for judgment work at a fraction of the size.
 // ---------------------------------------------------------------------------
 export const REVIEW_WIDTH = 640;
+const REVIEW_WIDTH_DEFAULT = REVIEW_WIDTH;
 
 export function reviewPathFor(pngPath) {
   return pngPath.replace(/\.png$/i, "-review.png");
@@ -700,7 +701,7 @@ export function reviewPathFor(pngPath) {
 // instance or the plain {width,height,data} object PNG.sync.read returns — it
 // is NOT a PNG instance, so duck-type on .data), a PNG buffer, or a file path.
 // No-op (returns false) when already narrow enough.
-export function writeReviewPng(src, destPath) {
+export function writeReviewPng(src, destPath, REVIEW_WIDTH = REVIEW_WIDTH_DEFAULT) {
   let img;
   try {
     if (typeof src === "string") img = PNG.sync.read(readFileSync(src));
