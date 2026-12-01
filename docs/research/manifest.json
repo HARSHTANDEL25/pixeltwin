@@ -1,0 +1,536 @@
+{
+  "site": "https://www.isuzuute.com.au",
+  "createdAt": "2026-12-01T08:48:50.347Z",
+  "pages": [
+    {
+      "url": "https://www.isuzuute.com.au/",
+      "route": "/",
+      "status": "in_progress",
+      "sections": [
+        {
+          "name": "site-header",
+          "selector": "div.iua-nav",
+          "stage": "discovered",
+          "spec": null,
+          "component": "SiteHeader",
+          "scores": {}
+        },
+        {
+          "name": "hero-carousel",
+          "selector": "section.container-fluid",
+          "stage": "qa_passed",
+          "spec": "docs/research/components/home/hero-carousel.spec.md",
+          "component": "HeroCarousel",
+          "scores": {
+            "pc": 99.92,
+            "ipad": 99.81,
+            "phone": 99.86
+          }
+        },
+        {
+          "name": "choose-your-vehicle",
+          "selector": "section#unlockyouradventure",
+          "stage": "discovered",
+          "spec": null,
+          "component": "ChooseYourVehicle",
+          "scores": {}
+        },
+        {
+          "name": "buying-tools",
+          "selector": "div.ch-buying-tools",
+          "stage": "discovered",
+          "spec": null,
+          "component": "BuyingTools",
+          "scores": {}
+        },
+        {
+          "name": "feature-carousel",
+          "selector": "section.theme-light--bg",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FeatureCarousel",
+          "scores": {}
+        },
+        {
+          "name": "card-pair",
+          "selector": "section.card-pair",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardPair",
+          "scores": {}
+        },
+        {
+          "name": "card-pair-2",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardPair",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title",
+          "selector": "section#partnerships",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "feature-carousel-2",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(11) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FeatureCarousel",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-2",
+          "selector": "section#financeampinsurance",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "card-pair-3",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(13)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardPair",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-3",
+          "selector": "section#latestnewsstories",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "card-carousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardCarousel",
+          "scores": {}
+        },
+        {
+          "name": "anchor-buying-tool",
+          "selector": "section#anchorBuyingTool",
+          "stage": "discovered",
+          "spec": null,
+          "component": "AnchorBuyingTool",
+          "scores": {}
+        },
+        {
+          "name": "disclaimer-accordion-container",
+          "selector": "section.container",
+          "stage": "discovered",
+          "spec": null,
+          "component": "DisclaimerAccordionContainer",
+          "scores": {}
+        },
+        {
+          "name": "sticky-cta",
+          "selector": "div.ch-sticky-cta",
+          "stage": "discovered",
+          "spec": null,
+          "component": "StickyCta",
+          "scores": {}
+        },
+        {
+          "name": "site-footer",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "SiteFooter",
+          "scores": {}
+        }
+      ]
+    }
+  ],
+  "poc": {
+    "url": "https://www.isuzuute.com.au/",
+    "startedAt": "2026-12-01T08:48:50.348Z",
+    "phase": "pilot",
+    "phases": {
+      "discover": {
+        "start": "2026-12-01T08:48:50.348Z",
+        "end": "2026-12-01T08:49:38.067Z"
+      },
+      "pilot": {
+        "start": "2026-12-01T08:49:38.067Z",
+        "marks": [
+          {
+            "label": "pilot picked: hero-carousel",
+            "at": "2026-12-01T08:49:38.067Z"
+          },
+          {
+            "label": "built: section-builder done",
+            "at": "2026-12-01T09:31:10.595Z"
+          },
+          {
+            "label": "gate run 1 killed by Claude Code (system low on memory), not restarted",
+            "at": "2026-12-01T09:47:41.772Z"
+          },
+          {
+            "label": "gate hero-carousel: PASS",
+            "at": "2026-12-01T09:53:55.237Z"
+          },
+          {
+            "label": "image optimisation experiment: rebuild with PIXELTWIN_IMAGES=optimized",
+            "at": "2026-12-01T09:54:12.194Z"
+          },
+          {
+            "label": "gate hero-carousel: FAIL",
+            "at": "2026-12-01T10:03:54.581Z"
+          },
+          {
+            "label": "image optimisation gate FAIL (ipad 98.19, phone 99.40): shipping reference bytes",
+            "at": "2026-12-01T10:04:37.662Z"
+          },
+          {
+            "label": "gate hero-carousel: PASS",
+            "at": "2026-12-01T10:12:01.542Z"
+          }
+        ]
+      }
+    },
+    "hide": null,
+    "acceptCookies": false,
+    "pilot": {
+      "name": "hero-carousel",
+      "component": "HeroCarousel",
+      "selector": "section.container-fluid",
+      "chosen": "user",
+      "heaviness": {
+        "images": 26,
+        "links": 13,
+        "buttons": 21,
+        "carousel": true,
+        "tabs": true,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "gate": {
+        "name": "hero-carousel",
+        "selector": "section.container-fluid",
+        "clone": "http://127.0.0.1:3100/",
+        "at": "2026-12-01T10:07:01.982Z",
+        "viewports": {
+          "pc": {
+            "pixels": {
+              "pass": true,
+              "matchExNoise": 99.92,
+              "strictMatch": 99.88,
+              "worstBand": 99.21,
+              "heightDelta": 0,
+              "widthEqual": true,
+              "noisePct": 0,
+              "failReasons": []
+            },
+            "fonts": {
+              "pass": true,
+              "detail": "✓ 20 text elements render with identical font files, weights and styles"
+            },
+            "text": {
+              "pass": true,
+              "detail": "✓ visible text identical (57 tokens) | ✓ line counts identical for 20 text element(s)"
+            },
+            "interactions": {
+              "pass": true,
+              "controls": 8,
+              "detail": "8 control(s) respond"
+            },
+            "pass": true
+          },
+          "ipad": {
+            "pixels": {
+              "pass": true,
+              "matchExNoise": 99.81,
+              "strictMatch": 99.71,
+              "worstBand": 98.24,
+              "heightDelta": 0,
+              "widthEqual": true,
+              "noisePct": 0,
+              "failReasons": []
+            },
+            "fonts": {
+              "pass": true,
+              "detail": "✓ 20 text elements render with identical font files, weights and styles"
+            },
+            "text": {
+              "pass": true,
+              "detail": "✓ visible text identical (57 tokens) | ✓ line counts identical for 20 text element(s)"
+            },
+            "interactions": {
+              "pass": true,
+              "controls": 8,
+              "detail": "8 control(s) respond"
+            },
+            "pass": true
+          },
+          "phone": {
+            "pixels": {
+              "pass": true,
+              "matchExNoise": 99.86,
+              "strictMatch": 97.8,
+              "worstBand": 98.79,
+              "heightDelta": 0,
+              "widthEqual": true,
+              "noisePct": 0,
+              "failReasons": []
+            },
+            "fonts": {
+              "pass": true,
+              "detail": "✓ 36 text elements render with identical font files, weights and styles"
+            },
+            "text": {
+              "pass": true,
+              "detail": "✓ visible text identical (97 tokens) | ✓ line counts identical for 36 text element(s)"
+            },
+            "interactions": {
+              "pass": true,
+              "controls": 6,
+              "detail": "6 control(s) respond"
+            },
+            "pass": true
+          }
+        },
+        "pass": true,
+        "sideBySide": {
+          "pc": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-pc-original-vs-clone.png",
+          "ipad": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-ipad-original-vs-clone.png",
+          "phone": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-phone-original-vs-clone.png"
+        },
+        "images": "original"
+      },
+      "gateHistory": [
+        {
+          "name": "hero-carousel",
+          "selector": "section.container-fluid",
+          "clone": "http://127.0.0.1:3100/",
+          "at": "2026-12-01T09:49:35.829Z",
+          "viewports": {
+            "pc": {
+              "pixels": {
+                "pass": true,
+                "matchExNoise": 99.92,
+                "strictMatch": 99.88,
+                "worstBand": 99.21,
+                "heightDelta": 0,
+                "widthEqual": true,
+                "noisePct": 0,
+                "failReasons": []
+              },
+              "fonts": {
+                "pass": true,
+                "detail": "✓ 20 text elements render with identical font files, weights and styles"
+              },
+              "text": {
+                "pass": true,
+                "detail": "✓ visible text identical (57 tokens) | ✓ line counts identical for 20 text element(s)"
+              },
+              "interactions": {
+                "pass": true,
+                "controls": 8,
+                "detail": "8 control(s) respond"
+              },
+              "pass": true
+            },
+            "ipad": {
+              "pixels": {
+                "pass": true,
+                "matchExNoise": 99.81,
+                "strictMatch": 99.71,
+                "worstBand": 98.24,
+                "heightDelta": 0,
+                "widthEqual": true,
+                "noisePct": 0,
+                "failReasons": []
+              },
+              "fonts": {
+                "pass": true,
+                "detail": "✓ 20 text elements render with identical font files, weights and styles"
+              },
+              "text": {
+                "pass": true,
+                "detail": "✓ visible text identical (57 tokens) | ✓ line counts identical for 20 text element(s)"
+              },
+              "interactions": {
+                "pass": true,
+                "controls": 8,
+                "detail": "8 control(s) respond"
+              },
+              "pass": true
+            },
+            "phone": {
+              "pixels": {
+                "pass": true,
+                "matchExNoise": 99.86,
+                "strictMatch": 97.8,
+                "worstBand": 98.79,
+                "heightDelta": 0,
+                "widthEqual": true,
+                "noisePct": 0,
+                "failReasons": []
+              },
+              "fonts": {
+                "pass": true,
+                "detail": "✓ 36 text elements render with identical font files, weights and styles"
+              },
+              "text": {
+                "pass": true,
+                "detail": "✓ visible text identical (97 tokens) | ✓ line counts identical for 36 text element(s)"
+              },
+              "interactions": {
+                "pass": true,
+                "controls": 6,
+                "detail": "6 control(s) respond"
+              },
+              "pass": true
+            }
+          },
+          "pass": true,
+          "sideBySide": {
+            "pc": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-pc-original-vs-clone.png",
+            "ipad": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-ipad-original-vs-clone.png",
+            "phone": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-phone-original-vs-clone.png"
+          },
+          "images": "original"
+        },
+        {
+          "name": "hero-carousel",
+          "selector": "section.container-fluid",
+          "clone": "http://127.0.0.1:3100/",
+          "at": "2026-12-01T09:55:50.689Z",
+          "viewports": {
+            "pc": {
+              "pixels": {
+                "pass": true,
+                "matchExNoise": 99.81,
+                "strictMatch": 21.16,
+                "worstBand": 99.22,
+                "heightDelta": 0,
+                "widthEqual": true,
+                "noisePct": 0,
+                "failReasons": []
+              },
+              "fonts": {
+                "pass": true,
+                "detail": "✓ 20 text elements render with identical font files, weights and styles"
+              },
+              "text": {
+                "pass": true,
+                "detail": "✓ visible text identical (57 tokens) | ✓ line counts identical for 20 text element(s)"
+              },
+              "interactions": {
+                "pass": true,
+                "controls": 8,
+                "detail": "8 control(s) respond"
+              },
+              "pass": true
+            },
+            "ipad": {
+              "pixels": {
+                "pass": false,
+                "matchExNoise": 98.19,
+                "strictMatch": 20.23,
+                "worstBand": 94.76,
+                "heightDelta": 0,
+                "widthEqual": true,
+                "noisePct": 0,
+                "failReasons": [
+                  "match 98.19% < 99.5%",
+                  "band(s) < 98%: 10-20%=96.09%, 20-30%=94.76%, 40-50%=97.25%, 50-60%=97.64%"
+                ]
+              },
+              "fonts": {
+                "pass": true,
+                "detail": "✓ 20 text elements render with identical font files, weights and styles"
+              },
+              "text": {
+                "pass": true,
+                "detail": "✓ visible text identical (57 tokens) | ✓ line counts identical for 20 text element(s)"
+              },
+              "interactions": {
+                "pass": true,
+                "controls": 8,
+                "detail": "8 control(s) respond"
+              },
+              "pass": false
+            },
+            "phone": {
+              "pixels": {
+                "pass": false,
+                "matchExNoise": 99.4,
+                "strictMatch": 46.47,
+                "worstBand": 96.88,
+                "heightDelta": 0,
+                "widthEqual": true,
+                "noisePct": 0,
+                "failReasons": [
+                  "match 99.4% < 99.5%",
+                  "band(s) < 98%: 10-20%=96.88%"
+                ]
+              },
+              "fonts": {
+                "pass": true,
+                "detail": "✓ 36 text elements render with identical font files, weights and styles"
+              },
+              "text": {
+                "pass": true,
+                "detail": "✓ visible text identical (97 tokens) | ✓ line counts identical for 36 text element(s)"
+              },
+              "interactions": {
+                "pass": true,
+                "controls": 6,
+                "detail": "6 control(s) respond"
+              },
+              "pass": false
+            }
+          },
+          "pass": false,
+          "sideBySide": {
+            "pc": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-pc-original-vs-clone.png",
+            "ipad": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-ipad-original-vs-clone.png",
+            "phone": "docs/research/poc/isuzuute.com.au/shots/hero-carousel-phone-original-vs-clone.png"
+          },
+          "images": "optimized"
+        }
+      ]
+    },
+    "imageExperiment": {
+      "at": "2026-12-01T10:04:36.238Z",
+      "mode": "optimized (next/image, AVIF/WebP, q90, sizes=100vw)",
+      "gate": {
+        "pc": 99.81,
+        "ipad": 98.19,
+        "phone": 99.4
+      },
+      "pass": false,
+      "bytesSlide1": {
+        "desktop": {
+          "original": 761418,
+          "avif": 46183,
+          "webp": 117180
+        },
+        "tablet": {
+          "original": 338861,
+          "avif": 19218,
+          "webp": 44776
+        },
+        "mobile": {
+          "original": 265879,
+          "avif": 15772,
+          "webp": 35104
+        }
+      },
+      "likelyCause": "sizes=100vw picks the 828w candidate at 768px but the cover crop renders the tablet image ~992px wide (upscaled); AVIF edges on baked-in banner text at 390px",
+      "decision": "ship reference bytes; follow-up"
+    }
+  },
+  "updatedAt": "2026-12-01T10:12:01.542Z"
+}

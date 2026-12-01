@@ -1,0 +1,297 @@
+{
+  "url": "https://www.isuzuute.com.au/",
+  "generatedAt": "2026-12-01T08:51:10.102Z",
+  "faces": [
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "slick",
+      "font-weight": "400",
+      "font-style": "normal",
+      "src": "url(/app/ced611daf7709cc778da928fec876475.eot?#iefix) format(\"embedded-opentype\"),url(/app/b7c9e1e479de3b53f1e4e30ebac2403a.woff) format(\"woff\"),url(/app/d41f55a78e6f49a5512878df1737e58a.ttf) format(\"truetype\"),url(/app/f97e3bbf73254b0112091d0192f17aec.svg#slick) format(\"svg\")",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/ced611daf7709cc778da928fec876475.eot?#iefix",
+        "https://cdn-iua.dataweavers.io/app/b7c9e1e479de3b53f1e4e30ebac2403a.woff",
+        "https://cdn-iua.dataweavers.io/app/d41f55a78e6f49a5512878df1737e58a.ttf",
+        "https://cdn-iua.dataweavers.io/app/f97e3bbf73254b0112091d0192f17aec.svg#slick"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "gijgo-material",
+      "src": "url(/app/8f81d3fa7191d3fd313b64937575ed9a.eot#iefix) format(\"embedded-opentype\"),url(/app/4d36e0a9d36c5d6e08e625243f65a894.ttf) format(\"truetype\"),url(/app/21013818a12bcb1d8a6fe81fd7ac3aa8.woff) format(\"woff\"),url(/app/3e9113d1e218ef8d772be0704852ea37.svg#gijgo-material) format(\"svg\")",
+      "font-weight": "400",
+      "font-style": "normal",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/8f81d3fa7191d3fd313b64937575ed9a.eot#iefix",
+        "https://cdn-iua.dataweavers.io/app/4d36e0a9d36c5d6e08e625243f65a894.ttf",
+        "https://cdn-iua.dataweavers.io/app/21013818a12bcb1d8a6fe81fd7ac3aa8.woff",
+        "https://cdn-iua.dataweavers.io/app/3e9113d1e218ef8d772be0704852ea37.svg#gijgo-material"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "riftdemi",
+      "src": "url(/app/f4a729dac7ca5c2ee60fcccc3547954b.woff2) format(\"woff2\"),url(/app/7893d414982a0e78c26139ee5b97b2de.woff) format(\"woff\")",
+      "font-weight": "400",
+      "font-style": "normal",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/f4a729dac7ca5c2ee60fcccc3547954b.woff2",
+        "https://cdn-iua.dataweavers.io/app/7893d414982a0e78c26139ee5b97b2de.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "riftbold",
+      "src": "url(/app/cf8df83caa33a220e6abb7190465ebc3.woff2) format(\"woff2\"),url(/app/524071a6787baf1dcac8a09b88a39672.woff) format(\"woff\")",
+      "font-weight": "400",
+      "font-style": "normal",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/cf8df83caa33a220e6abb7190465ebc3.woff2",
+        "https://cdn-iua.dataweavers.io/app/524071a6787baf1dcac8a09b88a39672.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "aktiv_grotesk",
+      "src": "url(/app/250e8e4b496e4dc5220091e3deb9695d.woff2) format(\"woff2\"),url(/app/acf09532871d2823b12362210faf5b46.woff) format(\"woff\")",
+      "font-weight": "400",
+      "font-style": "normal",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/250e8e4b496e4dc5220091e3deb9695d.woff2",
+        "https://cdn-iua.dataweavers.io/app/acf09532871d2823b12362210faf5b46.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "aktiv_groteskbold",
+      "src": "url(/app/07be33265ffb8a237baf40ec89413483.woff2) format(\"woff2\"),url(/app/df555e3755590c0294549044e4af856a.woff) format(\"woff\")",
+      "font-weight": "700",
+      "font-style": "normal",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/07be33265ffb8a237baf40ec89413483.woff2",
+        "https://cdn-iua.dataweavers.io/app/df555e3755590c0294549044e4af856a.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "aktiv_grotesk",
+      "src": "url(/app/6c2b68e0e73e9c2a418f7ddec801cf91.woff2) format(\"woff2\"),url(/app/5d8ebf3f265375b85f6411ae8d53cd97.woff) format(\"woff\")",
+      "font-weight": "400",
+      "font-style": "italic",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/6c2b68e0e73e9c2a418f7ddec801cf91.woff2",
+        "https://cdn-iua.dataweavers.io/app/5d8ebf3f265375b85f6411ae8d53cd97.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "icomoon",
+      "src": "url(/app/7c07ae9e1293469ca5fbe8330c602ac6.eot#iefix) format(\"embedded-opentype\"),url(/app/fe846ba2f92d5a190cf24f745d6adfea.ttf) format(\"truetype\"),url(/app/f0a068631a37abab8a8ea1175c978077.woff) format(\"woff\"),url(/app/6dea702ea5a4231ad2766a08ff8f0bad.svg#icomoon) format(\"svg\")",
+      "font-weight": "400",
+      "font-style": "normal",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/7c07ae9e1293469ca5fbe8330c602ac6.eot#iefix",
+        "https://cdn-iua.dataweavers.io/app/fe846ba2f92d5a190cf24f745d6adfea.ttf",
+        "https://cdn-iua.dataweavers.io/app/f0a068631a37abab8a8ea1175c978077.woff",
+        "https://cdn-iua.dataweavers.io/app/6dea702ea5a4231ad2766a08ff8f0bad.svg#icomoon"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+      "font-family": "Montserrat",
+      "src": "url(/app/cec2d493e9b85b4b4e19838cd9579fd8.woff2) format(\"woff2\"),url(/app/68f02d7f0c95808a4553b17278e213cd.woff) format(\"woff\")",
+      "font-weight": "400",
+      "font-style": "normal",
+      "files": [
+        "https://cdn-iua.dataweavers.io/app/cec2d493e9b85b4b4e19838cd9579fd8.woff2",
+        "https://cdn-iua.dataweavers.io/app/68f02d7f0c95808a4553b17278e213cd.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+      "font-family": "riftdemi",
+      "font-style": "normal",
+      "font-weight": "400",
+      "src": "url(\"../fonts/28983-webfont-woff2.woff2\") format(\"woff2\"),url(\"../fonts/28983-webfont-woff.woff\") format(\"woff\")",
+      "files": [
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/28983-webfont-woff2.woff2",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/28983-webfont-woff.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+      "font-family": "riftbold",
+      "font-style": "normal",
+      "font-weight": "400",
+      "src": "url(\"../fonts/28988-webfont-woff2.woff2\") format(\"woff2\"),url(\"../fonts/28988-webfont-woff.woff\") format(\"woff\")",
+      "files": [
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/28988-webfont-woff2.woff2",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/28988-webfont-woff.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+      "font-family": "aktiv_grotesk",
+      "font-style": "normal",
+      "font-weight": "400",
+      "src": "url(\"../fonts/14032-webfont-woff2.woff2\") format(\"woff2\"),url(\"../fonts/14032-webfont-woff.woff\") format(\"woff\")",
+      "files": [
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14032-webfont-woff2.woff2",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14032-webfont-woff.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+      "font-family": "aktiv_groteskbold",
+      "font-style": "normal",
+      "font-weight": "700",
+      "src": "url(\"../fonts/14034-webfont-woff2.woff2\") format(\"woff2\"),url(\"../fonts/14034-webfont-woff.woff\") format(\"woff\")",
+      "files": [
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14034-webfont-woff2.woff2",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14034-webfont-woff.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+      "font-family": "aktiv_grotesk",
+      "font-style": "italic",
+      "font-weight": "400",
+      "src": "url(\"../fonts/14033-webfont-woff2.woff2\") format(\"woff2\"),url(\"../fonts/14033-webfont-woff.woff\") format(\"woff\")",
+      "files": [
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14033-webfont-woff2.woff2",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14033-webfont-woff.woff"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+      "font-family": "icomoon",
+      "font-style": "normal",
+      "font-weight": "400",
+      "src": "url(\"../fonts/icomoon.eot?umz42j#iefix\") format(\"embedded-opentype\"),url(\"../fonts/icomoon.ttf?umz42j\") format(\"truetype\"),url(\"../fonts/icomoon.woff?umz42j\") format(\"woff\"),url(\"../fonts/icomoon.svg?umz42j#icomoon\") format(\"svg\")",
+      "files": [
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/icomoon.eot?umz42j#iefix",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/icomoon.ttf?umz42j",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/icomoon.woff?umz42j",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/icomoon.svg?umz42j#icomoon"
+      ]
+    },
+    {
+      "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+      "font-family": "Montserrat",
+      "font-style": "normal",
+      "font-weight": "400",
+      "src": "url(\"../fonts/Montserrat-BlackItalic-woff2.woff2\") format(\"woff2\"),url(\"../fonts/Montserrat-BlackItalic-woff.woff\") format(\"woff\")",
+      "files": [
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/Montserrat-BlackItalic-woff2.woff2",
+        "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/Montserrat-BlackItalic-woff.woff"
+      ]
+    }
+  ],
+  "loaded": [
+    {
+      "family": "slick",
+      "weight": "400",
+      "style": "normal",
+      "stretch": "normal",
+      "unicodeRange": "U+0-10FFFF"
+    },
+    {
+      "family": "riftdemi",
+      "weight": "400",
+      "style": "normal",
+      "stretch": "normal",
+      "unicodeRange": "U+0-10FFFF"
+    },
+    {
+      "family": "riftbold",
+      "weight": "400",
+      "style": "normal",
+      "stretch": "normal",
+      "unicodeRange": "U+0-10FFFF"
+    },
+    {
+      "family": "aktiv_grotesk",
+      "weight": "400",
+      "style": "normal",
+      "stretch": "normal",
+      "unicodeRange": "U+0-10FFFF"
+    },
+    {
+      "family": "icomoon",
+      "weight": "400",
+      "style": "normal",
+      "stretch": "normal",
+      "unicodeRange": "U+0-10FFFF"
+    },
+    {
+      "family": "Montserrat",
+      "weight": "400",
+      "style": "normal",
+      "stretch": "normal",
+      "unicodeRange": "U+0-10FFFF"
+    }
+  ],
+  "unreadableSheets": [
+    "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+    "https://cdn-iua.dataweavers.io/vendor/vendor.css?v=639310879900000000",
+    "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z"
+  ],
+  "rendering": {
+    "html": {
+      "fontFamily": "sans-serif",
+      "fontWeight": "400",
+      "fontStyle": "normal",
+      "fontFeatureSettings": "normal",
+      "fontVariationSettings": "normal",
+      "fontOpticalSizing": "auto",
+      "textRendering": "auto",
+      "webkitFontSmoothing": "auto",
+      "fontKerning": "auto"
+    },
+    "body": {
+      "fontFamily": "aktiv_grotesk",
+      "fontWeight": "400",
+      "fontStyle": "normal",
+      "fontFeatureSettings": "normal",
+      "fontVariationSettings": "normal",
+      "fontOpticalSizing": "auto",
+      "textRendering": "auto",
+      "webkitFontSmoothing": "auto",
+      "fontKerning": "auto"
+    },
+    "h1": {
+      "fontFamily": "riftdemi, sans-serif",
+      "fontWeight": "500",
+      "fontStyle": "normal",
+      "fontFeatureSettings": "normal",
+      "fontVariationSettings": "normal",
+      "fontOpticalSizing": "auto",
+      "textRendering": "auto",
+      "webkitFontSmoothing": "auto",
+      "fontKerning": "auto"
+    },
+    "p": {
+      "fontFamily": "riftdemi",
+      "fontWeight": "400",
+      "fontStyle": "normal",
+      "fontFeatureSettings": "normal",
+      "fontVariationSettings": "normal",
+      "fontOpticalSizing": "auto",
+      "textRendering": "auto",
+      "webkitFontSmoothing": "auto",
+      "fontKerning": "auto"
+    },
+    "button": {
+      "fontFamily": "riftbold",
+      "fontWeight": "400",
+      "fontStyle": "normal",
+      "fontFeatureSettings": "normal",
+      "fontVariationSettings": "normal",
+      "fontOpticalSizing": "auto",
+      "textRendering": "auto",
+      "webkitFontSmoothing": "auto",
+      "fontKerning": "auto"
+    }
+  },
+  "htmlFontSize": "16px"
+}

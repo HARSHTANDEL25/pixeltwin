@@ -1,0 +1,93 @@
+{
+  "url": "https://www.isuzuute.com.au/",
+  "generatedAt": "2026-12-01T08:51:10.102Z",
+  "viewports": {
+    "phone": 390,
+    "ipad": 768,
+    "pc": 1440
+  },
+  "sections": [
+    {
+      "selector": "section.container-fluid",
+      "name": "hero-carousel",
+      "phone": {
+        "width": 390,
+        "height": 556,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 13,
+          "itemCount": 13,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "45px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 390,
+        "exactHeight": 556
+      },
+      "ipad": {
+        "width": 768,
+        "height": 530,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 13,
+          "itemCount": 13,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "60px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 768,
+        "exactHeight": 530
+      },
+      "pc": {
+        "width": 1440,
+        "height": 660,
+        "display": "block",
+        "flexDirection": "row",
+        "innerLayout": {
+          "display": "block",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gridColumns": null,
+          "realColumns": 13,
+          "itemCount": 13,
+          "gap": "normal"
+        },
+        "childCount": 1,
+        "visibleChildCount": 1,
+        "hiddenChildren": 0,
+        "headingFontSize": "90px",
+        "paddingX": "25px / 25px",
+        "fontSize": "16px",
+        "rootFontSize": "16px",
+        "exactWidth": 1440,
+        "exactHeight": 660
+      },
+      "summary": {
+        "changes": [
+          "heading size: 90px (pc) → 45px (phone)"
+        ],
+        "ipadBehavior": "ipad matches pc layout"
+      }
+    }
+  ]
+}

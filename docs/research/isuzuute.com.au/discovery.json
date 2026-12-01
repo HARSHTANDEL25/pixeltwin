@@ -1,0 +1,492 @@
+{
+  "site": "https://www.isuzuute.com.au",
+  "generatedAt": "2026-12-01T08:49:28.975Z",
+  "pageCount": 1,
+  "componentCount": 12,
+  "sectionCount": 17,
+  "failures": [],
+  "components": [
+    {
+      "name": "SiteHeader",
+      "kebab": "site-header",
+      "kind": "global",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 15,
+        "links": 76,
+        "buttons": 12,
+        "carousel": false,
+        "tabs": false,
+        "accordion": true,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "div.iua-nav",
+          "heading": "",
+          "height": 73,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--01.png"
+        }
+      ]
+    },
+    {
+      "name": "HeroCarousel",
+      "kebab": "hero-carousel",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 26,
+        "links": 13,
+        "buttons": 21,
+        "carousel": true,
+        "tabs": true,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section.container-fluid",
+          "heading": "ISUZU UTEINSURANCE",
+          "height": 660,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--02.png"
+        }
+      ]
+    },
+    {
+      "name": "ChooseYourVehicle",
+      "kebab": "choose-your-vehicle",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 5,
+        "links": 4,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section#unlockyouradventure",
+          "heading": "Unlock your Adventure",
+          "height": 723,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--03.png"
+        }
+      ]
+    },
+    {
+      "name": "BuyingTools",
+      "kebab": "buying-tools",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 4,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "div.ch-buying-tools",
+          "heading": "",
+          "height": 216,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--04.png"
+        }
+      ]
+    },
+    {
+      "name": "FeatureCarousel",
+      "kebab": "feature-carousel",
+      "kind": "section",
+      "instanceCount": 2,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 2,
+        "links": 1,
+        "buttons": 2,
+        "carousel": true,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section.theme-light--bg",
+          "heading": "THE D-MAX BLADE",
+          "height": 602,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--05.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(11) > :nth-child(1)",
+          "heading": "ROYAL FLYING DOCTOR SERVICE",
+          "height": 698,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--09.png"
+        }
+      ]
+    },
+    {
+      "name": "CardPair",
+      "kebab": "card-pair",
+      "kind": "section",
+      "instanceCount": 3,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 4,
+        "links": 8,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section.card-pair",
+          "heading": "",
+          "height": 469,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--06.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8)",
+          "heading": "",
+          "height": 469,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--07.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(13)",
+          "heading": "",
+          "height": 469,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--11.png"
+        }
+      ]
+    },
+    {
+      "name": "RangePageTitle",
+      "kebab": "range-page-title",
+      "kind": "section",
+      "instanceCount": 3,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 0,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section#partnerships",
+          "heading": "Partnerships",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--08.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section#financeampinsurance",
+          "heading": "Finance & Insurance",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--10.png"
+        },
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section#latestnewsstories",
+          "heading": "Latest News & Stories",
+          "height": 117,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--12.png"
+        }
+      ]
+    },
+    {
+      "name": "CardCarousel",
+      "kebab": "card-carousel",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 11,
+        "links": 9,
+        "buttons": 6,
+        "carousel": true,
+        "tabs": true,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1)",
+          "heading": "Beach Day, Thaiday Style",
+          "height": 688,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--13.png"
+        }
+      ]
+    },
+    {
+      "name": "AnchorBuyingTool",
+      "kebab": "anchor-buying-tool",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 4,
+        "links": 4,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section#anchorBuyingTool",
+          "heading": "Buying Tools",
+          "height": 365,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--14.png"
+        }
+      ]
+    },
+    {
+      "name": "DisclaimerAccordionContainer",
+      "kebab": "disclaimer-accordion-container",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 1,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "section.container",
+          "heading": "",
+          "height": 195,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--15.png"
+        }
+      ]
+    },
+    {
+      "name": "StickyCta",
+      "kebab": "sticky-cta",
+      "kind": "section",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 2,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "div.ch-sticky-cta",
+          "heading": "",
+          "height": 76,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--16.png"
+        }
+      ]
+    },
+    {
+      "name": "SiteFooter",
+      "kebab": "site-footer",
+      "kind": "global",
+      "instanceCount": 1,
+      "pages": [
+        "/"
+      ],
+      "hints": {
+        "images": 0,
+        "links": 75,
+        "buttons": 0,
+        "carousel": false,
+        "tabs": false,
+        "accordion": false,
+        "form": false,
+        "video": false
+      },
+      "instances": [
+        {
+          "route": "/",
+          "url": "https://www.isuzuute.com.au/",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "heading": "",
+          "height": 753,
+          "screenshot": "docs/design-references/isuzuute.com.au/discovery/home--17.png"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "url": "https://www.isuzuute.com.au/",
+      "title": "Isuzu UTE Australia – Home of the Isuzu D-MAX & MU-X",
+      "sections": [
+        {
+          "component": "SiteHeader",
+          "selector": "div.iua-nav",
+          "heading": ""
+        },
+        {
+          "component": "HeroCarousel",
+          "selector": "section.container-fluid",
+          "heading": "ISUZU UTEINSURANCE"
+        },
+        {
+          "component": "ChooseYourVehicle",
+          "selector": "section#unlockyouradventure",
+          "heading": "Unlock your Adventure"
+        },
+        {
+          "component": "BuyingTools",
+          "selector": "div.ch-buying-tools",
+          "heading": ""
+        },
+        {
+          "component": "FeatureCarousel",
+          "selector": "section.theme-light--bg",
+          "heading": "THE D-MAX BLADE"
+        },
+        {
+          "component": "CardPair",
+          "selector": "section.card-pair",
+          "heading": ""
+        },
+        {
+          "component": "CardPair",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8)",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#partnerships",
+          "heading": "Partnerships"
+        },
+        {
+          "component": "FeatureCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(11) > :nth-child(1)",
+          "heading": "ROYAL FLYING DOCTOR SERVICE"
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#financeampinsurance",
+          "heading": "Finance & Insurance"
+        },
+        {
+          "component": "CardPair",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(13)",
+          "heading": ""
+        },
+        {
+          "component": "RangePageTitle",
+          "selector": "section#latestnewsstories",
+          "heading": "Latest News & Stories"
+        },
+        {
+          "component": "CardCarousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1)",
+          "heading": "Beach Day, Thaiday Style"
+        },
+        {
+          "component": "AnchorBuyingTool",
+          "selector": "section#anchorBuyingTool",
+          "heading": "Buying Tools"
+        },
+        {
+          "component": "DisclaimerAccordionContainer",
+          "selector": "section.container",
+          "heading": ""
+        },
+        {
+          "component": "StickyCta",
+          "selector": "div.ch-sticky-cta",
+          "heading": ""
+        },
+        {
+          "component": "SiteFooter",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "heading": ""
+        }
+      ]
+    }
+  ]
+}

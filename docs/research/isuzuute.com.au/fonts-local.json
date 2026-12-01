@@ -1,0 +1,101 @@
+[
+  {
+    "family": "slick",
+    "weight": "400",
+    "style": "normal",
+    "local": "public/fonts/slick-400-normal.woff",
+    "sha256": "26726bac4060abb1226e6ceebc1336e84930fe7a7af1b3895a109d067f5b5dcc",
+    "bytes": 1380,
+    "source": "https://cdn-iua.dataweavers.io/app/b7c9e1e479de3b53f1e4e30ebac2403a.woff",
+    "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+    "loaded": true
+  },
+  {
+    "family": "gijgo-material",
+    "weight": "400",
+    "style": "normal",
+    "local": "public/fonts/gijgo-material-400-normal.woff",
+    "sha256": "78a210027b8eb420b549825a80af5376117d1acc2fcf354dfc7e0cb96e77583e",
+    "bytes": 6716,
+    "source": "https://cdn-iua.dataweavers.io/app/21013818a12bcb1d8a6fe81fd7ac3aa8.woff",
+    "sheet": "https://cdn-iua.dataweavers.io/app/app.css?v=639310880160000000",
+    "loaded": false
+  },
+  {
+    "family": "riftdemi",
+    "weight": "400",
+    "style": "normal",
+    "local": "public/fonts/riftdemi-400-normal.woff2",
+    "sha256": "27e383bae348fe9e909211561927863af02a6c7d0159f02a02fd5e58b6109cad",
+    "bytes": 14556,
+    "source": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/28983-webfont-woff2.woff2",
+    "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+    "loaded": true
+  },
+  {
+    "family": "riftbold",
+    "weight": "400",
+    "style": "normal",
+    "local": "public/fonts/riftbold-400-normal.woff2",
+    "sha256": "d7966c4d8687bf621c581b37be0ccfa66972cb0799a523df14d9831bc75afb81",
+    "bytes": 14540,
+    "source": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/28988-webfont-woff2.woff2",
+    "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+    "loaded": true
+  },
+  {
+    "family": "aktiv_grotesk",
+    "weight": "400",
+    "style": "normal",
+    "local": "public/fonts/aktiv-grotesk-400-normal.woff2",
+    "sha256": "f25ed5a1bae647e7ee0fad96986c0da1d0138c152a9d5d61fad4345232dcb6de",
+    "bytes": 27096,
+    "source": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14032-webfont-woff2.woff2",
+    "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+    "loaded": true
+  },
+  {
+    "family": "aktiv_groteskbold",
+    "weight": "700",
+    "style": "normal",
+    "local": "public/fonts/aktiv-groteskbold-700-normal.woff2",
+    "sha256": "21d4229b307b4bd9281b79d48e8716656d6ce875b68e53c90033485fdbf01e40",
+    "bytes": 27164,
+    "source": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14034-webfont-woff2.woff2",
+    "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+    "loaded": false
+  },
+  {
+    "family": "aktiv_grotesk",
+    "weight": "400",
+    "style": "italic",
+    "local": "public/fonts/aktiv-grotesk-400-italic.woff2",
+    "sha256": "95e4e4792a420e8340676d83854953735277a8ccb87c51352eb128f2ab333eca",
+    "bytes": 29504,
+    "source": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/14033-webfont-woff2.woff2",
+    "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+    "loaded": false
+  },
+  {
+    "family": "icomoon",
+    "weight": "400",
+    "style": "normal",
+    "local": "public/fonts/icomoon-400-normal.woff",
+    "sha256": "ace90e6614da053ae35cf6eb780818d1b266440b05486beeb007a8c0134b73d7",
+    "bytes": 122556,
+    "source": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/icomoon.woff?umz42j",
+    "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+    "loaded": true
+  },
+  {
+    "family": "Montserrat",
+    "weight": "400",
+    "style": "normal",
+    "local": "public/fonts/montserrat-400-normal.woff2",
+    "sha256": "55142e711deb24b089082e6bf9096f091db135602185d51f7788ea3d03d40a5c",
+    "bytes": 91112,
+    "source": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/fonts/Montserrat-BlackItalic-woff2.woff2",
+    "sheet": "https://cdn-iua.dataweavers.io/-/media/themes/iua/iua/styles/pre-optimized-min.css?rev=fbfe4c34fbe846248c7c00d9a18f07b4&t=20261029T001910Z",
+    "loaded": true
+  }
+]

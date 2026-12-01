@@ -10,7 +10,15 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #000000;
+  --foreground: rgb(73, 73, 73);
+
+  /* Palette (tokens.json → colors / backgrounds) */
+  --ink: rgb(40, 40, 40);
+  --brand-red: rgb(194, 19, 0);
+  --signal-red: rgb(255, 0, 0);
+  --panel-grey: rgb(229, 229, 229);
+  --slate-a50: rgba(84, 86, 90, 0.5);
+  --signal-red-a70: rgba(255, 0, 0, 0.7);
 
   /* Rendering parity (fonts.json → rendering). Defaults = browser defaults. */
   --ref-line-height: normal;
@@ -21,6 +29,17 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-ink: var(--ink);
+  --color-brand-red: var(--brand-red);
+  --color-signal-red: var(--signal-red);
+  --color-panel-grey: var(--panel-grey);
+  --color-slate-a50: var(--slate-a50);
+  --color-signal-red-a70: var(--signal-red-a70);
+
+  /* Reference families (fonts.json). Fallback stacks copied from the reference. */
+  --font-rift-demi: var(--font-riftdemi), sans-serif;
+  --font-rift-bold: var(--font-riftbold), sans-serif;
+  --font-aktiv: var(--font-aktiv-grotesk);
 }
 
 /*
@@ -44,8 +63,17 @@
     -webkit-text-size-adjust: 100%;
   }
 
+  /* Reference body (Bootstrap 4 reboot): aktiv_grotesk 16px/24px, rgb(73, 73, 73). */
   body {
+    margin: 0;
     background: var(--background);
     color: var(--foreground);
+    font-family: var(--font-aktiv-grotesk);
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  button {
+    cursor: pointer;
   }
 }

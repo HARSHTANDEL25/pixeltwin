@@ -1,4 +1,5 @@
 import type { PageEntry } from "@/types/sections";
+import { heroCarousel } from "./sections/hero-carousel";
 
 /**
  * Page content, one entry per cloned route (key = slug, "home" for /).
@@ -13,9 +14,9 @@ export const pages: Record<string, PageEntry> = {
     id: "page-home",
     slug: "home",
     seo: {
-      title: "Site clone",
+      title: "Isuzu UTE Australia – Home of the Isuzu D-MAX & MU-X",
       description: "Pixel-perfect clone built with PixelTwin.",
     },
-    sections: [],
+    sections: [heroCarousel],
   },
 };

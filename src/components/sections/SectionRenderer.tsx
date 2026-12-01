@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import type { SectionEntry, SectionType } from "@/types/sections";
+import { HeroCarouselSection } from "./HeroCarouselSection";
 
 /**
  * Section type → component. This is the single place a new section is registered.
@@ -7,15 +8,13 @@ import type { SectionEntry, SectionType } from "@/types/sections";
  * each component must accept exactly its entry type:
  *
  *   const registry: SectionRegistry = { sectionHeroBanner: HeroBanner };
- *
- * `sectionPlaceholder` maps to null until it's replaced by the first real section.
  */
 type SectionRegistry = {
   [K in SectionType]: ComponentType<Extract<SectionEntry, { type: K }>> | null;
 };
 
 const registry: SectionRegistry = {
-  sectionPlaceholder: null,
+  sectionHeroCarousel: HeroCarouselSection,
 };
 
 export function SectionRenderer({ section }: { section: SectionEntry }) {
