@@ -1,0 +1,459 @@
+{
+  "site": "https://www.isuzuute.com.au",
+  "createdAt": "2026-11-27T09:55:26.323Z",
+  "pages": [
+    {
+      "url": "https://www.isuzuute.com.au",
+      "route": "/",
+      "status": "pending",
+      "sections": [
+        {
+          "name": "site-header",
+          "selector": "div.iua-nav",
+          "stage": "discovered",
+          "spec": null,
+          "component": "SiteHeader",
+          "scores": {}
+        },
+        {
+          "name": "hero-carousel",
+          "selector": "section.container-fluid",
+          "stage": "discovered",
+          "spec": null,
+          "component": "HeroCarousel",
+          "scores": {}
+        },
+        {
+          "name": "choose-your-vehicle",
+          "selector": "section#unlockyouradventure",
+          "stage": "discovered",
+          "spec": null,
+          "component": "ChooseYourVehicle",
+          "scores": {}
+        },
+        {
+          "name": "buying-tools",
+          "selector": "div.ch-buying-tools",
+          "stage": "discovered",
+          "spec": null,
+          "component": "BuyingTools",
+          "scores": {}
+        },
+        {
+          "name": "feature-carousel",
+          "selector": "section.theme-light--bg",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FeatureCarousel",
+          "scores": {}
+        },
+        {
+          "name": "card-pair",
+          "selector": "section.card-pair",
+          "stage": "discovered",
+          "spec": "docs/research/components/home/card-pair.spec.md",
+          "component": "CardPair",
+          "scores": {}
+        },
+        {
+          "name": "card-pair-2",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8)",
+          "stage": "discovered",
+          "spec": "docs/research/components/home/card-pair.spec.md",
+          "component": "CardPair",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title",
+          "selector": "section#partnerships",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "feature-carousel-2",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(11) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FeatureCarousel",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-2",
+          "selector": "section#financeampinsurance",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "card-pair-3",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(13)",
+          "stage": "discovered",
+          "spec": "docs/research/components/home/card-pair.spec.md",
+          "component": "CardPair",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-3",
+          "selector": "section#latestnewsstories",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "card-carousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(16) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardCarousel",
+          "scores": {}
+        },
+        {
+          "name": "anchor-buying-tool",
+          "selector": "section#anchorBuyingTool",
+          "stage": "discovered",
+          "spec": null,
+          "component": "AnchorBuyingTool",
+          "scores": {}
+        },
+        {
+          "name": "sticky-cta",
+          "selector": "div.ch-sticky-cta",
+          "stage": "discovered",
+          "spec": null,
+          "component": "StickyCta",
+          "scores": {}
+        },
+        {
+          "name": "site-footer",
+          "selector": "body > :nth-child(2) > :nth-child(3) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "SiteFooter",
+          "scores": {}
+        }
+      ]
+    },
+    {
+      "url": "https://www.isuzuute.com.au/find-a-dealer",
+      "route": "/find-a-dealer",
+      "status": "pending",
+      "sections": [
+        {
+          "name": "find-dealer",
+          "selector": "main#content",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FindDealer",
+          "scores": {}
+        }
+      ]
+    },
+    {
+      "url": "https://www.isuzuute.com.au/d-max/overview",
+      "route": "/d-max/overview",
+      "status": "pending",
+      "sections": [
+        {
+          "name": "carousel",
+          "selector": "section.container-fluid",
+          "stage": "discovered",
+          "spec": null,
+          "component": "Carousel",
+          "scores": {}
+        },
+        {
+          "name": "image-text-block",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(2)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "ImageTextBlock",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title",
+          "selector": "section#dmaxhighlights",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "card-carousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(5) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardCarousel",
+          "scores": {}
+        },
+        {
+          "name": "fw-black-links",
+          "selector": "section.iua-container",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FwBlackLinks",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-2",
+          "selector": "section#standoutfromthecrowd",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "feature-carousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(8) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FeatureCarousel",
+          "scores": {}
+        },
+        {
+          "name": "card-carousel-2",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(9) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardCarousel",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-3",
+          "selector": "section#yourchoiceofengine",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "card-pair",
+          "selector": "section.card-pair",
+          "stage": "discovered",
+          "spec": "docs/research/components/home/card-pair.spec.md",
+          "component": "CardPair",
+          "scores": {}
+        },
+        {
+          "name": "tonne-towing-section",
+          "selector": "section.bg-image-text-2",
+          "stage": "discovered",
+          "spec": null,
+          "component": "TonneTowingSection",
+          "scores": {}
+        },
+        {
+          "name": "threesixty-app",
+          "selector": "section.iua-container.threesixty-app",
+          "stage": "discovered",
+          "spec": null,
+          "component": "ThreesixtyApp",
+          "scores": {}
+        },
+        {
+          "name": "btn-tertiary",
+          "selector": "a.btn.btn-tertiary",
+          "stage": "discovered",
+          "spec": null,
+          "component": "BtnTertiary",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-4",
+          "selector": "section#adventureiseverywhere",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "feature-carousel-2",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(17) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FeatureCarousel",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-5",
+          "selector": "section#offroadcapability",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "media-carousel",
+          "selector": "section.ch-media-carousel",
+          "stage": "discovered",
+          "spec": null,
+          "component": "MediaCarousel",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-6",
+          "selector": "section#powerfultechnology",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "image-text-block-2",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(21)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "ImageTextBlock",
+          "scores": {}
+        },
+        {
+          "name": "iua-card-deck",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(23)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "IuaCardDeck",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-7",
+          "selector": "section#safetydriverassistance",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "image-text-block-3",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(25)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "ImageTextBlock",
+          "scores": {}
+        },
+        {
+          "name": "buying-tools",
+          "selector": "div.ch-buying-tools",
+          "stage": "discovered",
+          "spec": null,
+          "component": "BuyingTools",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-8",
+          "selector": "section#compareisuzudmaxmodels",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "card-carousel-3",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(29) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardCarousel",
+          "scores": {}
+        },
+        {
+          "name": "choose-your-vehicle",
+          "selector": "section#chooseyourengine",
+          "stage": "discovered",
+          "spec": null,
+          "component": "ChooseYourVehicle",
+          "scores": {}
+        },
+        {
+          "name": "card-pair-2",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(31)",
+          "stage": "discovered",
+          "spec": "docs/research/components/home/card-pair.spec.md",
+          "component": "CardPair",
+          "scores": {}
+        },
+        {
+          "name": "image-text-block-4",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(33)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "ImageTextBlock",
+          "scores": {}
+        },
+        {
+          "name": "fw-gray-single-link-block",
+          "selector": "section.iua-container.fw-gray-single-link-block",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FwGraySingleLinkBlock",
+          "scores": {}
+        },
+        {
+          "name": "anchor-buying-tool",
+          "selector": "section#anchorBuyingTool",
+          "stage": "discovered",
+          "spec": null,
+          "component": "AnchorBuyingTool",
+          "scores": {}
+        },
+        {
+          "name": "disclaimer-accordion-container",
+          "selector": "section.container",
+          "stage": "discovered",
+          "spec": null,
+          "component": "DisclaimerAccordionContainer",
+          "scores": {}
+        }
+      ]
+    },
+    {
+      "url": "https://www.isuzuute.com.au/d-max/range",
+      "route": "/d-max/range",
+      "status": "pending",
+      "sections": [
+        {
+          "name": "range-page-title",
+          "selector": "section#isuzudmaxrangemodels",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "range-page-title-2",
+          "selector": "section#standoutfromthecrowd",
+          "stage": "discovered",
+          "spec": null,
+          "component": "RangePageTitle",
+          "scores": {}
+        },
+        {
+          "name": "feature-carousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(4) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "FeatureCarousel",
+          "scores": {}
+        },
+        {
+          "name": "card-carousel",
+          "selector": "body > :nth-child(2) > :nth-child(2) > :nth-child(2) > :nth-child(5) > :nth-child(1)",
+          "stage": "discovered",
+          "spec": null,
+          "component": "CardCarousel",
+          "scores": {}
+        },
+        {
+          "name": "disclaimer-accordion-container",
+          "selector": "section.container",
+          "stage": "discovered",
+          "spec": null,
+          "component": "DisclaimerAccordionContainer",
+          "scores": {}
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-11-27T09:58:08.036Z"
+}
