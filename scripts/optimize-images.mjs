@@ -2,7 +2,7 @@
 // IMAGE RE-ENCODE: the image half of "same site, but faster".
 //
 // For every raster image in public/images/ it writes an AVIF copy at the SAME pixel dimensions
-// into public/images/opt/<name>.avif. src/lib/image-loader.ts points next/image at it through
+// into public/images/opt/<name>-q<quality>.avif. src/lib/image-loader.ts points next/image at it through
 // src/lib/image-variants.json (committed). Files are git-ignored and rebuilt by prebuild/predev.
 //
 //   node scripts/optimize-images.mjs            build missing/stale files + rewrite the manifest
@@ -18,6 +18,10 @@ import { join, parse } from "node:path";
 import sharp from "sharp";
 
 const QUALITY = 60;
+// Hero banners are the LCP image (and its siblings): every byte is on the critical path. q45 measured
+// 100.00% at the 390/768/1440 hero slots, so they get it; everything else keeps the q60 margin.
+const QUALITY_BY_NAME = [[/header-banner|^blade_tablet|^blade-final_mobile/, 45]];
+const qualityOf = (file) => QUALITY_BY_NAME.find(([re]) => re.test(file))?.[1] ?? QUALITY;
 const SRC = "public/images";
 const OUT = "public/images/opt";
 const MANIFEST = "src/lib/image-variants.json";
@@ -34,12 +38,14 @@ let after = 0;
 for (const file of readdirSync(SRC).sort()) {
   if (!RASTER.test(file)) continue;
   const src = join(SRC, file);
-  const url = `/images/opt/${parse(file).name}.avif`;
-  const out = join(OUT, `${parse(file).name}.avif`);
+  // The quality is in the name, so changing it can never leave a stale file behind.
+  const name = `${parse(file).name}-q${qualityOf(file)}.avif`;
+  const url = `/images/opt/${name}`;
+  const out = join(OUT, name);
   manifest[`/images/${file}`] = url;
   if (!existsSync(out) || statSync(out).mtimeMs < statSync(src).mtimeMs) {
     if (check) { stale++; continue; }
-    await sharp(src).avif({ quality: QUALITY, effort: 4 }).toFile(out);
+    await sharp(src).avif({ quality: qualityOf(file), effort: 4 }).toFile(out);
     built++;
   }
   before += statSync(src).size;

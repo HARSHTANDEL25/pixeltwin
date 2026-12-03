@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import { Fragment, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import type { ModelShowcaseEntry } from "@/types/sections";
@@ -50,6 +50,13 @@ const COLUMN_VARIANTS = [
 
 export function ModelShowcase({ id, heading, description, backgroundImage, models }: ModelShowcaseEntry) {
   const descriptionLines = description ? description.split("\n") : [];
+  // CSS background, so it goes through the image loader by hand (the AVIF re-encode).
+  const backgroundSrc = getImageProps({
+    src: backgroundImage.url,
+    width: backgroundImage.width,
+    height: backgroundImage.height,
+    alt: "",
+  }).props.src;
 
   return (
     <section
@@ -60,7 +67,7 @@ export function ModelShowcase({ id, heading, description, backgroundImage, model
       <div className="mx-auto w-full max-w-full px-[25px] min-[1680px]:max-w-[1630px]">
         <div
           className="mx-[-25px] flex flex-wrap bg-[#e6e6e6] bg-cover bg-position-[50%_-90px] bg-no-repeat"
-          style={{ backgroundImage: `url(${backgroundImage.url})` }}
+          style={{ backgroundImage: `url(${backgroundSrc})` }}
         >
           <div className="relative min-h-px w-full max-w-full flex-[0_0_100%] px-[25px]">
             <h2 className="relative z-[23] mt-[50px] mb-[30px] text-center font-rift-demi text-[30px]/[30px] font-medium tracking-normal text-isz-red min-[768px]:text-[48px]/[30px] min-[992px]:mt-[60px] min-[992px]:text-[70px]/[70px]">

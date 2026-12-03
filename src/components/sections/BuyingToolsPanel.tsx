@@ -51,6 +51,7 @@ export function BuyingToolsPanel({ id, heading, anchorId, items }: BuyingToolsEn
             className={`mb-[30px] flex h-[25px] w-[150px] list-none text-center transition-[transform,opacity] duration-500 ease-[ease] last:mb-0 md:list-item md:h-auto md:mb-0 animate-slideicons ${animationDelay[index % animationDelay.length]}`}
           >
             <Link
+              prefetch={false}
               href={item.href}
               className="group flex w-full cursor-pointer items-center font-rift-demi text-[18px]/[27px] font-normal text-isz-ink-soft uppercase no-underline after:block after:mt-[1px] after:h-[2px] after:w-[1%] after:bg-isz-brand-red after:opacity-0 after:transition-[width,opacity] after:duration-500 after:ease-[ease] after:content-[''] hover:text-isz-ink-soft hover:no-underline md:inline-block md:w-auto min-[992px]:hover:after:w-full min-[992px]:hover:after:opacity-100"
             >

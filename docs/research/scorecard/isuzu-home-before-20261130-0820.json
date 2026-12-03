@@ -1,0 +1,714 @@
+{
+  "tool": "pixeltwin scorecard",
+  "ranAt": "2026-11-30T08:20:19.259Z",
+  "finishedAt": "2026-11-30T08:30:53.491Z",
+  "lighthouse": "13.6.0",
+  "chromium": "playwright build 1255",
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "benchmarkIndex": 703.5
+  },
+  "runsPerUrl": 3,
+  "aggregation": "median of each score and metric across runs, computed independently",
+  "throttling": {
+    "mobile": "Lighthouse default: simulated slow 4G, 4× CPU slowdown, Moto G Power viewport",
+    "desktop": "Lighthouse desktop preset: simulated cable, no CPU slowdown, 1350×940"
+  },
+  "urls": {
+    "original": "https://www.isuzuute.com.au/",
+    "clone": "http://127.0.0.1:3100/"
+  },
+  "presets": [
+    "mobile",
+    "desktop"
+  ],
+  "results": {
+    "mobile": {
+      "original": {
+        "runs": 3,
+        "scores": {
+          "performance": 33,
+          "accessibility": 82,
+          "best-practices": 73,
+          "seo": 92
+        },
+        "metrics": {
+          "lcp": 31452.277500000004,
+          "cls": 0.002285309281014101,
+          "tbt": 8013.309599999999,
+          "fcp": 2287.2957,
+          "si": 14455.56439224022,
+          "bytes": 13837981,
+          "requests": 134
+        },
+        "metricScores": {
+          "lcp": 0,
+          "cls": 1,
+          "tbt": 0,
+          "fcp": 0.75,
+          "si": 0.01,
+          "bytes": 0.5,
+          "requests": 1
+        },
+        "spread": {
+          "scores": {
+            "performance": [
+              32,
+              33
+            ],
+            "accessibility": [
+              82,
+              82
+            ],
+            "best-practices": [
+              73,
+              73
+            ],
+            "seo": [
+              92,
+              92
+            ]
+          },
+          "metrics": {
+            "lcp": [
+              31352.519999999997,
+              32082.4372
+            ],
+            "cls": [
+              0,
+              0.004243140853757851
+            ],
+            "tbt": [
+              7411,
+              9146.195999999994
+            ],
+            "fcp": [
+              2283.7284999999997,
+              2451.8804999999998
+            ],
+            "si": [
+              14383.633299750176,
+              14641.435830726252
+            ],
+            "bytes": [
+              13836941,
+              13851772
+            ],
+            "requests": [
+              133,
+              146
+            ]
+          }
+        },
+        "finalUrl": "https://www.isuzuute.com.au/",
+        "warnings": []
+      },
+      "clone": {
+        "runs": 3,
+        "scores": {
+          "performance": 48,
+          "accessibility": 88,
+          "best-practices": 96,
+          "seo": 63
+        },
+        "metrics": {
+          "lcp": 20558.3569,
+          "cls": 0,
+          "tbt": 680.5,
+          "fcp": 1327.1784499999999,
+          "si": 13529.889847062746,
+          "bytes": 10887134,
+          "requests": 49
+        },
+        "metricScores": {
+          "lcp": 0,
+          "cls": 1,
+          "tbt": 0.44,
+          "fcp": 0.98,
+          "si": 0.02,
+          "bytes": 0.5,
+          "requests": 1
+        },
+        "spread": {
+          "scores": {
+            "performance": [
+              48,
+              55
+            ],
+            "accessibility": [
+              88,
+              88
+            ],
+            "best-practices": [
+              96,
+              96
+            ],
+            "seo": [
+              63,
+              63
+            ]
+          },
+          "metrics": {
+            "lcp": [
+              19622.4443,
+              22807.957300000002
+            ],
+            "cls": [
+              0,
+              0.002809231508538099
+            ],
+            "tbt": [
+              413.5,
+              683
+            ],
+            "fcp": [
+              1057.9573,
+              1427.72215
+            ],
+            "si": [
+              11896.369011183122,
+              13696.1548267261
+            ],
+            "bytes": [
+              10887114,
+              10887134
+            ],
+            "requests": [
+              49,
+              49
+            ]
+          }
+        },
+        "finalUrl": "http://127.0.0.1:3100/",
+        "warnings": [
+          "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+        ]
+      }
+    },
+    "desktop": {
+      "original": {
+        "runs": 3,
+        "scores": {
+          "performance": 36,
+          "accessibility": 73,
+          "best-practices": 73,
+          "seo": 92
+        },
+        "metrics": {
+          "lcp": 6898.01835,
+          "cls": 0,
+          "tbt": 1380.24825,
+          "fcp": 763.8847999999999,
+          "si": 4616.661662619807,
+          "bytes": 16549742,
+          "requests": 138
+        },
+        "metricScores": {
+          "lcp": 0.02,
+          "cls": 1,
+          "tbt": 0.01,
+          "fcp": 0.96,
+          "si": 0.05,
+          "bytes": 0.5,
+          "requests": 1
+        },
+        "spread": {
+          "scores": {
+            "performance": [
+              36,
+              36
+            ],
+            "accessibility": [
+              73,
+              73
+            ],
+            "best-practices": [
+              73,
+              73
+            ],
+            "seo": [
+              92,
+              92
+            ]
+          },
+          "metrics": {
+            "lcp": [
+              6332.0854500000005,
+              7622.530149999997
+            ],
+            "cls": [
+              0,
+              0
+            ],
+            "tbt": [
+              1180.4999999999995,
+              1442.0000000000005
+            ],
+            "fcp": [
+              603.7996,
+              905.9821999999997
+            ],
+            "si": [
+              4435.7570986587,
+              4904.134931915018
+            ],
+            "bytes": [
+              16549511,
+              16550054
+            ],
+            "requests": [
+              137,
+              139
+            ]
+          }
+        },
+        "finalUrl": "https://www.isuzuute.com.au/",
+        "warnings": []
+      },
+      "clone": {
+        "runs": 3,
+        "scores": {
+          "performance": 67,
+          "accessibility": 88,
+          "best-practices": 96,
+          "seo": 63
+        },
+        "metrics": {
+          "lcp": 4369.1116999999995,
+          "cls": 0.01266508246475315,
+          "tbt": 113.00000000000023,
+          "fcp": 314.29645,
+          "si": 5318.535356823488,
+          "bytes": 15032448,
+          "requests": 55
+        },
+        "metricScores": {
+          "lcp": 0.13,
+          "cls": 1,
+          "tbt": 0.95,
+          "fcp": 1,
+          "si": 0.02,
+          "bytes": 0.5,
+          "requests": 1
+        },
+        "spread": {
+          "scores": {
+            "performance": [
+              66,
+              77
+            ],
+            "accessibility": [
+              88,
+              88
+            ],
+            "best-practices": [
+              96,
+              96
+            ],
+            "seo": [
+              63,
+              63
+            ]
+          },
+          "metrics": {
+            "lcp": [
+              2454.5929,
+              4451.3917
+            ],
+            "cls": [
+              0.01219653299888407,
+              0.01266508246475315
+            ],
+            "tbt": [
+              93,
+              135
+            ],
+            "fcp": [
+              307.55584999999996,
+              325.69585
+            ],
+            "si": [
+              5270.492522071919,
+              5336.042398518254
+            ],
+            "bytes": [
+              14645455,
+              15032463
+            ],
+            "requests": [
+              53,
+              55
+            ]
+          }
+        },
+        "finalUrl": "http://127.0.0.1:3100/",
+        "warnings": [
+          "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+        ]
+      }
+    }
+  },
+  "runs": {
+    "mobile": {
+      "original": [
+        {
+          "scores": {
+            "performance": 32,
+            "accessibility": 82,
+            "best-practices": 73,
+            "seo": 92
+          },
+          "metrics": {
+            "lcp": 31352.519999999997,
+            "cls": 0.004243140853757851,
+            "tbt": 9146.195999999994,
+            "fcp": 2451.8804999999998,
+            "si": 14383.633299750176,
+            "bytes": 13851772,
+            "requests": 146
+          },
+          "metricScores": {
+            "lcp": 0,
+            "cls": 1,
+            "tbt": 0,
+            "fcp": 0.69,
+            "si": 0.01,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "https://www.isuzuute.com.au/",
+          "warnings": []
+        },
+        {
+          "scores": {
+            "performance": 33,
+            "accessibility": 82,
+            "best-practices": 73,
+            "seo": 92
+          },
+          "metrics": {
+            "lcp": 32082.4372,
+            "cls": 0.002285309281014101,
+            "tbt": 7411,
+            "fcp": 2287.2957,
+            "si": 14641.435830726252,
+            "bytes": 13836941,
+            "requests": 133
+          },
+          "metricScores": {
+            "lcp": 0,
+            "cls": 1,
+            "tbt": 0,
+            "fcp": 0.75,
+            "si": 0.01,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "https://www.isuzuute.com.au/",
+          "warnings": []
+        },
+        {
+          "scores": {
+            "performance": 33,
+            "accessibility": 82,
+            "best-practices": 73,
+            "seo": 92
+          },
+          "metrics": {
+            "lcp": 31452.277500000004,
+            "cls": 0,
+            "tbt": 8013.309599999999,
+            "fcp": 2283.7284999999997,
+            "si": 14455.56439224022,
+            "bytes": 13837981,
+            "requests": 134
+          },
+          "metricScores": {
+            "lcp": 0,
+            "cls": 1,
+            "tbt": 0,
+            "fcp": 0.75,
+            "si": 0.01,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "https://www.isuzuute.com.au/",
+          "warnings": []
+        }
+      ],
+      "clone": [
+        {
+          "scores": {
+            "performance": 55,
+            "accessibility": 88,
+            "best-practices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcp": 19622.4443,
+            "cls": 0,
+            "tbt": 413.5,
+            "fcp": 1427.72215,
+            "si": 13529.889847062746,
+            "bytes": 10887134,
+            "requests": 49
+          },
+          "metricScores": {
+            "lcp": 0,
+            "cls": 1,
+            "tbt": 0.66,
+            "fcp": 0.97,
+            "si": 0.02,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "http://127.0.0.1:3100/",
+          "warnings": [
+            "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+          ]
+        },
+        {
+          "scores": {
+            "performance": 48,
+            "accessibility": 88,
+            "best-practices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcp": 22807.957300000002,
+            "cls": 0,
+            "tbt": 680.5,
+            "fcp": 1057.9573,
+            "si": 13696.1548267261,
+            "bytes": 10887134,
+            "requests": 49
+          },
+          "metricScores": {
+            "lcp": 0,
+            "cls": 1,
+            "tbt": 0.44,
+            "fcp": 1,
+            "si": 0.02,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "http://127.0.0.1:3100/",
+          "warnings": [
+            "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+          ]
+        },
+        {
+          "scores": {
+            "performance": 48,
+            "accessibility": 88,
+            "best-practices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcp": 20558.3569,
+            "cls": 0.002809231508538099,
+            "tbt": 683,
+            "fcp": 1327.1784499999999,
+            "si": 11896.369011183122,
+            "bytes": 10887114,
+            "requests": 49
+          },
+          "metricScores": {
+            "lcp": 0,
+            "cls": 1,
+            "tbt": 0.43,
+            "fcp": 0.98,
+            "si": 0.04,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "http://127.0.0.1:3100/",
+          "warnings": [
+            "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+          ]
+        }
+      ]
+    },
+    "desktop": {
+      "original": [
+        {
+          "scores": {
+            "performance": 36,
+            "accessibility": 73,
+            "best-practices": 73,
+            "seo": 92
+          },
+          "metrics": {
+            "lcp": 6898.01835,
+            "cls": 0,
+            "tbt": 1380.24825,
+            "fcp": 763.8847999999999,
+            "si": 4616.661662619807,
+            "bytes": 16549742,
+            "requests": 139
+          },
+          "metricScores": {
+            "lcp": 0.02,
+            "cls": 1,
+            "tbt": 0.01,
+            "fcp": 0.96,
+            "si": 0.05,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "https://www.isuzuute.com.au/",
+          "warnings": []
+        },
+        {
+          "scores": {
+            "performance": 36,
+            "accessibility": 73,
+            "best-practices": 73,
+            "seo": 92
+          },
+          "metrics": {
+            "lcp": 7622.530149999997,
+            "cls": 0,
+            "tbt": 1180.4999999999995,
+            "fcp": 905.9821999999997,
+            "si": 4435.7570986587,
+            "bytes": 16549511,
+            "requests": 137
+          },
+          "metricScores": {
+            "lcp": 0.01,
+            "cls": 1,
+            "tbt": 0.03,
+            "fcp": 0.91,
+            "si": 0.06,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "https://www.isuzuute.com.au/",
+          "warnings": []
+        },
+        {
+          "scores": {
+            "performance": 36,
+            "accessibility": 73,
+            "best-practices": 73,
+            "seo": 92
+          },
+          "metrics": {
+            "lcp": 6332.0854500000005,
+            "cls": 0,
+            "tbt": 1442.0000000000005,
+            "fcp": 603.7996,
+            "si": 4904.134931915018,
+            "bytes": 16550054,
+            "requests": 138
+          },
+          "metricScores": {
+            "lcp": 0.03,
+            "cls": 1,
+            "tbt": 0.01,
+            "fcp": 0.99,
+            "si": 0.04,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "https://www.isuzuute.com.au/",
+          "warnings": []
+        }
+      ],
+      "clone": [
+        {
+          "scores": {
+            "performance": 67,
+            "accessibility": 88,
+            "best-practices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcp": 4451.3917,
+            "cls": 0.01219653299888407,
+            "tbt": 113.00000000000023,
+            "fcp": 325.69585,
+            "si": 5270.492522071919,
+            "bytes": 14645455,
+            "requests": 53
+          },
+          "metricScores": {
+            "lcp": 0.12,
+            "cls": 1,
+            "tbt": 0.95,
+            "fcp": 1,
+            "si": 0.02,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "http://127.0.0.1:3100/",
+          "warnings": [
+            "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+          ]
+        },
+        {
+          "scores": {
+            "performance": 66,
+            "accessibility": 88,
+            "best-practices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcp": 4369.1116999999995,
+            "cls": 0.01266508246475315,
+            "tbt": 135,
+            "fcp": 307.55584999999996,
+            "si": 5336.042398518254,
+            "bytes": 15032448,
+            "requests": 55
+          },
+          "metricScores": {
+            "lcp": 0.13,
+            "cls": 1,
+            "tbt": 0.92,
+            "fcp": 1,
+            "si": 0.02,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "http://127.0.0.1:3100/",
+          "warnings": [
+            "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+          ]
+        },
+        {
+          "scores": {
+            "performance": 77,
+            "accessibility": 88,
+            "best-practices": 96,
+            "seo": 63
+          },
+          "metrics": {
+            "lcp": 2454.5929,
+            "cls": 0.01266508246475315,
+            "tbt": 93,
+            "fcp": 314.29645,
+            "si": 5318.535356823488,
+            "bytes": 15032463,
+            "requests": 55
+          },
+          "metricScores": {
+            "lcp": 0.48,
+            "cls": 1,
+            "tbt": 0.98,
+            "fcp": 1,
+            "si": 0.02,
+            "bytes": 0.5,
+            "requests": 1
+          },
+          "finalUrl": "http://127.0.0.1:3100/",
+          "warnings": [
+            "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+          ]
+        }
+      ]
+    }
+  },
+  "failures": []
+}

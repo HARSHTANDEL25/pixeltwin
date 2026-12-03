@@ -121,6 +121,7 @@ export function HeroCarouselSlide({ slide, priority = false }: { slide: HeroSlid
 
   return (
     <Link
+      prefetch={false}
       href={cta.href}
       {...(cta.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className={cn(

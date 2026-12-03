@@ -89,6 +89,7 @@ export function FeatureSlide({ entry, active, clone, className, imageLoading, qa
       <p className={cn("font-aktiv text-base/6 font-normal", bodyColor[tone])}>{renderNowrap(body)}</p>
       {cta ? (
         <Link
+          prefetch={false}
           href={cta.href}
           {...(cta.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
           className={cn(

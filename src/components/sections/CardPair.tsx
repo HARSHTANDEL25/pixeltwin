@@ -71,13 +71,13 @@ export function CardPair({ id, cards }: CardPairEntry) {
             >
               <div className="h-full bg-isz-grey-hover">
                 <div className="overflow-hidden">
-                  <Link href={card.cta.href} {...linkProps(card.cta)}>
+                  <Link prefetch={false} href={card.cta.href} {...linkProps(card.cta)}>
                     <CardImages image={card.image} imageMobile={card.imageMobile} />
                   </Link>
                 </div>
                 <div className="mx-[25px] mt-[25px] flex flex-col justify-between pb-[25px] min-[992px]:flex-row">
                   <div className="m-0 font-rift-demi text-[30px]/[30px] font-normal normal-case text-isz-ink">
-                    <Link href={card.cta.href} {...linkProps(card.cta)} className="text-isz-ink no-underline">
+                    <Link prefetch={false} href={card.cta.href} {...linkProps(card.cta)} className="text-isz-ink no-underline">
                       {renderNowrap(card.title)}
                     </Link>
                   </div>
@@ -88,6 +88,7 @@ export function CardPair({ id, cards }: CardPairEntry) {
                     )}
                   >
                     <Link
+                      prefetch={false}
                       href={card.cta.href}
                       {...linkProps(card.cta)}
                       className={cn(

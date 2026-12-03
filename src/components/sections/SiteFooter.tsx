@@ -39,7 +39,7 @@ const titleLinkClass = "text-[13px]/[19.5px] no-underline hover:text-isz-red hov
 function ColumnTitle({ heading, href, tone }: { heading: string; href?: string; tone: Tone }) {
   if (!href) return <div className={cn(titleClass, linkTone[tone])}>{heading}</div>;
   return (
-    <Link href={href} className={cn(titleLinkClass, linkTone[tone])}>
+    <Link prefetch={false} href={href} className={cn(titleLinkClass, linkTone[tone])}>
       <div className={titleClass}>{heading}</div>
     </Link>
   );
@@ -54,6 +54,7 @@ function NavColumn({ group, tone }: { group: NavGroup; tone: Tone }) {
           {group.links.map((link) => (
             <li key={`${link.href}-${link.label}`} className="text-[16px]/[16px]">
               <Link
+                prefetch={false}
                 href={link.href}
                 className={cn(
                   "font-aktiv text-[13px]/[16px] font-normal no-underline hover:text-isz-red hover:no-underline",
@@ -98,6 +99,7 @@ export function SiteFooter({
               )}
               {subscribeCta && (
                 <Link
+                  prefetch={false}
                   href={subscribeCta.href}
                   className="mb-[30px] inline-block rounded-[25px] border border-solid border-isz-brand-red bg-isz-brand-red px-[22.4px] py-3 font-rift-demi text-[18px]/[18px] font-normal tracking-normal text-white uppercase no-underline transition-all duration-[800ms] ease-[ease] after:ml-[14px] after:inline-block after:size-3 after:bg-[url(/images/btn-arrow-white.png)] after:bg-size-[100%] after:bg-center after:bg-no-repeat after:align-baseline after:content-[''] hover:bg-transparent hover:text-white hover:no-underline focus:shadow-none"
                 >
@@ -147,6 +149,7 @@ export function SiteFooter({
                 <Fragment key={`${link.href}-${link.label}`}>
                   {i > 0 && " "}
                   <Link
+                    prefetch={false}
                     href={link.href}
                     className="mx-3 inline-block text-[13px]/[19.5px] text-isz-grey no-underline hover:text-isz-red hover:no-underline"
                   >

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lighthouse scorecard · www.isuzuute.com.au</title>
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--card:#f7f7f9;--good:#0a8f3c;--good-bg:#e3f5e9;--avg:#c76a00;--avg-bg:#fff1df;--poor:#d1242f;--poor-bg:#fde7e8}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#f2f2f4;--muted:#a1a1a8;--line:#2c2c30;--card:#1d1d20;--good:#3fcf75;--good-bg:#173525;--avg:#ffa53d;--avg-bg:#3a2a14;--poor:#ff6b72;--poor-bg:#3d1c1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:28px;line-height:1.2;margin:0 0 4px}
+h2{font-size:18px;margin:0 0 12px}
+.sub{color:var(--muted);margin:0 0 20px}
+.headline{font-size:17px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 24px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0 0 28px;font-size:14px}
+dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+.grid{display:grid;gap:24px;grid-template-columns:1fr}
+@media (min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.preset{border:1px solid var(--line);border-radius:12px;padding:18px 16px;min-width:0}
+table{width:100%;border-collapse:collapse;margin:0 0 16px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
+th[scope=row]{text-align:left;font-weight:500}
+thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+abbr{color:var(--muted);font-size:12px;text-decoration:none}
+small{display:block;color:var(--muted);font-size:11px}
+.gauge{--c:var(--muted);display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p,0)*1%),var(--line) 0)}
+.gauge span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--bg);font-weight:700;color:var(--c)}
+.gauge.good{--c:var(--good)}.gauge.avg{--c:var(--avg)}.gauge.poor{--c:var(--poor)}
+.gauge.na{background:none}
+.val{white-space:nowrap}
+.val.good{color:var(--good)}.val.avg{color:var(--avg)}.val.poor{color:var(--poor)}
+.delta{font-weight:600;white-space:nowrap}
+.delta.better{color:var(--good);background:var(--good-bg)}
+.delta.worse{color:var(--poor);background:var(--poor-bg)}
+.delta.even,.delta.na{color:var(--muted)}
+.warn{color:var(--avg);font-size:13px}
+footer{margin-top:28px;color:var(--muted);font-size:13px}
+footer p{margin:0 0 6px}
+code{font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>Same site, but faster</h1>
+<p class="sub">Lighthouse scorecard: original vs clone</p>
+<p class="headline">Mobile: performance 33 → 47 (+14), LCP 74% faster. Desktop: performance 37 → 79 (+42), LCP 72% faster.</p>
+<dl>
+<dt>Original</dt><dd><a href="https://www.isuzuute.com.au/">https://www.isuzuute.com.au/</a></dd>
+<dt>Clone</dt><dd><a href="http://127.0.0.1:3100/">http://127.0.0.1:3100/</a></dd>
+<dt>Run</dt><dd>2026-11-30 10:03 UTC</dd>
+<dt>Method</dt><dd>Lighthouse 13.6.0, 3 runs per URL and preset, median of each number</dd>
+</dl>
+<div class="grid">
+<section class="preset">
+  <h2>Mobile</h2>
+  <table><thead><tr><th scope="col"></th><th scope="col">Original</th><th scope="col">Clone</th><th scope="col">Difference</th></tr></thead><tbody><tr><th scope="row">Performance</th><td><span class="gauge poor" style="--p:33"><span>33</span></span></td><td><span class="gauge poor" style="--p:47"><span>47</span></span></td><td class="delta better">+14</td></tr><tr><th scope="row">Accessibility</th><td><span class="gauge avg" style="--p:82"><span>82</span></span></td><td><span class="gauge avg" style="--p:88"><span>88</span></span></td><td class="delta better">+6</td></tr><tr><th scope="row">Best practices</th><td><span class="gauge avg" style="--p:73"><span>73</span></span></td><td><span class="gauge good" style="--p:96"><span>96</span></span></td><td class="delta better">+23</td></tr><tr><th scope="row">SEO</th><td><span class="gauge good" style="--p:92"><span>92</span></span></td><td><span class="gauge avg" style="--p:63"><span>63</span></span></td><td class="delta worse">−29</td></tr></tbody></table>
+  <table class="metrics"><thead><tr><th scope="col"></th><th scope="col">Original</th><th scope="col">Clone</th><th scope="col">Difference</th></tr></thead><tbody><tr><th scope="row">Largest Contentful Paint <abbr>LCP</abbr></th><td><span class="val poor">31.9 s</span><small>31.9 s–34.2 s</small></td><td><span class="val poor">8.2 s</span><small>6.2 s–8.3 s</small></td><td class="delta better">−23.7 s</td></tr><tr><th scope="row">Cumulative Layout Shift <abbr>CLS</abbr></th><td><span class="val good">0.000</span></td><td><span class="val good">0.000</span></td><td class="delta even">±0.000</td></tr><tr><th scope="row">Total Blocking Time <abbr>TBT</abbr></th><td><span class="val poor">6.2 s</span><small>5.9 s–6.3 s</small></td><td><span class="val poor">822 ms</span><small>800 ms–894 ms</small></td><td class="delta better">−5.4 s</td></tr><tr><th scope="row">First Contentful Paint <abbr>FCP</abbr></th><td><span class="val avg">2.3 s</span><small>2.3 s–2.5 s</small></td><td><span class="val good">1.2 s</span><small>1.1 s–1.3 s</small></td><td class="delta better">−1.1 s</td></tr><tr><th scope="row">Speed Index <abbr>SI</abbr></th><td><span class="val poor">11.4 s</span><small>11.2 s–14.8 s</small></td><td><span class="val poor">10.3 s</span><small>10.1 s–10.7 s</small></td><td class="delta better">−1.1 s</td></tr><tr><th scope="row">Total page weight</th><td><span class="val na">13.84 MB</span><small>13.84 MB–13.85 MB</small></td><td><span class="val na">2.22 MB</span></td><td class="delta better">−11.62 MB</td></tr><tr><th scope="row">Requests</th><td><span class="val na">138</span><small>134–145</small></td><td><span class="val na">41</span></td><td class="delta better">−97</td></tr></tbody></table>
+  <ul class="warn"><li>The page loaded too slowly to finish within the time limit. Results may be incomplete.</li></ul>
+</section>
+<section class="preset">
+  <h2>Desktop</h2>
+  <table><thead><tr><th scope="col"></th><th scope="col">Original</th><th scope="col">Clone</th><th scope="col">Difference</th></tr></thead><tbody><tr><th scope="row">Performance</th><td><span class="gauge poor" style="--p:37"><span>37</span></span></td><td><span class="gauge avg" style="--p:79"><span>79</span></span></td><td class="delta better">+42</td></tr><tr><th scope="row">Accessibility</th><td><span class="gauge avg" style="--p:73"><span>73</span></span></td><td><span class="gauge avg" style="--p:88"><span>88</span></span></td><td class="delta better">+15</td></tr><tr><th scope="row">Best practices</th><td><span class="gauge avg" style="--p:73"><span>73</span></span></td><td><span class="gauge good" style="--p:96"><span>96</span></span></td><td class="delta better">+23</td></tr><tr><th scope="row">SEO</th><td><span class="gauge good" style="--p:92"><span>92</span></span></td><td><span class="gauge avg" style="--p:63"><span>63</span></span></td><td class="delta worse">−29</td></tr></tbody></table>
+  <table class="metrics"><thead><tr><th scope="col"></th><th scope="col">Original</th><th scope="col">Clone</th><th scope="col">Difference</th></tr></thead><tbody><tr><th scope="row">Largest Contentful Paint <abbr>LCP</abbr></th><td><span class="val poor">7.7 s</span><small>6.2 s–7.8 s</small></td><td><span class="val avg">2.1 s</span><small>1.4 s–2.3 s</small></td><td class="delta better">−5.5 s</td></tr><tr><th scope="row">Cumulative Layout Shift <abbr>CLS</abbr></th><td><span class="val good">0.000</span></td><td><span class="val good">0.013</span><small>0.000–0.013</small></td><td class="delta worse">+0.013</td></tr><tr><th scope="row">Total Blocking Time <abbr>TBT</abbr></th><td><span class="val poor">1.1 s</span><small>914 ms–1.2 s</small></td><td><span class="val good">86 ms</span><small>69 ms–101 ms</small></td><td class="delta better">−1.1 s</td></tr><tr><th scope="row">First Contentful Paint <abbr>FCP</abbr></th><td><span class="val good">594 ms</span><small>589 ms–688 ms</small></td><td><span class="val good">316 ms</span><small>297 ms–376 ms</small></td><td class="delta better">−278 ms</td></tr><tr><th scope="row">Speed Index <abbr>SI</abbr></th><td><span class="val poor">4.5 s</span><small>4.3 s–4.8 s</small></td><td><span class="val poor">5.2 s</span></td><td class="delta worse">+740 ms</td></tr><tr><th scope="row">Total page weight</th><td><span class="val na">16.55 MB</span><small>16.53 MB–16.55 MB</small></td><td><span class="val na">6.63 MB</span><small>6.51 MB–6.63 MB</small></td><td class="delta better">−9.92 MB</td></tr><tr><th scope="row">Requests</th><td><span class="val na">136</span><small>134–137</small></td><td><span class="val na">52</span><small>50–52</small></td><td class="delta better">−84</td></tr></tbody></table>
+  <ul class="warn"><li>The page loaded too slowly to finish within the time limit. Results may be incomplete.</li></ul>
+</section>
+</div>
+
+<footer>
+<p>Scores: 90–100 good, 50–89 needs improvement, 0–49 poor. Metric colours use Lighthouse's own per-metric thresholds. Lower is better for every metric. A green difference means the clone is better; grey means the gap is within run-to-run noise.</p>
+<p>Lab data: mobile uses Lighthouse default: simulated slow 4G, 4× CPU slowdown, Moto G Power viewport; desktop uses Lighthouse desktop preset: simulated cable, no CPU slowdown, 1350×940. Small grey ranges under a value are the min–max across runs. Compare original and clone from the same report, not across machines or days.</p>
+</footer>
+</main>
+</body>
+</html>

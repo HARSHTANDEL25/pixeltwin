@@ -44,6 +44,7 @@ const buttonTone = {
 function StickyCtaButton({ cta, tone }: { cta: LinkItem; tone: keyof typeof buttonTone }) {
   return (
     <Link
+      prefetch={false}
       href={cta.href}
       {...(cta.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className={cn(buttonBase, buttonTone[tone])}

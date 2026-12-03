@@ -7,3 +7,5 @@
 - **Speed:** `next start` can take about 60s to become ready while several Playwright agents run. Poll the URL rather than sleeping.
 - **Worktrees:** builders run with `isolation: "worktree"` only when the repo is a git repo. Otherwise builders share the main tree, so assign file ownership explicitly.
 - **Reference sites:** `networkidle` never settles on many CMS sites. Use `waitUntil: "load"` plus a short wait in ad-hoc Playwright scripts.
+- **Memory pressure kills background jobs:** on a busy laptop, Claude Code stops `run_in_background` tasks (the QA server, `spec.mjs` batches) when free RAM runs critically low. Run one heavy job at a time (install, build, gate, scorecard), check free memory first (`(Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory`), and prefer foreground batches that finish in under 10 minutes. A killed `next start` can stay alive as an orphan: find it by its full command line and stop only that PID.
+- **The scripts don't parse `--help`:** `node scripts/qa-sections.mjs --help` starts a real gate run with default arguments. Read the usage comment at the top of the file instead.
